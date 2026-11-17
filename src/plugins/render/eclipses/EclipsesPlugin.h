@@ -11,6 +11,8 @@
 
 #include <QActionGroup>
 #include <QHash>
+#include <QMutex>
+#include <atomic>
 
 class QMenu;
 
@@ -121,10 +123,24 @@ private Q_SLOTS:
     void updateMenuItemState();
 
 private:
-    bool renderItem(GeoPainter *painter, EclipsesItem *item) const;
+    enum RenderOption : unsigned int {
+        ShowMaximum = 1u << 0,
+        ShowUmbra = 1u << 1,
+        ShowSouthernPenumbra = 1u << 2,
+        ShowNorthernPenumbra = 1u << 3,
+        ShowCentralLine = 1u << 4,
+        ShowFullPenumbra = 1u << 5,
+        Show60MagPenumbra = 1u << 6,
+        ShowSunBoundaries = 1u << 7
+    };
+
+    void updateRenderOptions();
+    bool renderItem(GeoPainter *painter, EclipsesItem *item, unsigned int options) const;
 
 private:
-    bool m_isInitialized;
+    std::atomic_bool m_isInitialized;
+    std::atomic_bool m_initializationPending{false};
+    std::atomic_uint m_renderOptions{0};
 
     MarbleWidget *m_marbleWidget;
 
@@ -135,6 +151,7 @@ private:
     QAction *m_eclipsesMenuAction;
     QMenu *m_eclipsesListMenu;
     int m_menuYear;
+    QMutex m_modelMutex;
 
     // dialogs
     QDialog *m_configDialog;
