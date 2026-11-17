@@ -20,7 +20,9 @@
 #include "ui_EclipsesReminderDialog.h"
 
 #include <QMenu>
+#include <QMutexLocker>
 #include <QPushButton>
+#include <QThread>
 
 namespace Marble
 {
@@ -149,7 +151,24 @@ QDialog *EclipsesPlugin::configDialog()
 
 void EclipsesPlugin::initialize()
 {
+    // GUI objects must be created in the plugin's thread.
+    if (QThread::currentThread() != thread()) {
+        bool expected = false;
+        if (m_initializationPending.compare_exchange_strong(expected, true)) {
+            if (!QMetaObject::invokeMethod(
+                    this,
+                    [this] {
+                        initialize();
+                    },
+                    Qt::QueuedConnection)) {
+                m_initializationPending.store(false);
+            }
+        }
+        return;
+    }
+
     if (isInitialized()) {
+        m_initializationPending.store(false);
         return;
     }
 
@@ -159,6 +178,15 @@ void EclipsesPlugin::initialize()
     delete m_configWidget;
     m_configWidget = new Ui::EclipsesConfigDialog();
     m_configWidget->setupUi(m_configDialog);
+
+    connect(m_configWidget->checkBoxShowMaximum, &QCheckBox::toggled, this, &EclipsesPlugin::updateRenderOptions);
+    connect(m_configWidget->checkBoxShowUmbra, &QCheckBox::toggled, this, &EclipsesPlugin::updateRenderOptions);
+    connect(m_configWidget->checkBoxShowSouthernPenumbra, &QCheckBox::toggled, this, &EclipsesPlugin::updateRenderOptions);
+    connect(m_configWidget->checkBoxShowNorthernPenumbra, &QCheckBox::toggled, this, &EclipsesPlugin::updateRenderOptions);
+    connect(m_configWidget->checkBoxShowCentralLine, &QCheckBox::toggled, this, &EclipsesPlugin::updateRenderOptions);
+    connect(m_configWidget->checkBoxShowFullPenumbra, &QCheckBox::toggled, this, &EclipsesPlugin::updateRenderOptions);
+    connect(m_configWidget->checkBoxShow60MagPenumbra, &QCheckBox::toggled, this, &EclipsesPlugin::updateRenderOptions);
+    connect(m_configWidget->checkBoxShowSunBoundaries, &QCheckBox::toggled, this, &EclipsesPlugin::updateRenderOptions);
 
     connect(m_configDialog, &QDialog::accepted, this, &EclipsesPlugin::writeSettings);
     connect(m_configDialog, &QDialog::rejected, this, &EclipsesPlugin::readSettings);
@@ -194,17 +222,17 @@ void EclipsesPlugin::initialize()
 
     connect(marbleModel()->clock(), &MarbleClock::timeChanged, this, &EclipsesPlugin::updateEclipses);
 
-    m_isInitialized = true;
-
     readSettings();
     updateEclipses();
+    m_isInitialized.store(true, std::memory_order_release);
     updateMenuItemState();
     updateSettings();
+    m_initializationPending.store(false);
 }
 
 bool EclipsesPlugin::isInitialized() const
 {
-    return m_isInitialized;
+    return m_isInitialized.load(std::memory_order_acquire);
 }
 
 bool EclipsesPlugin::eventFilter(QObject *object, QEvent *e)
@@ -225,10 +253,16 @@ bool EclipsesPlugin::render(GeoPainter *painter, ViewportParams *viewport, const
     Q_UNUSED(renderPos);
     Q_UNUSED(layer);
 
+    if (!isInitialized()) {
+        return true;
+    }
+
+    QMutexLocker locker(&m_modelMutex);
+
     if (marbleModel()->planetId() == QLatin1StringView("earth")) {
         for (EclipsesItem *item : m_model->items()) {
             if (item->takesPlaceAt(marbleModel()->clock()->dateTime())) {
-                return renderItem(painter, item);
+                return renderItem(painter, item, m_renderOptions.load(std::memory_order_acquire));
             }
         }
     }
@@ -236,12 +270,12 @@ bool EclipsesPlugin::render(GeoPainter *painter, ViewportParams *viewport, const
     return true;
 }
 
-bool EclipsesPlugin::renderItem(GeoPainter *painter, EclipsesItem *item) const
+bool EclipsesPlugin::renderItem(GeoPainter *painter, EclipsesItem *item, unsigned int options) const
 {
     int phase = item->phase();
 
     // Draw full penumbra shadow cone
-    if (m_configWidget->checkBoxShowFullPenumbra->isChecked()) {
+    if (options & ShowFullPenumbra) {
         painter->setPen(Oxygen::aluminumGray1);
         QColor sunBoundingBrush(Oxygen::aluminumGray6);
         sunBoundingBrush.setAlpha(48);
@@ -250,7 +284,7 @@ bool EclipsesPlugin::renderItem(GeoPainter *painter, EclipsesItem *item) const
     }
 
     // Draw 60% penumbra shadow cone
-    if (m_configWidget->checkBoxShow60MagPenumbra->isChecked()) {
+    if (options & Show60MagPenumbra) {
         painter->setPen(Oxygen::aluminumGray2);
         QColor penumbraBrush(Oxygen::aluminumGray6);
         penumbraBrush.setAlpha(96);
@@ -259,7 +293,7 @@ bool EclipsesPlugin::renderItem(GeoPainter *painter, EclipsesItem *item) const
     }
 
     // Draw southern boundary of the penumbra
-    if (m_configWidget->checkBoxShowSouthernPenumbra->isChecked()) {
+    if (options & ShowSouthernPenumbra) {
         QColor southernBoundaryColor(Oxygen::brickRed1);
         southernBoundaryColor.setAlpha(128);
         QPen southernBoundary(southernBoundaryColor);
@@ -271,7 +305,7 @@ bool EclipsesPlugin::renderItem(GeoPainter *painter, EclipsesItem *item) const
     }
 
     // Draw northern boundary of the penumbra
-    if (m_configWidget->checkBoxShowNorthernPenumbra->isChecked()) {
+    if (options & ShowNorthernPenumbra) {
         QColor northernBoundaryColor(Oxygen::brickRed1);
         northernBoundaryColor.setAlpha(128);
         QPen northernBoundary(northernBoundaryColor);
@@ -283,7 +317,7 @@ bool EclipsesPlugin::renderItem(GeoPainter *painter, EclipsesItem *item) const
     }
 
     // Draw Sunrise / Sunset Boundaries
-    if (m_configWidget->checkBoxShowSunBoundaries->isChecked()) {
+    if (options & ShowSunBoundaries) {
         painter->setPen(Oxygen::hotOrange6);
         const QList<GeoDataLinearRing> boundaries = item->sunBoundaries();
         QList<GeoDataLinearRing>::const_iterator i = boundaries.constBegin();
@@ -296,7 +330,7 @@ bool EclipsesPlugin::renderItem(GeoPainter *painter, EclipsesItem *item) const
     }
 
     // total or annular eclipse
-    if (m_configWidget->checkBoxShowUmbra->isChecked() && phase > 3) {
+    if ((options & ShowUmbra) && phase > 3) {
         painter->setPen(Oxygen::aluminumGray4);
         QColor sunBoundingBrush(Oxygen::aluminumGray6);
         sunBoundingBrush.setAlpha(128);
@@ -312,13 +346,13 @@ bool EclipsesPlugin::renderItem(GeoPainter *painter, EclipsesItem *item) const
     }
 
     // plot central line
-    if (m_configWidget->checkBoxShowCentralLine->isChecked() && phase > 3) {
+    if ((options & ShowCentralLine) && phase > 3) {
         painter->setPen(Qt::black);
         painter->drawPolyline(item->centralLine());
     }
 
     // mark point of maximum eclipse
-    if (m_configWidget->checkBoxShowMaximum->isChecked()) {
+    if (options & ShowMaximum) {
         painter->setPen(Qt::white);
         QColor sunBoundingBrush(Qt::white);
         sunBoundingBrush.setAlpha(128);
@@ -355,6 +389,32 @@ void EclipsesPlugin::readSettings()
     m_configWidget->checkBoxShowFullPenumbra->setChecked(m_settings.value(QStringLiteral("showFullPenumbra"), true).toBool());
     m_configWidget->checkBoxShow60MagPenumbra->setChecked(m_settings.value(QStringLiteral("show60MagPenumbra"), false).toBool());
     m_configWidget->checkBoxShowSunBoundaries->setChecked(m_settings.value(QStringLiteral("showSunBoundaries"), true).toBool());
+
+    updateRenderOptions();
+}
+
+void EclipsesPlugin::updateRenderOptions()
+{
+    unsigned int options = 0;
+
+    if (m_configWidget->checkBoxShowMaximum->isChecked())
+        options |= ShowMaximum;
+    if (m_configWidget->checkBoxShowUmbra->isChecked())
+        options |= ShowUmbra;
+    if (m_configWidget->checkBoxShowSouthernPenumbra->isChecked())
+        options |= ShowSouthernPenumbra;
+    if (m_configWidget->checkBoxShowNorthernPenumbra->isChecked())
+        options |= ShowNorthernPenumbra;
+    if (m_configWidget->checkBoxShowCentralLine->isChecked())
+        options |= ShowCentralLine;
+    if (m_configWidget->checkBoxShowFullPenumbra->isChecked())
+        options |= ShowFullPenumbra;
+    if (m_configWidget->checkBoxShow60MagPenumbra->isChecked())
+        options |= Show60MagPenumbra;
+    if (m_configWidget->checkBoxShowSunBoundaries->isChecked())
+        options |= ShowSunBoundaries;
+
+    m_renderOptions.store(options, std::memory_order_release);
 }
 
 void EclipsesPlugin::writeSettings()
@@ -379,13 +439,22 @@ void EclipsesPlugin::updateSettings()
     }
 
     m_browserDialog->setWithLunarEclipses(m_settings.value(QStringLiteral("enableLunarEclipses")).toBool());
-    if (m_model->withLunarEclipses() != m_settings.value(QStringLiteral("enableLunarEclipses")).toBool()) {
+
+    bool needsUpdate;
+    {
+        QMutexLocker locker(&m_modelMutex);
+        needsUpdate = m_model->withLunarEclipses() != m_settings.value(QStringLiteral("enableLunarEclipses")).toBool();
+    }
+
+    if (needsUpdate) {
         updateEclipses();
     }
 }
 
 void EclipsesPlugin::updateEclipses()
 {
+    QMutexLocker locker(&m_modelMutex);
+
     // mDebug() << "Updating eclipses....";
     const int year = marbleModel()->clock()->dateTime().date().year();
     const bool lun = m_settings.value(QStringLiteral("enableLunarEclipses")).toBool();
@@ -416,6 +485,7 @@ void EclipsesPlugin::updateEclipses()
             action->setIcon(item->icon());
         }
 
+        locker.unlock();
         Q_EMIT actionGroupsChanged();
     }
 }
@@ -437,17 +507,29 @@ void EclipsesPlugin::updateMenuItemState()
 
 void EclipsesPlugin::showEclipse(int year, int index)
 {
-    if (m_model->year() != year) {
-        m_model->setYear(year);
+    QDateTime dateTime;
+    GeoDataCoordinates maxLocation;
+
+    {
+        QMutexLocker locker(&m_modelMutex);
+
+        if (m_model->year() != year) {
+            m_model->setYear(year);
+        }
+
+        EclipsesItem *item = m_model->eclipseWithIndex(index);
+        Q_ASSERT(item);
+
+        if (!item) {
+            return;
+        }
+
+        dateTime = item->dateMaximum();
+        maxLocation = item->maxLocation();
     }
 
-    EclipsesItem *item = m_model->eclipseWithIndex(index);
-    Q_ASSERT(item);
-
-    if (item) {
-        m_marbleWidget->model()->clock()->setDateTime(item->dateMaximum());
-        m_marbleWidget->centerOn(item->maxLocation());
-    }
+    m_marbleWidget->model()->clock()->setDateTime(dateTime);
+    m_marbleWidget->centerOn(maxLocation);
 }
 
 void EclipsesPlugin::showEclipseFromMenu(QAction *action)
