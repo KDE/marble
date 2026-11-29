@@ -10716,87 +10716,87 @@ msgctxt "MarbleWebView|"
 msgid "Copy selected content"
 msgstr "चयनितसामग्री प्रतिलिपिं कुर्वन्तु"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:113
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Copy Coordinates"
 msgstr "प्रतिलिपि निर्देशांक"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:115
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Copy geo: URL"
 msgstr "जियो: URL प्रतिलिपितु"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:123
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:124
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Directions &from here"
 msgstr "दिशाः &अतः"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:124
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:125
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Directions &to here"
 msgstr "निर्देशाः &अत्र प्रति"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:131
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:132
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Add &Bookmark"
 msgstr "&बुकमार्कं योजयतु"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:132
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:133
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Full Screen Mode"
 msgstr "&पूर्ण स्क्रीन मोड"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:135
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:136
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&About"
 msgstr "&विषये"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:153
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:154
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Address Details"
 msgstr "&पता विवरण"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:182
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:183
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "No description available."
 msgstr "न वर्णनं लभ्यते।"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:382
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:383
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "National Capital"
 msgstr "राष्ट्रीय राजधानी"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:384
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:385
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "City"
 msgstr "नगरी"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:386
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:387
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "State Capital"
 msgstr "राज्य राजधानी"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:388
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:389
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "County Capital"
 msgstr "काउण्टी राजधानी"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:390
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:391
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Capital"
 msgstr "राजनगर"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:393
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:394
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Village"
 msgstr "ग्राम"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:536
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:537
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Info Boxes"
 msgstr "&सूचना बक्से"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:885
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:886
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Address Details"
 msgstr "पता विवरण"

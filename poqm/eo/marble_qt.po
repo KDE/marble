@@ -10786,87 +10786,87 @@ msgctxt "MarbleWebView|"
 msgid "Copy selected content"
 msgstr "Kopii elektitan enhavon"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:113
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Copy Coordinates"
 msgstr "Kopii koordinatojn"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:115
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Copy geo: URL"
 msgstr "Kopii geon: URL"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:123
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:124
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Directions &from here"
 msgstr "Direkto &el tie"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:124
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:125
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Directions &to here"
 msgstr "Direkto al &tie"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:131
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:132
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Add &Bookmark"
 msgstr "Aldoni &legosignon"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:132
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:133
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Full Screen Mode"
 msgstr "&Plenekrana Reĝimo"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:135
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:136
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&About"
 msgstr "&Pri"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:153
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:154
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Address Details"
 msgstr "&Adresdetaloj"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:182
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:183
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "No description available."
 msgstr "Neniu priskribo disponebla"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:382
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:383
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "National Capital"
 msgstr "Nacia Ĉefurbo"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:384
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:385
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "City"
 msgstr "Urbo"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:386
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:387
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "State Capital"
 msgstr "Ŝtata Ĉefurbo"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:388
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:389
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "County Capital"
 msgstr "Landa Ĉefurbo"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:390
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:391
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Capital"
 msgstr "Ĉefurbo"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:393
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:394
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Village"
 msgstr "Vilaĝo"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:536
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:537
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Info Boxes"
 msgstr "&Informkestoj"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:885
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:886
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Address Details"
 msgstr "Adresdetaloj"

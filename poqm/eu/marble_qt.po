@@ -10841,87 +10841,87 @@ msgctxt "MarbleWebView|"
 msgid "Copy selected content"
 msgstr "Kopiatu hautatutako edukia"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:113
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Copy Coordinates"
 msgstr "Kopiatu koordenatuak"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:115
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Copy geo: URL"
 msgstr "Kopiatu geo: URL"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:123
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:124
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Directions &from here"
 msgstr "Jarraibideak hemen&dik"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:124
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:125
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Directions &to here"
 msgstr "Jarraibideak honai&no"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:131
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:132
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Add &Bookmark"
 msgstr "Gehitu &laster-marka"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:132
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:133
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Full Screen Mode"
 msgstr "Pantaila &osoko modua"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:135
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:136
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&About"
 msgstr "&Honi buruz"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:153
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:154
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Address Details"
 msgstr "&Helbidearen xehetasunak"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:182
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:183
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "No description available."
 msgstr "Ez dago azalpenik erabilgarri."
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:382
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:383
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "National Capital"
 msgstr "Hiriburu nazionala"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:384
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:385
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "City"
 msgstr "Hiria"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:386
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:387
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "State Capital"
 msgstr "Estatuko hiriburua"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:388
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:389
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "County Capital"
 msgstr "Konderri hiriburua"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:390
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:391
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Capital"
 msgstr "Hiriburua"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:393
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:394
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Village"
 msgstr "Herrixka"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:536
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:537
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Info Boxes"
 msgstr "&Informazio-koadroak"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:885
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:886
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Address Details"
 msgstr "Helbidearen xehetasunak"
