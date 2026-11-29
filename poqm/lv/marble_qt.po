@@ -10798,87 +10798,87 @@ msgctxt "MarbleWebView|"
 msgid "Copy selected content"
 msgstr "Kopēt atlasīto saturu"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:113
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Copy Coordinates"
 msgstr "Kopēt koordinātas"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:115
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Copy geo: URL"
 msgstr "Kopēt ģeo: URL"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:123
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:124
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Directions &from here"
 msgstr "Norādes &no šejienes"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:124
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:125
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Directions &to here"
 msgstr "Norādes &uz šejieni"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:131
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:132
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Add &Bookmark"
 msgstr "Pievienot &grāmatzīmi"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:132
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:133
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Full Screen Mode"
 msgstr "&Pilnekrāna režīms"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:135
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:136
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&About"
 msgstr "&Par"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:153
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:154
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Address Details"
 msgstr "&Adreses informācija"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:182
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:183
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "No description available."
 msgstr "Apraksts nav pieejams."
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:382
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:383
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "National Capital"
 msgstr "Valsts galvaspilsēta"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:384
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:385
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "City"
 msgstr "Pilsēta"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:386
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:387
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "State Capital"
 msgstr "Štata galvaspilsēta"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:388
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:389
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "County Capital"
 msgstr "Apriņķa galvaspilsēta"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:390
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:391
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Capital"
 msgstr "Galvaspilsēta"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:393
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:394
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Village"
 msgstr "Ciems"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:536
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:537
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Info Boxes"
 msgstr "&Informācijas rūtis"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:885
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:886
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Address Details"
 msgstr "Adreses informācija"

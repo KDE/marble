@@ -10754,117 +10754,117 @@ msgctxt "MarbleWebView|"
 msgid "Copy selected content"
 msgstr ""
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:113
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
 #, fuzzy
 #| msgid "Copy Coordinates"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Copy Coordinates"
 msgstr "ਧੁਰੇ ਕਾਪੀ ਕਰੋ"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:115
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Copy geo: URL"
 msgstr ""
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:123
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:124
 #, fuzzy
 #| msgid "Directions &from here"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Directions &from here"
 msgstr "ਇਥੋਂ ਦਿਸ਼ਾਵਾਂ(&f)"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:124
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:125
 #, fuzzy
 #| msgid "Directions &to here"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Directions &to here"
 msgstr "ਇੱਥੋਂ ਤੱਕ ਦਿਸ਼ਾਵਾਂ(&t)"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:131
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:132
 #, fuzzy
 #| msgid "Add &Bookmark"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Add &Bookmark"
 msgstr "ਬੁੱਕਮਾਰਕ ਸ਼ਾਮਲ(&B)"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:132
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:133
 #, fuzzy
 #| msgid "&Full Screen Mode"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Full Screen Mode"
 msgstr "ਪੂਰੀ ਸਕਰੀਨ ਮੋਡ(&F)"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:135
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:136
 #, fuzzy
 #| msgid "&About"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&About"
 msgstr "ਇਸ ਬਾਰੇ(&A)"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:153
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:154
 #, fuzzy
 #| msgid "&Address Details"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Address Details"
 msgstr "ਐਡਰੈੱਸ ਵੇਰਵਾ(&A)"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:182
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:183
 #, fuzzy
 #| msgid "not available"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "No description available."
 msgstr "ਉਪਲੱਬਧ ਨਹੀਂ"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:382
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:383
 #, fuzzy
 #| msgid "National Capital"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "National Capital"
 msgstr "ਰਾਸ਼ਟਰੀ ਰਾਜਧਾਨੀ"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:384
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:385
 #, fuzzy
 #| msgid "City"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "City"
 msgstr "ਸ਼ਹਿਰ"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:386
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:387
 #, fuzzy
 #| msgid "State Capital"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "State Capital"
 msgstr "ਸੂਬਾ ਰਾਜਧਾਨੀ"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:388
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:389
 #, fuzzy
 #| msgid "County Capital"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "County Capital"
 msgstr "ਦੇਸ਼ ਰਾਜਧਾਨੀ"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:390
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:391
 #, fuzzy
 #| msgid "Capital"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Capital"
 msgstr "ਰਾਜਧਾਨੀ"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:393
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:394
 #, fuzzy
 #| msgid "Village"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "Village"
 msgstr "ਪਿੰਡ"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:536
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:537
 #, fuzzy
 #| msgid "&Info Boxes"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "&Info Boxes"
 msgstr "ਜਾਣਕਾਰੀ ਬਾਕਸ(&I)"
 
-#: src/lib/marble/MarbleWidgetPopupMenu.cpp:885
+#: src/lib/marble/MarbleWidgetPopupMenu.cpp:886
 #, fuzzy
 #| msgid "Address Details"
 msgctxt "Marble::MarbleWidgetPopupMenu|"
