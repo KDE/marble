@@ -32,6 +32,7 @@
                 "Name[sv]": "Friedrich W. H. Kossebau",
                 "Name[tr]": "Friedrich W. H. Kossebau",
                 "Name[uk]": "Friedrich W. H. Kossebau",
+                "Name[uz]": "Friedrich W. H. Kossebau",
                 "Name[zh_CN]": "Friedrich W. H. Kossebau"
             }
         ],
@@ -62,6 +63,7 @@
         "Description[sv]": "Vår vackra planet som skrivbordsunderlägg",
         "Description[tr]": "Güzel yerküremizi duvar kâğıdınız olarak kullanın",
         "Description[uk]": "Наша чудова планета на шпалерах вашої стільниці",
+        "Description[uz]": "Gözal yer şarimiz sizning fon rasmingiz sifatida",
         "Description[zh_CN]": "将这款地球仪的图像用作壁纸",
         "Icon": "marble",
         "Id": "org.kde.plasma.worldmap",
@@ -95,6 +97,7 @@
         "Name[tr]": "Dünya Haritası",
         "Name[ug]": "دۇنيا خەرىتىسى",
         "Name[uk]": "Мапа світу",
+        "Name[uz]": "Dunyo xaritasi",
         "Name[zh_CN]": "世界地图",
         "ServiceTypes": [
             "Plasma/Wallpaper"
