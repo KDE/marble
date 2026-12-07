@@ -42,6 +42,7 @@
   <name xml:lang="tr">Bilye Haritalar</name>
   <name xml:lang="ug">Marble خەرىتە</name>
   <name xml:lang="uk">Карти Marble</name>
+  <name xml:lang="uz">Marble xaritalari</name>
   <name xml:lang="zh-CN">Marble 地图</name>
   <name xml:lang="zh-TW">Marble 地圖</name>
   <summary>Find your way</summary>
@@ -77,6 +78,7 @@
   <summary xml:lang="sv">Hitta rätt</summary>
   <summary xml:lang="tr">Yolunuzu bulun</summary>
   <summary xml:lang="uk">Знайдіть ваш шлях</summary>
+  <summary xml:lang="uz">Yölingizni toping</summary>
   <summary xml:lang="zh-CN">查找路线</summary>
   <summary xml:lang="zh-TW">找尋您的方向</summary>
   <description>
@@ -114,6 +116,7 @@
     <p xml:lang="tr">OpenStreetMap Dolaşımı.</p>
     <p xml:lang="ug">OpenStreetMap يولباشچى.</p>
     <p xml:lang="uk">Навігація OpenStreetMap.</p>
+    <p xml:lang="uz">OpenStreetMap navigatsiyasi.</p>
     <p xml:lang="zh-CN">OpenStreetMap 导航。</p>
     <p xml:lang="zh-TW">OpenStreetMap 開放街圖瀏覽。</p>
   </description>
