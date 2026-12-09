@@ -13854,32 +13854,32 @@ msgctxt "Marble::EclipsesModel|"
 msgid "Magnitude"
 msgstr "Магнитуда"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:94
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:96
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Eclipses"
 msgstr "Затмения"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:104
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:106
 msgctxt "Marble::EclipsesPlugin|"
 msgid "E&clipses"
 msgstr "З&атмения"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:114
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:116
 msgctxt "Marble::EclipsesPlugin|"
 msgid "This plugin visualizes solar eclipses."
 msgstr "Данный модуль визуализирует солнечные затмения."
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:187
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:215
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Browse Ecli&pses..."
 msgstr "С&писок затмений…"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:329
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:363
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Maximum of Eclipse"
 msgstr "Максимальная фаза затмения"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:411
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:480
 #, qt-format
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Eclipses in %1"
