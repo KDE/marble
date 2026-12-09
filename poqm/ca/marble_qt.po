@@ -13873,32 +13873,32 @@ msgctxt "Marble::EclipsesModel|"
 msgid "Magnitude"
 msgstr "Magnitud"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:94
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:96
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Eclipses"
 msgstr "Eclipsis"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:104
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:106
 msgctxt "Marble::EclipsesPlugin|"
 msgid "E&clipses"
 msgstr "E&clipsis"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:114
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:116
 msgctxt "Marble::EclipsesPlugin|"
 msgid "This plugin visualizes solar eclipses."
 msgstr "Aquest connector visualitza eclipsis solars."
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:187
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:215
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Browse Ecli&pses..."
 msgstr "Mostra ecli&psis..."
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:329
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:363
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Maximum of Eclipse"
 msgstr "Màxim de l'eclipsi"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:411
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:480
 #, qt-format
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Eclipses in %1"

@@ -13940,32 +13940,32 @@ msgctxt "Marble::EclipsesModel|"
 msgid "Magnitude"
 msgstr "Magnituud"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:94
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:96
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Eclipses"
 msgstr "Varjutused"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:104
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:106
 msgctxt "Marble::EclipsesPlugin|"
 msgid "E&clipses"
 msgstr "Var&jutused"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:114
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:116
 msgctxt "Marble::EclipsesPlugin|"
 msgid "This plugin visualizes solar eclipses."
 msgstr "See plugin näitab päikesevarjutusi."
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:187
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:215
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Browse Ecli&pses..."
 msgstr "Sirvi &varjutusi..."
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:329
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:363
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Maximum of Eclipse"
 msgstr "Varjutuse maksimum"
 
-#: src/plugins/render/eclipses/EclipsesPlugin.cpp:411
+#: src/plugins/render/eclipses/EclipsesPlugin.cpp:480
 #, qt-format
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Eclipses in %1"
