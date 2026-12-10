@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #. file data/maps/moon/clementine/clementine.dgml:5
 msgctxt "DGML|"
@@ -513,35 +513,35 @@ msgstr "1&deg;C"
 #. file data/maps/earth/temp-dec/temp-dec.dgml:252
 msgctxt "DGML|"
 msgid "-10&deg;C"
-msgstr "-10&deg;C"
+msgstr "-10&გრად;C"
 
 #. file data/maps/earth/temp-july/temp-july.dgml:257
 #. ----------
 #. file data/maps/earth/temp-dec/temp-dec.dgml:256
 msgctxt "DGML|"
 msgid "-21&deg;C"
-msgstr "-21&deg;C"
+msgstr "-21&გრად;C"
 
 #. file data/maps/earth/temp-july/temp-july.dgml:261
 #. ----------
 #. file data/maps/earth/temp-dec/temp-dec.dgml:260
 msgctxt "DGML|"
 msgid "-32&deg;C"
-msgstr "-32&deg;C"
+msgstr "-32&გრად;C"
 
 #. file data/maps/earth/temp-july/temp-july.dgml:265
 #. ----------
 #. file data/maps/earth/temp-dec/temp-dec.dgml:264
 msgctxt "DGML|"
 msgid "-41&deg;C"
-msgstr "-41&deg;C"
+msgstr "-41&გრად;C"
 
 #. file data/maps/earth/temp-july/temp-july.dgml:269
 #. ----------
 #. file data/maps/earth/temp-dec/temp-dec.dgml:268
 msgctxt "DGML|"
 msgid "-69&deg;C"
-msgstr "-69&deg;C"
+msgstr "-69&გრად;C"
 
 #. file data/maps/earth/citylights/citylights.dgml:11
 msgctxt "DGML|"
@@ -13600,7 +13600,7 @@ msgstr "წარსული"
 #: src/plugins/render/earthquake/EarthquakeConfigWidget.ui:78
 msgctxt "EarthquakeConfigWidget|"
 msgid "From"
-msgstr "-დან"
+msgstr "საიდან"
 
 #: src/plugins/render/earthquake/EarthquakeConfigWidget.ui:107
 msgctxt "EarthquakeConfigWidget|"
@@ -15737,7 +15737,7 @@ msgstr "ვარსკვლავური მასშტაბის ლი�
 #: src/plugins/render/stars/StarsConfigWidget.ui:58
 msgctxt "StarsConfigWidget|"
 msgid " mag"
-msgstr "°მაგ"
+msgstr " mag"
 
 #: src/plugins/render/stars/StarsConfigWidget.ui:74
 msgctxt "StarsConfigWidget|"
