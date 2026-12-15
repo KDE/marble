@@ -666,6 +666,10 @@ void TestGeoDataCoordinates::testFromStringDMS_data()
                                                     }
                                                     // locale
                                                     for (const LocaleType locale : localeTypes) {
+                                                        // only run random 5% of all possible permutations
+                                                        if (QRandomGenerator::global()->bounded(20) != 0) {
+                                                            continue;
+                                                        }
                                                         // actual construction
                                                         // Create lon & lat values
                                                         qreal lon = (qreal)lonDegree + lonMinutes * MIN2HOUR + lonSeconds * SEC2HOUR;
@@ -727,11 +731,6 @@ void TestGeoDataCoordinates::testFromStringDMS_data()
  */
 void TestGeoDataCoordinates::testFromStringDMS()
 {
-    // only run random 5% of all possible permutations
-    if ((qreal(QRandomGenerator::global()->generate()) / RAND_MAX) > 0.05) {
-        QSKIP("Not picked for this run.");
-    }
-
     QFETCH(QString, string);
     QFETCH(qreal, lon);
     QFETCH(qreal, lat);
@@ -787,6 +786,10 @@ void TestGeoDataCoordinates::testFromStringDM_data()
                                                 continue;
                                             // locale
                                             for (const LocaleType locale : localeTypes) {
+                                                // only run random 5% of all possible permutations
+                                                if (QRandomGenerator::global()->bounded(20) != 0) {
+                                                    continue;
+                                                }
                                                 // actual construction
                                                 // Create lon & lat values
                                                 qreal lon = (qreal)lonDegree + lonMinutes * MIN2HOUR;
@@ -842,11 +845,6 @@ void TestGeoDataCoordinates::testFromStringDM_data()
  */
 void TestGeoDataCoordinates::testFromStringDM()
 {
-    // only run random 5% of all possible permutations
-    if ((qreal(QRandomGenerator::global()->generate()) / RAND_MAX) > 0.05) {
-        QSKIP("Not picked for this run.");
-    }
-
     QFETCH(QString, string);
     QFETCH(qreal, lon);
     QFETCH(qreal, lat);
