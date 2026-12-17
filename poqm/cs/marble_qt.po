@@ -2,21 +2,22 @@
 # This file is distributed under the same license as the PACKAGE package.
 # SPDX-FileCopyrightText: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2020, 2023, 2024, 2025 Vít Pelčák <vit@pelcak.org>
 # Vit Pelcak <vit@pelcak.org>, 2021, 2023.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: marble_qt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-05-14 08:01+0000\n"
-"PO-Revision-Date: 2025-12-02 11:28+0100\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-16 23:21+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 25.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Qt-Contexts: true\n"
 
 #. file data/maps/moon/clementine/clementine.dgml:5
@@ -53,7 +54,7 @@ msgstr "Krátery"
 #. file data/maps/moon/clementine/clementine.dgml:147
 msgctxt "DGML|"
 msgid "Maria"
-msgstr ""
+msgstr "Maria"
 
 #. file data/maps/moon/clementine/clementine.dgml:151
 msgctxt "DGML|"
@@ -132,6 +133,8 @@ msgid ""
 "<a href=\"tour://moon/clementine/tour.kml\">Play a tour of different landing "
 "sites.</a>"
 msgstr ""
+"<a href=\"tour://moon/clementine/tour.kml\">Projděte si prohlídku různých "
+"míst přistání.</a>"
 
 #. file data/maps/moon/clementine/clementine.dgml:121
 msgctxt "DGML|"
@@ -681,7 +684,7 @@ msgstr "Ledovce"
 #. file data/maps/earth/plain/plain.dgml:283
 msgctxt "DGML|"
 msgid "Antarctic Iceshelves"
-msgstr ""
+msgstr "Antarktické ledové šelfy"
 
 #. file data/maps/earth/srtm/srtm.dgml:310
 msgctxt "DGML|"
@@ -766,7 +769,7 @@ msgstr "-11000 m"
 #. file data/maps/earth/vectorosm-dev/vectorosm-dev.dgml:12
 msgctxt "DGML|"
 msgid "Vector OSM (Development)"
-msgstr ""
+msgstr "Vektorová OSM (vývoj)"
 
 #. file data/maps/earth/vectorosm-dev/vectorosm-dev.dgml:17
 msgctxt "DGML|"
@@ -797,6 +800,8 @@ msgid ""
 "<a href=\"tour://earth/openstreetmap/tour.kml\">Play a tour of popular "
 "places.</a>"
 msgstr ""
+"<a href=\"tour://earth/openstreetmap/tour.kml\">Projděte si prohlídku "
+"oblíbených míst.</a>"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:12
 msgctxt "DGML|"
@@ -882,7 +887,7 @@ msgstr "Ubytování"
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:420
 msgctxt "DGML|"
 msgid "Emergency"
-msgstr "Stav nouze"
+msgstr "Pohotovost"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:425
 #. ----------
@@ -1414,7 +1419,7 @@ msgstr "Bar"
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:449
 msgctxt "DGML|"
 msgid "Biergarten"
-msgstr ""
+msgstr "Pivní zahrádka"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:447
 #. ----------
@@ -1517,7 +1522,7 @@ msgstr "Dárek"
 #. file data/maps/earth/empty/empty.dgml:6
 msgctxt "DGML|"
 msgid "Empty globe"
-msgstr "Prázdný soubor"
+msgstr "Prázdný globus"
 
 #. file data/maps/earth/empty/empty.dgml:11
 msgctxt "DGML|"
@@ -1525,6 +1530,8 @@ msgid ""
 "<p>An <i>empty globe</i> used as a base to load and view .osm files (offline "
 "maps).</p>"
 msgstr ""
+"<p><i>Prázdný glóbus</i>, který slouží jako základna pro načítání a "
+"prohlížení souborů .osm (offline mapy).</p>"
 
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:12
 msgctxt "DGML|"
@@ -1534,7 +1541,7 @@ msgstr "OpenStreetMap"
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:122
 msgctxt "DGML|"
 msgid "Humanitarian OSM Team"
-msgstr ""
+msgstr "Humanitární tým OSM"
 
 #. file data/maps/earth/plain/plain.dgml:11
 msgctxt "DGML|"
@@ -1562,6 +1569,9 @@ msgid ""
 "Earth. <i>Credits: Germanisches Nationalmuseum, Nuremberg, License: CC BY-SA "
 "3.0.</i></p>"
 msgstr ""
+"<p> Erdapfel <i> od Martina Behaima </i> je nejstarší dochovaný globus Země. "
+"<i> Zdroj: Germanisches Nationalmuseum, Norimberk, licence: CC BY-SA 3.0.</"
+"i></p>"
 
 #. file data/maps/earth/behaim1492/behaim1492.dgml:181
 msgctxt "DGML|"
@@ -1581,7 +1591,7 @@ msgstr "Texty a ilustrace"
 #. file data/maps/earth/behaim1492/behaim1492.dgml:190
 msgctxt "DGML|"
 msgid "Facsimile drawings"
-msgstr ""
+msgstr "Faksimile výkresů"
 
 #. file data/maps/earth/behaim1492/behaim1492.dgml:193
 msgctxt "DGML|"
@@ -1729,7 +1739,7 @@ msgstr "Politická mapa"
 msgctxt "DGML|"
 msgid ""
 "<p>A <i>Political Map</i>.</p><p>The theme displays various countries.</p>"
-msgstr ""
+msgstr "<p><i>Politická mapa</i>.</p><p>Tento motiv zobrazuje různé země.</p>"
 
 #. file data/maps/earth/political/political.dgml:114
 msgctxt "DGML|"
@@ -1745,6 +1755,8 @@ msgstr "Satelitní mapa Sentinel2"
 msgctxt "DGML|"
 msgid "<p>A <i>satellite map</i> based on ESA's Sentinel 2 mission.</p>"
 msgstr ""
+"<p><i>Satelitní mapa</i> vytvořená na základě mise Sentinel 2 agentury ESA.</"
+"p>"
 
 #. file data/maps/earth/temp-dec/temp-dec.dgml:11
 msgctxt "DGML|"
@@ -1807,7 +1819,7 @@ msgstr "Marble: Vysvětlivky"
 #. file data/legend.html
 msgctxt "Legends|"
 msgid "<a href=\"checkbox:cities\"/>"
-msgstr ""
+msgstr "<a href=\"checkbox:cities\"/>"
 
 #. file data/legend.html
 msgctxt "Legends|"
@@ -1917,7 +1929,7 @@ msgstr "Vozka"
 #. file data/stars/names.csv
 msgctxt "StarNames|"
 msgid "Boötes"
-msgstr ""
+msgstr "Pastýř"
 
 #. file data/stars/names.csv
 msgctxt "StarNames|"
@@ -2369,6 +2381,8 @@ msgstr "S&táhnout oblast..."
 msgctxt "Marble::MainWindow|"
 msgid "Download a map region in different zoom levels for offline usage"
 msgstr ""
+"Stáhněte si mapu dané oblasti v různých úrovních přiblížení pro použití v "
+"režimu offline"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:283
 msgctxt "Marble::MainWindow|"
@@ -2424,17 +2438,17 @@ msgstr "&Upravit mapu..."
 #: src/apps/marble-qt/QtMainWindow.cpp:304
 msgctxt "Marble::MainWindow|"
 msgid "Edit the current map region in an external editor"
-msgstr ""
+msgstr "Upravit aktuální oblast mapy v externím editoru"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:308
 msgctxt "Marble::MainWindow|"
 msgid "&Record Movie"
-msgstr "&Nahrávat video"
+msgstr "&Nahrát video"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:309
 msgctxt "Marble::MainWindow|"
 msgid "Records a movie of the globe"
-msgstr ""
+msgstr "Nahrává video globusu"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:314
 msgctxt "Marble::MainWindow|"
@@ -2444,7 +2458,7 @@ msgstr "Za&stavit nahrávání"
 #: src/apps/marble-qt/QtMainWindow.cpp:315
 msgctxt "Marble::MainWindow|"
 msgid "Stop recording a movie of the globe"
-msgstr ""
+msgstr "Zastavit nahrávání videa s globusem"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:320
 msgctxt "Marble::MainWindow|"
@@ -2519,7 +2533,7 @@ msgstr "&Ovládání času..."
 #: src/apps/marble-qt/QtMainWindow.cpp:354
 msgctxt "Marble::MainWindow|"
 msgid "Configure Time Control "
-msgstr "Nastavit ovládání času"
+msgstr "Nastavit ovládání času "
 
 #: src/apps/marble-qt/QtMainWindow.cpp:357
 msgctxt "Marble::MainWindow|"
@@ -2569,7 +2583,7 @@ msgstr "Komunitní &fórum"
 #: src/apps/marble-qt/QtMainWindow.cpp:377
 msgctxt "Marble::MainWindow|"
 msgid "Visit Marble's Community Forum"
-msgstr ""
+msgstr "Navštivte komunitní fórum Marble"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:380
 msgctxt "Marble::MainWindow|"
@@ -2655,7 +2669,7 @@ msgstr "Stupeň (desetinný způsob zápisu)"
 #: src/apps/marble-qt/QtMainWindow.cpp:430
 msgctxt "Marble::MainWindow|"
 msgid "Universal Transverse Mercator (UTM)"
-msgstr ""
+msgstr "Universal Transverse Mercator (UTM)"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:444
 msgctxt "Marble::MainWindow|"
@@ -2784,7 +2798,7 @@ msgstr "Otevřít soubor"
 #: src/apps/marble-qt/QtMainWindow.cpp:989
 msgctxt "Marble::MainWindow|"
 msgid "&Angle Display Unit"
-msgstr ""
+msgstr "Úhlová zobrazovací jednotk&a"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:1221
 msgctxt "Marble::MainWindow|"
@@ -2799,7 +2813,7 @@ msgstr "Virtuální globus Marble"
 #: src/apps/marble-ui/ControlView.cpp:263
 msgctxt "Marble::ControlView|"
 msgid "Default (Resizable)"
-msgstr ""
+msgstr "Výchozí (nastavitelná velikost)"
 
 #: src/apps/marble-ui/ControlView.cpp:272
 #, qt-format
@@ -2857,7 +2871,7 @@ msgstr "Vývojový tým Marble vám přeje hezkou a bezpečnou cestu."
 #: src/apps/marble-ui/ControlView.cpp:468
 msgctxt "Marble::ControlView|"
 msgid "Caution: Driving instructions may be incomplete or inaccurate."
-msgstr ""
+msgstr "Upozornění: Pokyny k jízdě mohou být neúplné nebo nepřesné."
 
 #: src/apps/marble-ui/ControlView.cpp:469
 msgctxt "Marble::ControlView|"
@@ -2866,11 +2880,14 @@ msgid ""
 "suggested route not to be the most expedient or safest route to your "
 "destination."
 msgstr ""
+"Stavební práce na silnicích, počasí a další nepředvídatelné okolnosti mohou "
+"způsobit, že tato doporučená trasa nebude nejvhodnější ani nejbezpečnější "
+"cestou k vašemu cíli."
 
 #: src/apps/marble-ui/ControlView.cpp:471
 msgctxt "Marble::ControlView|"
 msgid "Please use common sense while navigating."
-msgstr ""
+msgstr "Při navigaci se prosím řiďte zdravým rozumem."
 
 #: src/apps/marble-ui/ControlView.cpp:555
 #, qt-format
@@ -2895,7 +2912,7 @@ msgstr "Vysvětlivky"
 #: src/apps/marble-ui/ControlView.cpp:590
 msgctxt "Marble::ControlView|"
 msgid "Routing"
-msgstr "Směrování"
+msgstr "Trasa"
 
 #: src/apps/marble-ui/ControlView.cpp:598
 msgctxt "Marble::ControlView|"
@@ -3021,6 +3038,8 @@ msgid ""
 "The folder %1 is not empty. Removing it will delete all bookmarks it "
 "contains. Are you sure you want to delete the folder?"
 msgstr ""
+"Složka %1 není prázdná. Její odstraněním se vymažou všechny záložky, které "
+"obsahuje. Opravdu chcete tuto složku odstranit?"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:181
 msgctxt "BookmarkManagerDialogPrivate|"
@@ -3041,6 +3060,7 @@ msgstr "Soubory KML (*.kml)"
 msgctxt "Marble::BookmarkManagerDialog|"
 msgid "Unable to save bookmarks. Please check that the file is writable."
 msgstr ""
+"Záložky nelze uložit. Zkontrolujte prosím, zda má soubor oprávnění k zápisu."
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:417
 msgctxt "Marble::BookmarkManagerDialog|"
@@ -3061,7 +3081,7 @@ msgstr "Soubory KML (*.kml)"
 #, qt-format
 msgctxt "Marble::BookmarkManagerDialog|"
 msgid "The file %1 cannot be opened as a KML file."
-msgstr ""
+msgstr "Soubor %1 nelze otevřít jako soubor KML."
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:432
 msgctxt "Marble::BookmarkManagerDialog|"
@@ -3071,7 +3091,7 @@ msgstr "Import záložek"
 #: src/lib/marble/BookmarkManagerDialog.cpp:465
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "The file contains a bookmark that already exists among your Bookmarks."
-msgstr ""
+msgstr "Soubor obsahuje záložku, která již ve vašich záložkách existuje."
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:466
 msgctxt "BookmarkManagerDialogPrivate|"
@@ -3086,7 +3106,7 @@ msgstr "Existující záložka"
 #: src/lib/marble/BookmarkManagerDialog.cpp:468
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "Do you want to replace the existing bookmark with the imported one?"
-msgstr ""
+msgstr "Chcete nahradit stávající záložku importovanou záložkou?"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:482
 msgctxt "BookmarkManagerDialogPrivate|"
@@ -3183,12 +3203,12 @@ msgstr "Záložky"
 #: src/lib/marble/cloudsync/CloudRoutesDialog.ui:14
 msgctxt "CloudRoutesDialog|"
 msgid "Cloud Routes"
-msgstr "Trasy mraků"
+msgstr "Trasy v cloudu"
 
 #: src/lib/marble/cloudsync/CloudRoutesDialog.ui:20
 msgctxt "CloudRoutesDialog|"
 msgid "No route available."
-msgstr ""
+msgstr "Trasa není k dispozici."
 
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:104
 msgctxt "Marble::ConflictDialog|"
@@ -3213,14 +3233,14 @@ msgstr "Vždy používat cloud"
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:121
 msgctxt "Marble::ConflictDialog|"
 msgid "Local placemark"
-msgstr ""
+msgstr "Lokální značka místa"
 
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:123
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:143
 #, qt-format
 msgctxt "Marble::ConflictDialog|"
 msgid "Path: %0 <br /> Name: %1 <br /> Description: %2 <br /> Status: %3"
-msgstr ""
+msgstr "Cesta: %0 <br /> Název: %1 <br /> Popis: %2 <br /> Stav: %3"
 
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:126
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:146
@@ -3237,7 +3257,7 @@ msgstr "Smazáno"
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:141
 msgctxt "Marble::ConflictDialog|"
 msgid "Cloud placemark"
-msgstr ""
+msgstr "Značka místa v cloudu"
 
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:165
 msgctxt "Marble::ConflictDialog|"
@@ -3245,6 +3265,8 @@ msgid ""
 "A bookmark on this device conflicts with a cloud bookmark. Which one do you "
 "want to keep?"
 msgstr ""
+"Záložka v tomto zařízení je v konfliktu se záložkou v cloudu. Kterou z nich "
+"chcete zachovat?"
 
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:176
 msgctxt "Marble::ConflictDialog|"
@@ -3255,7 +3277,7 @@ msgstr "Konflikt synchronizace"
 #, qt-format
 msgctxt "Marble::OwncloudSyncBackend|"
 msgid "Server '%1' could not be reached"
-msgstr ""
+msgstr "Nelze se připojit k serveru '%1'"
 
 #: src/lib/marble/cloudsync/OwncloudSyncBackend.cpp:304
 msgctxt "Marble::OwncloudSyncBackend|"
@@ -3265,7 +3287,7 @@ msgstr "Marble není na vašem serveru ownCloud nainstalován"
 #: src/lib/marble/cloudsync/OwncloudSyncBackend.cpp:306
 msgctxt "Marble::OwncloudSyncBackend|"
 msgid "The server is not an ownCloud server"
-msgstr ""
+msgstr "Tento server není serverem ownCloud"
 
 #: src/lib/marble/cloudsync/OwncloudSyncBackend.cpp:310
 msgctxt "Marble::OwncloudSyncBackend|"
@@ -3319,12 +3341,12 @@ msgstr "Poloha není dostupná."
 #: src/lib/marble/CurrentLocationWidget.cpp:186
 msgctxt "QObject|"
 msgid "Waiting for current location information..."
-msgstr ""
+msgstr "Čekání na údaje o aktuální poloze..."
 
 #: src/lib/marble/CurrentLocationWidget.cpp:192
 msgctxt "QObject|"
 msgid "Error when determining current location: "
-msgstr ""
+msgstr "Chyba při určování aktuální polohy:"
 
 #: src/lib/marble/CurrentLocationWidget.cpp:253
 #: src/plugins/render/weather/WeatherData.cpp:524
@@ -3368,7 +3390,7 @@ msgstr "nm"
 #: src/lib/marble/CurrentLocationWidget.cpp:330
 msgctxt "QObject|"
 msgid "Placemark"
-msgstr ""
+msgstr "Značka místa"
 
 #: src/lib/marble/CurrentLocationWidget.cpp:367
 msgctxt "QObject|"
@@ -3384,17 +3406,17 @@ msgstr "Soubor KML (*.kml)"
 #: src/lib/marble/CurrentLocationWidget.cpp:385
 msgctxt "QObject|"
 msgid "Open Track"
-msgstr ""
+msgstr "Otevřít trasu"
 
 #: src/lib/marble/CurrentLocationWidget.cpp:398
 msgctxt "QObject|"
 msgid "Clear current track"
-msgstr ""
+msgstr "Vymazat aktuální trasu"
 
 #: src/lib/marble/CurrentLocationWidget.cpp:399
 msgctxt "QObject|"
 msgid "Are you sure you want to clear the current track?"
-msgstr ""
+msgstr "Opravdu chcete vymazat aktuální trasu?"
 
 #: src/lib/marble/CurrentLocationWidget.ui:14
 msgctxt "CurrentLocationWidget|"
@@ -3473,7 +3495,7 @@ msgstr "Automatické přiblížení"
 #: src/lib/marble/DataMigration.cpp:90
 msgctxt "Marble::DataMigration|"
 msgid "Marble data conversion"
-msgstr ""
+msgstr "Převod dat formátu Marble"
 
 #: src/lib/marble/DataMigration.cpp:91
 msgctxt "Marble::DataMigration|"
@@ -3506,208 +3528,208 @@ msgstr "Současná poloha"
 msgctxt "Marble::Placemark|"
 msgid "%n rooms"
 msgid_plural "%n rooms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%n místnost"
+msgstr[1] "%n místnosti"
+msgstr[2] "%n místností"
 
 #: src/lib/marble/declarative/Placemark.cpp:99
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%n beds"
 msgid_plural "%n beds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%n lůžko"
+msgstr[1] "%n lůžka"
+msgstr[2] "%n lůžek"
 
 #: src/lib/marble/declarative/Placemark.cpp:105
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 parking spaces"
-msgstr ""
+msgstr "%1 parkovacích míst"
 
 #: src/lib/marble/declarative/Placemark.cpp:106
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "Maximum parking time %1"
-msgstr ""
+msgstr "Maximální doba parkování %1"
 
 #: src/lib/marble/declarative/Placemark.cpp:140
 msgctxt "Marble::Placemark|A copy shop provides computers for customer use"
 msgid "Computers available"
-msgstr ""
+msgstr "Dostupné počítače"
 
 #: src/lib/marble/declarative/Placemark.cpp:144
 msgctxt ""
 "Marble::Placemark|A copy shop does not provide computers for customer use"
 msgid "No computers available"
-msgstr ""
+msgstr "Nedostupné počítače"
 
 #: src/lib/marble/declarative/Placemark.cpp:148
 msgctxt "Marble::Placemark|A copy shop provides photocopying service"
 msgid "Photocopying service"
-msgstr ""
+msgstr "Kopírovací služba"
 
 #: src/lib/marble/declarative/Placemark.cpp:152
 msgctxt "Marble::Placemark|A copy shop does not provide photocopying service"
 msgid "No photocopying service"
-msgstr ""
+msgstr "Žádná kopírovací služba"
 
 #: src/lib/marble/declarative/Placemark.cpp:156
 msgctxt ""
 "Marble::Placemark|A copy shop provides a service for scanning documents into "
 "digital files"
 msgid "Digital scanning"
-msgstr ""
+msgstr "Digitální skenování"
 
 #: src/lib/marble/declarative/Placemark.cpp:160
 msgctxt ""
 "Marble::Placemark|A copy shop does not provide a service for scanning "
 "documents into digital files"
 msgid "No digital scanning"
-msgstr ""
+msgstr "Žádné digitální skenování"
 
 #: src/lib/marble/declarative/Placemark.cpp:164
 msgctxt ""
 "Marble::Placemark|A copy shop provides a service to send documents through "
 "fax"
 msgid "Fax service"
-msgstr ""
+msgstr "Faxová služba"
 
 #: src/lib/marble/declarative/Placemark.cpp:168
 msgctxt ""
 "Marble::Placemark|A copy shop does not provide a service to send documents "
 "through fax"
 msgid "No fax service"
-msgstr ""
+msgstr "Žádná faxová služba"
 
 #: src/lib/marble/declarative/Placemark.cpp:172
 msgctxt ""
 "Marble::Placemark|A copy shop provides a paid service to make phone calls"
 msgid "Phone service"
-msgstr ""
+msgstr "Telefonní služba"
 
 #: src/lib/marble/declarative/Placemark.cpp:176
 msgctxt ""
 "Marble::Placemark|A copy shop does not provide a paid service to make phone "
 "calls"
 msgid "No phone service"
-msgstr ""
+msgstr "Žádná telefonní služba"
 
 #: src/lib/marble/declarative/Placemark.cpp:180
 msgctxt ""
 "Marble::Placemark|A copy shop provides services to print paper documents "
 "from digital files"
 msgid "Digital printing"
-msgstr ""
+msgstr "Digitální tisk"
 
 #: src/lib/marble/declarative/Placemark.cpp:184
 msgctxt ""
 "Marble::Placemark|A copy shop does not provide services to print paper "
 "documents from digital files"
 msgid "No digital printing"
-msgstr ""
+msgstr "Žádný digitální tisk"
 
 #: src/lib/marble/declarative/Placemark.cpp:188
 msgctxt ""
 "Marble::Placemark|A copy shop provides a professional service to print a "
 "large number of copies of a document"
 msgid "Press printing service"
-msgstr ""
+msgstr "Tiskařské služby"
 
 #: src/lib/marble/declarative/Placemark.cpp:193
 msgctxt ""
 "Marble::Placemark|A copy shop does not provide a professional service to "
 "print a large number of copies of a document"
 msgid "No press printing service"
-msgstr ""
+msgstr "Žádné tiskařské služby"
 
 #: src/lib/marble/declarative/Placemark.cpp:197
 msgctxt ""
 "Marble::Placemark|A copy shop provides help with preparing special printing "
 "techniques"
 msgid "Press printing assistance"
-msgstr ""
+msgstr "Asistence tiskařských služeb"
 
 #: src/lib/marble/declarative/Placemark.cpp:201
 msgctxt ""
 "Marble::Placemark|A copy shop does not provide help with preparing special "
 "printing techniques"
 msgid "No press printing assistance"
-msgstr ""
+msgstr "Žádná asistence tiskařských služeb"
 
 #: src/lib/marble/declarative/Placemark.cpp:205
 msgctxt ""
 "Marble::Placemark|A copy shop provides individual copy machines for self-"
 "service"
 msgid "Self service"
-msgstr ""
+msgstr "Samoobsluha"
 
 #: src/lib/marble/declarative/Placemark.cpp:209
 msgctxt ""
 "Marble::Placemark|A copy shop does not provide individual machines for self-"
 "service"
 msgid " No self service"
-msgstr ""
+msgstr "Žádná samoobsluha"
 
 #: src/lib/marble/declarative/Placemark.cpp:211
 msgctxt "Marble::Placemark|A deli that sells organic food"
 msgid "Sells organic food"
-msgstr ""
+msgstr "Prodává biopotraviny"
 
 #: src/lib/marble/declarative/Placemark.cpp:215
 msgctxt "Marble::Placemark|A deli that does not sell organic food"
 msgid "Does not sell organic food"
-msgstr ""
+msgstr "Neprodává biopotraviny"
 
 #: src/lib/marble/declarative/Placemark.cpp:219
 msgctxt "Marble::Placemark|A deli that only sells organic food"
 msgid "Only sells organic food"
-msgstr ""
+msgstr "Prodává výhradně biopotraviny"
 
 #: src/lib/marble/declarative/Placemark.cpp:224
 msgctxt "Marble::Placemark|A deli that sells gluten free food"
 msgid "Sells gluten free food"
-msgstr ""
+msgstr "Neprodává výhradně biopotraviny"
 
 #: src/lib/marble/declarative/Placemark.cpp:228
 msgctxt "Marble::Placemark|A deli that does not sell gluten free food"
 msgid "Does not sell gluten free food"
-msgstr ""
+msgstr "Neprodává bezlepkové potraviny"
 
 #: src/lib/marble/declarative/Placemark.cpp:232
 msgctxt "Marble::Placemark|A deli that only sells gluten free food"
 msgid "Only sells gluten free food"
-msgstr ""
+msgstr "Prodává výhradně bezlepkové potraviny"
 
 #: src/lib/marble/declarative/Placemark.cpp:237
 msgctxt "Marble::Placemark|A deli that sells lactose free food"
 msgid "Sells lactose free food"
-msgstr ""
+msgstr "Prodává potraviny bez laktózy"
 
 #: src/lib/marble/declarative/Placemark.cpp:241
 msgctxt "Marble::Placemark|A deli that does not sell lactose free food"
 msgid "Does not sell lactose free food"
-msgstr ""
+msgstr "Neprodává potraviny bez laktózy"
 
 #: src/lib/marble/declarative/Placemark.cpp:245
 msgctxt "Marble::Placemark|A deli that only sells lactose free food"
 msgid "Only sells lactose free food"
-msgstr ""
+msgstr "Prodává výhradně potraviny bez laktózy"
 
 #: src/lib/marble/declarative/Placemark.cpp:250
 msgctxt "Marble::Placemark|A tobacco shop that also sells lottery tickets"
 msgid "Sells lottery tickets"
-msgstr ""
+msgstr "Prodává loterijní losy"
 
 #: src/lib/marble/declarative/Placemark.cpp:254
 msgctxt "Marble::Placemark|A tobacco shop that also sells revenue stamps"
 msgid "Sells revenue stamps"
-msgstr ""
+msgstr "Prodává kolky"
 
 #: src/lib/marble/declarative/Placemark.cpp:255
 msgctxt "Marble::Placemark|A tobacco shop that also sells salt"
 msgid "Sells salt"
-msgstr ""
+msgstr "Prodává sůl"
 
 #: src/lib/marble/declarative/Placemark.cpp:270
 msgctxt "Marble::Placemark|"
@@ -3717,7 +3739,7 @@ msgstr "Diesel"
 #: src/lib/marble/declarative/Placemark.cpp:271
 msgctxt "Marble::Placemark|"
 msgid "Biodiesel"
-msgstr ""
+msgstr "Biodiesel"
 
 #: src/lib/marble/declarative/Placemark.cpp:272
 msgctxt "Marble::Placemark|"
@@ -3767,32 +3789,32 @@ msgstr "Sklo"
 #: src/lib/marble/declarative/Placemark.cpp:288
 msgctxt "Marble::Placemark|"
 msgid "Glass bottles"
-msgstr ""
+msgstr "Skleněné láhve"
 
 #: src/lib/marble/declarative/Placemark.cpp:289
 msgctxt "Marble::Placemark|"
 msgid "Green waste"
-msgstr ""
+msgstr "Zelený odpad"
 
 #: src/lib/marble/declarative/Placemark.cpp:290
 msgctxt "Marble::Placemark|"
 msgid "Garden waste"
-msgstr ""
+msgstr "Zahradní odpad"
 
 #: src/lib/marble/declarative/Placemark.cpp:291
 msgctxt "Marble::Placemark|"
 msgid "Electrical items"
-msgstr ""
+msgstr "Elektrické spotřebiče"
 
 #: src/lib/marble/declarative/Placemark.cpp:292
 msgctxt "Marble::Placemark|"
 msgid "Metal"
-msgstr "Metal"
+msgstr "Kov"
 
 #: src/lib/marble/declarative/Placemark.cpp:293
 msgctxt "Marble::Placemark|"
 msgid "Mobile phones"
-msgstr ""
+msgstr "Mobilní telefony"
 
 #: src/lib/marble/declarative/Placemark.cpp:294
 msgctxt "Marble::Placemark|"
@@ -3802,7 +3824,7 @@ msgstr "Noviny"
 #: src/lib/marble/declarative/Placemark.cpp:295
 msgctxt "Marble::Placemark|"
 msgid "Paint"
-msgstr "Namalovat"
+msgstr "Malování"
 
 #: src/lib/marble/declarative/Placemark.cpp:296
 msgctxt "Marble::Placemark|"
@@ -3812,7 +3834,7 @@ msgstr "Papír"
 #: src/lib/marble/declarative/Placemark.cpp:297
 msgctxt "Marble::Placemark|"
 msgid "Paper packaging"
-msgstr ""
+msgstr "Papírové obaly"
 
 #: src/lib/marble/declarative/Placemark.cpp:298
 msgctxt "Marble::Placemark|"
@@ -3822,42 +3844,42 @@ msgstr "PET"
 #: src/lib/marble/declarative/Placemark.cpp:299
 msgctxt "Marble::Placemark|"
 msgid "Plastic"
-msgstr ""
+msgstr "Plast"
 
 #: src/lib/marble/declarative/Placemark.cpp:300
 msgctxt "Marble::Placemark|"
 msgid "Plastic bags"
-msgstr ""
+msgstr "Plastové tašky"
 
 #: src/lib/marble/declarative/Placemark.cpp:301
 msgctxt "Marble::Placemark|"
 msgid "Plastic bottles"
-msgstr ""
+msgstr "Plastové láhve"
 
 #: src/lib/marble/declarative/Placemark.cpp:302
 msgctxt "Marble::Placemark|"
 msgid "Plastic packaging"
-msgstr ""
+msgstr "Plastové obaly"
 
 #: src/lib/marble/declarative/Placemark.cpp:303
 msgctxt "Marble::Placemark|"
 msgid "Polyester"
-msgstr ""
+msgstr "Polyester"
 
 #: src/lib/marble/declarative/Placemark.cpp:304
 msgctxt "Marble::Placemark|"
 msgid "Tyres"
-msgstr ""
+msgstr "Pneumatiky"
 
 #: src/lib/marble/declarative/Placemark.cpp:305
 msgctxt "Marble::Placemark|"
 msgid "Waste"
-msgstr ""
+msgstr "Odpad"
 
 #: src/lib/marble/declarative/Placemark.cpp:306
 msgctxt "Marble::Placemark|"
 msgid "White goods"
-msgstr ""
+msgstr "Domácí spotřebiče"
 
 #: src/lib/marble/declarative/Placemark.cpp:307
 msgctxt "Marble::Placemark|"
@@ -3874,54 +3896,54 @@ msgctxt ""
 "Marble::Placemark|A dormant volcano that will erupt at some point in the "
 "future."
 msgid "Dormant"
-msgstr ""
+msgstr "Neaktivní"
 
 #: src/lib/marble/declarative/Placemark.cpp:317
 msgctxt ""
 "Marble::Placemark|A volcano considered extinct, it has not erupted within "
 "the last 10000 years and likely never will again."
 msgid "Extinct"
-msgstr ""
+msgstr "Vyhynulý"
 
 #: src/lib/marble/declarative/Placemark.cpp:318
 msgctxt "Marble::Placemark|"
 msgid "Stratovolcano"
-msgstr ""
+msgstr "Stratovulkán"
 
 #: src/lib/marble/declarative/Placemark.cpp:319
 msgctxt "Marble::Placemark|"
 msgid "Shield volcano"
-msgstr ""
+msgstr "Štítová sopka"
 
 #: src/lib/marble/declarative/Placemark.cpp:320
 msgctxt "Marble::Placemark|A scoria cone volcano."
 msgid "Scoria cone"
-msgstr ""
+msgstr "Sopečný kužel"
 
 #: src/lib/marble/declarative/Placemark.cpp:322
 msgctxt "Marble::Placemark|"
 msgid "Alternative medicine"
-msgstr ""
+msgstr "Alternativní medicína"
 
 #: src/lib/marble/declarative/Placemark.cpp:323
 msgctxt "Marble::Placemark|"
 msgid "Audiologist"
-msgstr ""
+msgstr "Audiolog"
 
 #: src/lib/marble/declarative/Placemark.cpp:324
 msgctxt "Marble::Placemark|"
 msgid "Blood bank"
-msgstr ""
+msgstr "Krevní banka"
 
 #: src/lib/marble/declarative/Placemark.cpp:325
 msgctxt "Marble::Placemark|"
 msgid "Blood donation"
-msgstr ""
+msgstr "Darování krve"
 
 #: src/lib/marble/declarative/Placemark.cpp:326
 msgctxt "Marble::Placemark|"
 msgid "Medical center"
-msgstr ""
+msgstr "Zdravotnické centrum"
 
 #: src/lib/marble/declarative/Placemark.cpp:327
 msgctxt "Marble::Placemark|"
@@ -3936,7 +3958,7 @@ msgstr "Zubař"
 #: src/lib/marble/declarative/Placemark.cpp:329
 msgctxt "Marble::Placemark|"
 msgid "Medical practitioner"
-msgstr ""
+msgstr "Lékař"
 
 #: src/lib/marble/declarative/Placemark.cpp:330
 msgctxt "Marble::Placemark|"
@@ -3946,12 +3968,12 @@ msgstr "Nemocnice"
 #: src/lib/marble/declarative/Placemark.cpp:331
 msgctxt "Marble::Placemark|"
 msgid "Midwife"
-msgstr ""
+msgstr "Porodní asistentka"
 
 #: src/lib/marble/declarative/Placemark.cpp:332
 msgctxt "Marble::Placemark|"
 msgid "Optometrist"
-msgstr ""
+msgstr "Optometrista"
 
 #: src/lib/marble/declarative/Placemark.cpp:333
 msgctxt "Marble::Placemark|"
@@ -3961,7 +3983,7 @@ msgstr "Fyzioterapeut"
 #: src/lib/marble/declarative/Placemark.cpp:334
 msgctxt "Marble::Placemark|"
 msgid "Podiatrist"
-msgstr ""
+msgstr "Podiatr"
 
 #: src/lib/marble/declarative/Placemark.cpp:335
 msgctxt "Marble::Placemark|"
@@ -3971,31 +3993,31 @@ msgstr "Psychoterapeut"
 #: src/lib/marble/declarative/Placemark.cpp:336
 msgctxt "Marble::Placemark|"
 msgid "Rehabilitation"
-msgstr ""
+msgstr "Rehabilitace"
 
 #: src/lib/marble/declarative/Placemark.cpp:337
 msgctxt "Marble::Placemark|"
 msgid "Speech therapist"
-msgstr ""
+msgstr "Logoped"
 
 #: src/lib/marble/declarative/Placemark.cpp:344
 #, qt-format
 msgctxt "Marble::Placemark|number of seats a bench provides"
 msgid "%n seats"
 msgid_plural "%n seats"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%n místo"
+msgstr[1] "%n místa"
+msgstr[2] "%n míst"
 
 #: src/lib/marble/declarative/Placemark.cpp:350
 msgctxt "Marble::Placemark|A bench provides a backrest to lean against"
 msgid "Has backrest"
-msgstr ""
+msgstr "Má opěradlo"
 
 #: src/lib/marble/declarative/Placemark.cpp:354
 msgctxt "Marble::Placemark|A bench provides no backrest to lean against"
 msgid "No backrest"
-msgstr ""
+msgstr "Bez opěradla"
 
 #: src/lib/marble/declarative/Placemark.cpp:358
 #, qt-format
@@ -4006,118 +4028,118 @@ msgstr "%1 km/h"
 #: src/lib/marble/declarative/Placemark.cpp:364
 msgctxt "Marble::Placemark|Parking spaces are supervised by guards"
 msgid "Is supervised"
-msgstr ""
+msgstr "Je pod dohledem"
 
 #: src/lib/marble/declarative/Placemark.cpp:368
 msgctxt "Marble::Placemark|Parking spaces are not supervised by guards"
 msgid "Not supervised"
-msgstr ""
+msgstr "Není pod odhledem"
 
 #: src/lib/marble/declarative/Placemark.cpp:372
 #, qt-format
 msgctxt "Marble::Placemark|Parking spaces"
 msgid "%1 disabled spaces"
-msgstr ""
+msgstr "%1 míst pro postižené"
 
 #: src/lib/marble/declarative/Placemark.cpp:376
 #, qt-format
 msgctxt "Marble::Placemark|Parking spaces"
 msgid "%1 women spaces"
-msgstr ""
+msgstr "%1 míst pro ženy"
 
 #: src/lib/marble/declarative/Placemark.cpp:380
 #, qt-format
 msgctxt "Marble::Placemark|Parking spaces"
 msgid "%1 parent and child spaces"
-msgstr ""
+msgstr "%1 míst pro rodiče s dětmi"
 
 #: src/lib/marble/declarative/Placemark.cpp:384
 #, qt-format
 msgctxt "Marble::Placemark|Parking spaces"
 msgid "%1 spaces with electric chargers"
-msgstr ""
+msgstr "%1 míst s nabíječkou"
 
 #: src/lib/marble/declarative/Placemark.cpp:390
 msgctxt "Marble::Placemark|A parking space has outdoor surveillance"
 msgid "Has outdoor surveillance"
-msgstr ""
+msgstr "Je vybaveno venkovním dohledem"
 
 #: src/lib/marble/declarative/Placemark.cpp:394
 msgctxt "Marble::Placemark|A parking space has indoor surveillance"
 msgid "Has indoor surveillance"
-msgstr ""
+msgstr "Je vybaveno interiérovým dohledem"
 
 #: src/lib/marble/declarative/Placemark.cpp:398
 msgctxt "Marble::Placemark|A parking space has public surveillance"
 msgid "Has public surveillance"
-msgstr ""
+msgstr "Je vybaveno veřejným dohledem"
 
 #: src/lib/marble/declarative/Placemark.cpp:400
 msgctxt "Marble::Placemark|A hut provides showers inside or aside"
 msgid "Has shower"
-msgstr ""
+msgstr "Má sprchu"
 
 #: src/lib/marble/declarative/Placemark.cpp:404
 msgctxt "Marble::Placemark|A hut does not provide showers inside or aside"
 msgid "Has no shower"
-msgstr ""
+msgstr "Nemá sprchu"
 
 #: src/lib/marble/declarative/Placemark.cpp:405
 msgctxt "Marble::Placemark|A hut provides mattress"
 msgid "Has mattress"
-msgstr ""
+msgstr "Má matraci"
 
 #: src/lib/marble/declarative/Placemark.cpp:406
 msgctxt "Marble::Placemark|A hut does not provide mattress"
 msgid "Has no mattress"
-msgstr ""
+msgstr "Nemá matraci"
 
 #: src/lib/marble/declarative/Placemark.cpp:407
 msgctxt "Marble::Placemark|Water is available inside or aside"
 msgid "Has water"
-msgstr ""
+msgstr "Má vodu"
 
 #: src/lib/marble/declarative/Placemark.cpp:411
 msgctxt "Marble::Placemark|Water is not available inside nor aside"
 msgid "Has no water"
-msgstr ""
+msgstr "Nemá vodu"
 
 #: src/lib/marble/declarative/Placemark.cpp:412
 msgctxt "Marble::Placemark|A hut provides toilets"
 msgid "Has toilets"
-msgstr ""
+msgstr "Má toalety"
 
 #: src/lib/marble/declarative/Placemark.cpp:413
 msgctxt "Marble::Placemark|A hut does not provide toilets"
 msgid "Has no toilets"
-msgstr ""
+msgstr "Nemá toalety"
 
 #: src/lib/marble/declarative/Placemark.cpp:414
 msgctxt "Marble::Placemark|"
 msgid "Reservation is possible"
-msgstr ""
+msgstr "Rezervace je možná"
 
 #: src/lib/marble/declarative/Placemark.cpp:415
 msgctxt "Marble::Placemark|"
 msgid "No reservation possible"
-msgstr ""
+msgstr "Rezervace není možná"
 
 #: src/lib/marble/declarative/Placemark.cpp:416
 msgctxt "Marble::Placemark|"
 msgid "Reservation is required"
-msgstr ""
+msgstr "Rezervace je vyžadována"
 
 #: src/lib/marble/declarative/Placemark.cpp:420
 msgctxt "Marble::Placemark|You should make reservation"
 msgid "Reservation is recommended"
-msgstr ""
+msgstr "Rezervace je doporučena"
 
 #: src/lib/marble/declarative/Placemark.cpp:424
 msgctxt ""
 "Marble::Placemark|Reservation is only possible for members of the "
 "organisation running the hut"
 msgid "Only for members"
-msgstr ""
+msgstr "Pouze pro členy"
 
 #: src/lib/marble/declarative/Placemark.cpp:426
 #, qt-format
@@ -4129,173 +4151,173 @@ msgstr "Od %1"
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 vehicles"
-msgstr ""
+msgstr "%1 vozidel"
 
 #: src/lib/marble/declarative/Placemark.cpp:429
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 ampere"
-msgstr ""
+msgstr "%1 ampérů"
 
 #: src/lib/marble/declarative/Placemark.cpp:430
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 volt"
-msgstr ""
+msgstr "%1 voltů"
 
 #: src/lib/marble/declarative/Placemark.cpp:432
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 blue CEE sockets"
-msgstr ""
+msgstr "%1 modrých zásuvek CEE"
 
 #: src/lib/marble/declarative/Placemark.cpp:433
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 red CEE sockets (16 A)"
-msgstr ""
+msgstr "%1 červených zásuvek CEE (16 A)"
 
 #: src/lib/marble/declarative/Placemark.cpp:434
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 red CEE sockets (32 A)"
-msgstr ""
+msgstr "%1 červených zásuvek CEE (32 A)"
 
 #: src/lib/marble/declarative/Placemark.cpp:435
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 red CEE sockets (64 A)"
-msgstr ""
+msgstr "%1 červených zásuvek CEE (64 A)"
 
 #: src/lib/marble/declarative/Placemark.cpp:436
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 red CEE sockets (125 A)"
-msgstr ""
+msgstr "%1 červených zásuvek CEE (125 A)"
 
 #: src/lib/marble/declarative/Placemark.cpp:437
 #: src/lib/marble/declarative/Placemark.cpp:438
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 NEMA-5-15P plugs"
-msgstr ""
+msgstr "%1 zásuvek NEMA-5-15P"
 
 #: src/lib/marble/declarative/Placemark.cpp:439
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 NEMA-5-20P plugs"
-msgstr ""
+msgstr "%1 zásuvek NEMA-5-20P"
 
 #: src/lib/marble/declarative/Placemark.cpp:440
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 NEMA 14-30 sockets"
-msgstr ""
+msgstr "%1 zásuvek NEMA 14-30"
 
 #: src/lib/marble/declarative/Placemark.cpp:441
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 NEMA 14-50 sockets"
-msgstr ""
+msgstr "%1 zásuvek NEMA 14-50"
 
 #: src/lib/marble/declarative/Placemark.cpp:442
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Schuko sockets"
-msgstr ""
+msgstr "%1 zásuvek Schuko"
 
 #: src/lib/marble/declarative/Placemark.cpp:443
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 BS 1363 sockets"
-msgstr ""
+msgstr "%1 zásuvek BS 1363"
 
 #: src/lib/marble/declarative/Placemark.cpp:444
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Type 1 plugs"
-msgstr ""
+msgstr "%1 zásuvek typu 1"
 
 #: src/lib/marble/declarative/Placemark.cpp:445
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Type 1 combo plugs"
-msgstr ""
+msgstr "%1 kombinovaných zásuvek typu 1"
 
 #: src/lib/marble/declarative/Placemark.cpp:446
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Type 2 sockets"
-msgstr ""
+msgstr "%1 zásuvek typu 2"
 
 #: src/lib/marble/declarative/Placemark.cpp:447
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Type 2 combo sockets"
-msgstr ""
+msgstr "%1 kombinovaných zásuvek typu 2"
 
 #: src/lib/marble/declarative/Placemark.cpp:448
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Type 3 sockets"
-msgstr ""
+msgstr "%1 zásuvek typu 3"
 
 #: src/lib/marble/declarative/Placemark.cpp:449
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 CHAdeMO plugs"
-msgstr ""
+msgstr "%1 zásuvek CHAdeMO"
 
 #: src/lib/marble/declarative/Placemark.cpp:450
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Magne Charge plugs"
-msgstr ""
+msgstr "%1 zásuvek Magne Charge"
 
 #: src/lib/marble/declarative/Placemark.cpp:451
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Tesla standard plugs"
-msgstr ""
+msgstr "%1 standardních zásuvek Tesla"
 
 #: src/lib/marble/declarative/Placemark.cpp:452
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Tesla standard plugs (Supercharger)"
-msgstr ""
+msgstr "%1 standardních zásuvek Tesla (Supercharger)"
 
 #: src/lib/marble/declarative/Placemark.cpp:453
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Tesla roadster plugs"
-msgstr ""
+msgstr "%1 zásuvek Tesla roadster"
 
 #: src/lib/marble/declarative/Placemark.cpp:455
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "Maximum vehicle width: %1"
-msgstr ""
+msgstr "Maximální šířka vozidla: %1"
 
 #: src/lib/marble/declarative/Placemark.cpp:456
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "Maximum vehicle height: %1"
-msgstr ""
+msgstr "Maximální výška vozidla: %1"
 
 #: src/lib/marble/declarative/Placemark.cpp:458
 msgctxt "Marble::Placemark|"
 msgid "Self-service"
-msgstr ""
+msgstr "Samoobsluha"
 
 #: src/lib/marble/declarative/Placemark.cpp:459
 msgctxt "Marble::Placemark|"
 msgid "No self-service"
-msgstr ""
+msgstr "Žádná samoobsluha"
 
 #: src/lib/marble/declarative/Placemark.cpp:460
 msgctxt "Marble::Placemark|"
 msgid "Automated"
-msgstr ""
+msgstr "Automaticky"
 
 #: src/lib/marble/declarative/Placemark.cpp:461
 msgctxt "Marble::Placemark|"
@@ -4305,59 +4327,61 @@ msgstr "Ručně"
 #: src/lib/marble/declarative/Placemark.cpp:463
 msgctxt "Marble::Placemark|"
 msgid "Group home"
-msgstr ""
+msgstr "Skupinový domov"
 
 #: src/lib/marble/declarative/Placemark.cpp:464
 msgctxt "Marble::Placemark|"
 msgid "Nursing home"
-msgstr ""
+msgstr "Domov pro seniory"
 
 #: src/lib/marble/declarative/Placemark.cpp:468
 msgctxt ""
 "Marble::Placemark|Like group home but for more independent people, e.g. who "
 "have flats"
 msgid "Assisted living"
-msgstr ""
+msgstr "Asistované bydlení"
 
 #: src/lib/marble/declarative/Placemark.cpp:469
 msgctxt "Marble::Placemark|"
 msgid "Nursing services on a daily basis"
-msgstr ""
+msgstr "Každodenní ošetřovatelské služby"
 
 #: src/lib/marble/declarative/Placemark.cpp:470
 msgctxt "Marble::Placemark|"
 msgid "Shelter"
-msgstr ""
+msgstr "Úkryt"
 
 #: src/lib/marble/declarative/Placemark.cpp:471
 msgctxt "Marble::Placemark|"
 msgid "Ambulatory care"
-msgstr ""
+msgstr "Ambulantní péče"
 
 #: src/lib/marble/declarative/Placemark.cpp:472
 msgctxt "Marble::Placemark|"
 msgid "Social welfare services"
-msgstr ""
+msgstr "Služby sociální péče"
 
 #: src/lib/marble/declarative/Placemark.cpp:476
 msgctxt "Marble::Placemark|"
 msgid "Employment and workshops for offenders and people with disabilities"
 msgstr ""
+"Zaměstnání a pracovní dílny pro pachatele trestných činů a osoby se "
+"zdravotním postižením"
 
 #: src/lib/marble/declarative/Placemark.cpp:480
 msgctxt "Marble::Placemark|"
 msgid "Pre-packaged food for free or below market price"
-msgstr ""
+msgstr "Balené potraviny zdarma nebo za cenu nižší než tržní"
 
 #: src/lib/marble/declarative/Placemark.cpp:484
 msgctxt "Marble::Placemark|"
 msgid "Prepared meals for free or below market price"
-msgstr ""
+msgstr "Hotová jídla zdarma nebo za cenu nižší než tržní"
 
 #: src/lib/marble/declarative/Placemark.cpp:488
 msgctxt "Marble::Placemark|"
 msgid "Free dairy food (subject to local regulations)"
-msgstr ""
+msgstr "Mléčné výrobky zdarma (v souladu s místními předpisy)"
 
 #: src/lib/marble/declarative/Placemark.cpp:490
 msgctxt "Marble::Placemark|"
@@ -4914,13 +4938,13 @@ msgstr "Odhadovaná velikost dlaždic ke stažení"
 #, qt-format
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Estimated download size: %1 MB"
-msgstr "Odhadované velikost stažení: %1 MB"
+msgstr "Odhadovaná velikost stažení: %1 MB"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:503
 #, qt-format
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Estimated download size: %1 kB"
-msgstr "Odhadované velikost stažení: %1 kB"
+msgstr "Odhadovaná velikost stažení: %1 kB"
 
 #: src/lib/marble/EditBookmarkDialog.ui:14
 msgctxt "UiEditBookmarkDialog|"
@@ -5904,7 +5928,7 @@ msgstr "Hospoda"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:512
 msgctxt "GeoDataPlacemark|"
 msgid "Restaurant"
-msgstr "restaurace"
+msgstr "Restaurace"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:514
 msgctxt "GeoDataPlacemark|"
@@ -7821,7 +7845,7 @@ msgstr ""
 #: src/lib/marble/MapWizard.cpp:1475
 msgctxt "Marble::MapWizard|"
 msgid "WMS Server"
-msgstr "Server WMS:"
+msgstr "Server WMS"
 
 #: src/lib/marble/MapWizard.cpp:1477
 msgctxt "Marble::MapWizard|"
@@ -10618,7 +10642,7 @@ msgstr "&Spustit"
 #: src/lib/marble/MovieCaptureDialog.cpp:49
 msgctxt "Marble::MovieCaptureDialog|"
 msgid "Codecs are unavailable"
-msgstr "Kodeky nejsou dostupné."
+msgstr "Kodeky nejsou dostupné"
 
 #: src/lib/marble/MovieCaptureDialog.cpp:49
 msgctxt "Marble::MovieCaptureDialog|"
@@ -11132,7 +11156,7 @@ msgstr "Datum a čas"
 #: src/lib/marble/QtMarbleConfigDialog.cpp:128
 msgctxt "Marble::QtMarbleConfigDialog|"
 msgid "Routing"
-msgstr "Směrování"
+msgstr "Trasa"
 
 #: src/lib/marble/QtMarbleConfigDialog.cpp:135
 msgctxt "Marble::QtMarbleConfigDialog|"
@@ -11784,7 +11808,7 @@ msgstr ""
 #: src/lib/marble/SoundCueEditWidget.cpp:67
 msgctxt "Marble::SoundCueEditWidget|"
 msgid "Select sound files..."
-msgstr "Vyberte zvukové soubory"
+msgstr "Vybrat zvukové soubory..."
 
 #: src/lib/marble/SoundCueEditWidget.cpp:67
 msgctxt "Marble::SoundCueEditWidget|"
@@ -11955,7 +11979,7 @@ msgstr "Rychlost času"
 #: src/lib/marble/TourCaptureDialog.cpp:58
 msgctxt "Marble::TourCaptureDialog|"
 msgid "Codecs are unavailable"
-msgstr "Kodeky nejsou dostupné."
+msgstr "Kodeky nejsou dostupné"
 
 #: src/lib/marble/TourCaptureDialog.cpp:58
 msgctxt "Marble::TourCaptureDialog|"
@@ -12052,7 +12076,7 @@ msgstr "Přehrát"
 #: src/lib/marble/TourControlEditWidget.cpp:39
 msgctxt "Marble::TourControlEditWidget|"
 msgid "Pause"
-msgstr "Pozastavit "
+msgstr "Pozastavit"
 
 #: src/lib/marble/TourItemDelegate.cpp:93
 msgctxt "Marble::TourItemDelegate|"
@@ -14404,7 +14428,7 @@ msgstr "Obrázek &mapy"
 #: src/plugins/render/overviewmap/OverviewMapConfigWidget.ui:28
 msgctxt "OverviewMapConfigWidget|"
 msgid "&Planet:"
-msgstr "&Planeta: "
+msgstr "&Planeta:"
 
 #: src/plugins/render/overviewmap/OverviewMapConfigWidget.ui:71
 msgctxt "OverviewMapConfigWidget|"
@@ -14712,12 +14736,12 @@ msgstr ""
 #: src/plugins/render/routing/RoutingPlugin.cpp:440
 msgctxt "Marble::RoutingPlugin|"
 msgid "Routing"
-msgstr "Směrování"
+msgstr "Trasa"
 
 #: src/plugins/render/routing/RoutingPlugin.cpp:445
 msgctxt "Marble::RoutingPlugin|"
 msgid "&Routing"
-msgstr "Smě&rování"
+msgstr "T&rasa"
 
 #: src/plugins/render/routing/RoutingPlugin.cpp:460
 msgctxt "Marble::RoutingPlugin|"
@@ -17084,7 +17108,7 @@ msgstr ""
 #: src/plugins/runner/monav/MonavPlugin.cpp:233
 msgctxt "Marble::MonavPlugin|"
 msgid "Monav Routing"
-msgstr "Směrování pomocí Monav"
+msgstr "Navigace pomocí Monav"
 
 #: src/plugins/runner/monav/MonavPlugin.cpp:238
 msgctxt "Marble::MonavPlugin|"
@@ -17130,7 +17154,7 @@ msgstr ""
 #: src/plugins/runner/open-source-routing-machine/OSRMPlugin.cpp:22
 msgctxt "Marble::OSRMPlugin|"
 msgid "Open Source Routing Machine (OSRM) Routing"
-msgstr "Směrování pomocí Open Source Routing Machine (OSRM)"
+msgstr "Navigace pomocí Open Source Routing Machine (OSRM)"
 
 #: src/plugins/runner/open-source-routing-machine/OSRMPlugin.cpp:27
 msgctxt "Marble::OSRMPlugin|"
@@ -17232,7 +17256,7 @@ msgstr "Kolo (horské kolo)"
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:79
 msgctxt "Marble::OpenRouteServiceConfigWidget|"
 msgid "Bicycle (Racer)"
-msgstr "kolo (závodní)"
+msgstr "Kolo (závodní)"
 
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:80
 msgctxt "Marble::OpenRouteServiceConfigWidget|"
@@ -17312,7 +17336,7 @@ msgstr "Nejkratší"
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:24
 msgctxt "Marble::RoutinoPlugin|"
 msgid "Routino Routing"
-msgstr "Směrování pomocí Routino"
+msgstr "Navigace pomocí Routino"
 
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:29
 msgctxt "Marble::RoutinoPlugin|"
