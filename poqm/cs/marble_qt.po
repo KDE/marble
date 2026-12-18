@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: marble_qt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-05-14 08:01+0000\n"
-"PO-Revision-Date: 2026-12-16 23:21+0100\n"
+"PO-Revision-Date: 2026-12-17 11:39+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.12.0\n"
+"X-Generator: Poedit 3.10\n"
 "X-Qt-Contexts: true\n"
 
 #. file data/maps/moon/clementine/clementine.dgml:5
@@ -640,7 +640,7 @@ msgstr "Reliéf"
 #. file data/maps/earth/srtm/srtm.dgml:306
 msgctxt "DGML|"
 msgid "Elevation"
-msgstr "Zdvih"
+msgstr "Nadmořská výška"
 
 #. file data/maps/earth/srtm/srtm.dgml:260
 #. ----------
@@ -3346,7 +3346,7 @@ msgstr "Čekání na údaje o aktuální poloze..."
 #: src/lib/marble/CurrentLocationWidget.cpp:192
 msgctxt "QObject|"
 msgid "Error when determining current location: "
-msgstr "Chyba při určování aktuální polohy:"
+msgstr "Chyba při určování aktuální polohy: "
 
 #: src/lib/marble/CurrentLocationWidget.cpp:253
 #: src/plugins/render/weather/WeatherData.cpp:524
@@ -3669,7 +3669,7 @@ msgctxt ""
 "Marble::Placemark|A copy shop does not provide individual machines for self-"
 "service"
 msgid " No self service"
-msgstr "Žádná samoobsluha"
+msgstr " Žádná samoobsluha"
 
 #: src/lib/marble/declarative/Placemark.cpp:211
 msgctxt "Marble::Placemark|A deli that sells organic food"
@@ -4386,90 +4386,90 @@ msgstr "Mléčné výrobky zdarma (v souladu s místními předpisy)"
 #: src/lib/marble/declarative/Placemark.cpp:490
 msgctxt "Marble::Placemark|"
 msgid "For abused"
-msgstr ""
+msgstr "Pro oběti zneužívání"
 
 #: src/lib/marble/declarative/Placemark.cpp:491
 msgctxt "Marble::Placemark|"
 msgid "For children"
-msgstr ""
+msgstr "Pro děti"
 
 #: src/lib/marble/declarative/Placemark.cpp:492
 msgctxt "Marble::Placemark|"
 msgid "For people with physical disabilities"
-msgstr ""
+msgstr "Pro osoby s tělesným postižením"
 
 #: src/lib/marble/declarative/Placemark.cpp:493
 msgctxt "Marble::Placemark|"
 msgid "For those who suffer of a disease"
-msgstr ""
+msgstr "Pro nemocné"
 
 #: src/lib/marble/declarative/Placemark.cpp:494
 msgctxt "Marble::Placemark|"
 msgid "For drug-addicted"
-msgstr ""
+msgstr "Pro osoby závislé na drogách"
 
 #: src/lib/marble/declarative/Placemark.cpp:495
 msgctxt "Marble::Placemark|"
 msgid "For homeless"
-msgstr ""
+msgstr "Pro bezdomovce"
 
 #: src/lib/marble/declarative/Placemark.cpp:496
 msgctxt "Marble::Placemark|"
 msgid "For juvenile"
-msgstr ""
+msgstr "Pro mladistvé"
 
 #: src/lib/marble/declarative/Placemark.cpp:500
 msgctxt "Marble::Placemark|"
 msgid "For those with mental/psychological problems"
-msgstr ""
+msgstr "Pro osoby s duševními či psychologickými problémy"
 
 #: src/lib/marble/declarative/Placemark.cpp:501
 msgctxt "Marble::Placemark|"
 msgid "For migrants"
-msgstr ""
+msgstr "Pro migranty"
 
 #: src/lib/marble/declarative/Placemark.cpp:502
 msgctxt "Marble::Placemark|"
 msgid "For orphans"
-msgstr ""
+msgstr "Pro sirotky"
 
 #: src/lib/marble/declarative/Placemark.cpp:503
 msgctxt "Marble::Placemark|"
 msgid "For elder people"
-msgstr ""
+msgstr "Pro seniory"
 
 #: src/lib/marble/declarative/Placemark.cpp:504
 msgctxt "Marble::Placemark|"
 msgid "For poor or disadvantaged people"
-msgstr ""
+msgstr "Pro chudé nebo znevýhodněné osoby"
 
 #: src/lib/marble/declarative/Placemark.cpp:505
 msgctxt "Marble::Placemark|"
 msgid "For unemployed"
-msgstr ""
+msgstr "Pro nezaměstnané"
 
 #: src/lib/marble/declarative/Placemark.cpp:506
 msgctxt "Marble::Placemark|"
 msgid "For victims of crimes"
-msgstr ""
+msgstr "Pro oběti trestných činů"
 
 #: src/lib/marble/declarative/Placemark.cpp:508
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "Inscription: %1"
-msgstr ""
+msgstr "Nápis: %1"
 
 #: src/lib/marble/declarative/Placemark.cpp:510
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 places per carriage"
-msgstr ""
+msgstr "%1 míst na vagón"
 
 #: src/lib/marble/declarative/Placemark.cpp:511
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 people per hour"
-msgstr ""
+msgstr "%1 lidí za hodinu"
 
 #: src/lib/marble/declarative/Placemark.cpp:512
 #, qt-format
@@ -4480,163 +4480,163 @@ msgstr "%1 minut"
 #: src/lib/marble/declarative/Placemark.cpp:517
 msgctxt "Marble::Placemark|A carriage is protected from the weather"
 msgid "Has weather protection"
-msgstr ""
+msgstr "Má ochranu proti povětrnostním vlivům"
 
 #: src/lib/marble/declarative/Placemark.cpp:521
 msgctxt "Marble::Placemark|A carriage is not protected from the weather"
 msgid "No weather protection"
-msgstr ""
+msgstr "Nemá ochranu proti povětrnostním vlivům"
 
 #: src/lib/marble/declarative/Placemark.cpp:522
 msgctxt "Marble::Placemark|A carriage is heated"
 msgid "Is heated"
-msgstr ""
+msgstr "Je vyhřívané"
 
 #: src/lib/marble/declarative/Placemark.cpp:523
 msgctxt "Marble::Placemark|A carriage is not heated"
 msgid "Not heated"
-msgstr ""
+msgstr "Není vyhřívané"
 
 #: src/lib/marble/declarative/Placemark.cpp:527
 msgctxt "Marble::Placemark|Bicycles can be transported"
 msgid "Bicycle transportation possible"
-msgstr ""
+msgstr "Možnost přepravy jízdních kol"
 
 #: src/lib/marble/declarative/Placemark.cpp:531
 msgctxt "Marble::Placemark|Bicycles can only be transported in summer"
 msgid "Bicycle transportation only in summer"
-msgstr ""
+msgstr "Přeprava jízdních kol pouze v letním období"
 
 #: src/lib/marble/declarative/Placemark.cpp:535
 msgctxt "Marble::Placemark|Bicyles cannot be transported"
 msgid "Bicycle transportation impossible"
-msgstr ""
+msgstr "Přeprava jízdních kol není možná"
 
 #: src/lib/marble/declarative/Placemark.cpp:537
 msgctxt "Marble::Placemark|"
 msgid "Lit at night"
-msgstr ""
+msgstr "V noci osvětlené"
 
 #: src/lib/marble/declarative/Placemark.cpp:538
 msgctxt "Marble::Placemark|"
 msgid "Lit in winter"
-msgstr ""
+msgstr "V zimě osvětlené"
 
 #: src/lib/marble/declarative/Placemark.cpp:539
 msgctxt "Marble::Placemark|A ski piste with trees (gladed)"
 msgid "Contains trees"
-msgstr ""
+msgstr "Obsahuje stromy"
 
 #: src/lib/marble/declarative/Placemark.cpp:540
 msgctxt "Marble::Placemark|"
 msgid "Not patrolled"
-msgstr ""
+msgstr "Není hlídáno"
 
 #: src/lib/marble/declarative/Placemark.cpp:545
 msgctxt "Marble::Placemark|"
 msgid "Groomed for classic style nordic or downhill skiing"
-msgstr ""
+msgstr "Určeno pro klasický styl severského lyžování nebo sjezdové lyžování"
 
 #: src/lib/marble/declarative/Placemark.cpp:546
 msgctxt "Marble::Placemark|"
 msgid "Mogul piste"
-msgstr ""
+msgstr "Sjezdovka s hrboly"
 
 #: src/lib/marble/declarative/Placemark.cpp:547
 msgctxt "Marble::Placemark|"
 msgid "Groomed for free style or skating"
-msgstr ""
+msgstr "Určeno pro volný styl nebo bruslení"
 
 #: src/lib/marble/declarative/Placemark.cpp:551
 #: src/lib/marble/declarative/Placemark.cpp:555
 msgctxt "Marble::Placemark|"
 msgid "Groomed for classic and free style skiing"
-msgstr ""
+msgstr "Určeno pro klasický a volný styl lyžování"
 
 #: src/lib/marble/declarative/Placemark.cpp:556
 msgctxt "Marble::Placemark|"
 msgid "Groomed by a smaller snowmobile"
-msgstr ""
+msgstr "Upraveno menším sněžným skútrem"
 
 #: src/lib/marble/declarative/Placemark.cpp:557
 msgctxt "Marble::Placemark|"
 msgid "Unmarked piste (backcountry touring)"
-msgstr ""
+msgstr "Neoznačená sjezdovka (skialpinismus)"
 
 #: src/lib/marble/declarative/Placemark.cpp:561
 msgctxt "Marble::Placemark|A parking space is covered"
 msgid "Is covered"
-msgstr ""
+msgstr "Je pokryto"
 
 #: src/lib/marble/declarative/Placemark.cpp:562
 msgctxt "Marble::Placemark|A parking space is not covered"
 msgid "Not covered"
-msgstr ""
+msgstr "Není pokryto"
 
 #: src/lib/marble/declarative/Placemark.cpp:566
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "Collection times %1"
-msgstr ""
+msgstr "Časy vyzvednutí %1"
 
 #: src/lib/marble/declarative/Placemark.cpp:570
 msgctxt "Marble::Placemark|Entry station of an aerialway"
 msgid "Entry"
-msgstr "Záznam"
+msgstr "Vjezd"
 
 #: src/lib/marble/declarative/Placemark.cpp:571
 msgctxt "Marble::Placemark|Exit station of an aerialway"
 msgid "Exit"
-msgstr "Ukončit"
+msgstr "Odjezd"
 
 #: src/lib/marble/declarative/Placemark.cpp:575
 msgctxt "Marble::Placemark|Entry and exit station of an aerialway"
 msgid "Entry and exit"
-msgstr ""
+msgstr "Vjezd a odjezd"
 
 #: src/lib/marble/declarative/Placemark.cpp:579
 msgctxt "Marble::Placemark|Transit only station of an aerialway"
 msgid "No entry or exit"
-msgstr ""
+msgstr "Zákaz vjezdu a odjezdu"
 
 #: src/lib/marble/declarative/Placemark.cpp:583
 msgctxt "Marble::Placemark|Entry station of an aerialway during summer"
 msgid "Entry during summer"
-msgstr ""
+msgstr "Vjezd v letním období"
 
 #: src/lib/marble/declarative/Placemark.cpp:587
 msgctxt "Marble::Placemark|Exit station of an aerialway during summer"
 msgid "Exit during summer"
-msgstr ""
+msgstr "Odjezd v létě"
 
 #: src/lib/marble/declarative/Placemark.cpp:591
 msgctxt ""
 "Marble::Placemark|Entry and exit station of an aerialway during summer"
 msgid "Entry and exit during summer"
-msgstr ""
+msgstr "Vjezd a odjezd v letním období"
 
 #: src/lib/marble/declarative/Placemark.cpp:595
 msgctxt "Marble::Placemark|Transit only station of an aerialway during summer"
 msgid "No entry or exit during summer"
-msgstr ""
+msgstr "Zákaz vjezdu a odjezdu v letním období"
 
 #: src/lib/marble/declarative/Placemark.cpp:599
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "Elevation: %1 m"
-msgstr ""
+msgstr "Nadmořská výška: %1 m"
 
 #: src/lib/marble/declarative/Placemark.cpp:602
 msgctxt "Marble::Placemark|"
 msgid "Customers only"
-msgstr ""
+msgstr "Pouze pro zákazníky"
 
 #: src/lib/marble/declarative/Placemark.cpp:606
 msgctxt ""
 "Marble::Placemark|The public has an official, legally-enshrined right of "
 "access; i.e., it's a right of way"
 msgid "Accessible by anyone"
-msgstr ""
+msgstr "Přístupné pro každého"
 
 #: src/lib/marble/declarative/Placemark.cpp:610
 msgctxt ""
@@ -4649,7 +4649,7 @@ msgctxt ""
 "Marble::Placemark|Open to general traffic but permission can be revoked by "
 "the owner"
 msgid "Open to general traffic"
-msgstr ""
+msgstr "Otevřeno pro běžný provoz"
 
 #: src/lib/marble/declarative/Placemark.cpp:615
 msgctxt "Marble::Placemark|No access for the general public"
@@ -4659,13 +4659,13 @@ msgstr "Není přístup"
 #: src/lib/marble/declarative/Placemark.cpp:617
 msgctxt "Marble::Placemark|"
 msgid "no fee"
-msgstr ""
+msgstr "bez poplatku"
 
 #: src/lib/marble/declarative/Placemark.cpp:619
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "formerly <i>%1</i>"
-msgstr ""
+msgstr "dříve <i>%1</i>"
 
 #: src/lib/marble/declarative/Placemark.cpp:623
 #, qt-format
@@ -4692,85 +4692,85 @@ msgstr "Patro 1"
 #: src/lib/marble/declarative/Placemark.cpp:629
 msgctxt "Marble::Placemark|Floor level 0"
 msgid "Ground floor"
-msgstr ""
+msgstr "Přízemí"
 
 #: src/lib/marble/declarative/Placemark.cpp:630
 msgctxt "Marble::Placemark|Floor level -1, one level below ground level"
 msgid "Basement 1"
-msgstr ""
+msgstr "Přízemí 1"
 
 #: src/lib/marble/declarative/Placemark.cpp:631
 msgctxt "Marble::Placemark|Floor level -2, two levels below ground level"
 msgid "Basement 2"
-msgstr ""
+msgstr "Přízemí 2"
 
 #: src/lib/marble/declarative/Placemark.cpp:722
 msgctxt "Marble::Placemark|"
 msgid "Wheelchair accessible"
-msgstr ""
+msgstr "Přístupné pro vozíčkáře"
 
 #: src/lib/marble/declarative/Placemark.cpp:723
 msgctxt "Marble::Placemark|"
 msgid "Wheelchair inaccessible"
-msgstr ""
+msgstr "Nepřístupné pro vozíčkáře"
 
 #: src/lib/marble/declarative/Placemark.cpp:724
 msgctxt "Marble::Placemark|"
 msgid "Limited wheelchair accessibility"
-msgstr ""
+msgstr "Omezená přístupnost pro vozíčkáře"
 
 #: src/lib/marble/declarative/Placemark.cpp:725
 msgctxt "Marble::Placemark|"
 msgid "Designated wheelchair access"
-msgstr ""
+msgstr "Určený přístup pro vozíčkáře"
 
 #: src/lib/marble/declarative/Placemark.cpp:758
 msgctxt ""
 "Marble::Placemark|This location does not provide public Internet access"
 msgid "No public Internet access"
-msgstr ""
+msgstr "Žádný veřejný přístup k internetu"
 
 #: src/lib/marble/declarative/Placemark.cpp:762
 msgctxt ""
 "Marble::Placemark|This location provides an unknown type of public Internet "
 "access."
 msgid "Public Internet access available"
-msgstr ""
+msgstr "Dostupný veřejný přístup k internetu"
 
 #: src/lib/marble/declarative/Placemark.cpp:768
 msgctxt ""
 "Marble::Placemark|Public wireless Internet access is available here for a "
 "fee."
 msgid "Charged public wifi available"
-msgstr ""
+msgstr "K dispozici je placená veřejná Wi-Fi"
 
 #: src/lib/marble/declarative/Placemark.cpp:773
 msgctxt ""
 "Marble::Placemark|Public wireless Internet access is available here for no "
 "cost."
 msgid "Free public wifi available"
-msgstr ""
+msgstr "K dispozici je bezplatná veřejná Wi-Fi síť"
 
 #: src/lib/marble/declarative/Placemark.cpp:778
 msgctxt "Marble::Placemark|Public wireless Internet access is available here."
 msgid "Public wifi available"
-msgstr ""
+msgstr "K dispozici je veřejná Wi-Fi síť"
 
 #: src/lib/marble/declarative/Placemark.cpp:782
 msgctxt "Marble::Placemark|Public wifi is not available here."
 msgid "No public wifi"
-msgstr ""
+msgstr "Žádná veřejná Wi-Fi síť"
 
 #: src/lib/marble/declarative/Placemark.cpp:786
 msgctxt "Marble::Placemark|Public wireless Internet is available here."
 msgid "Public wifi available"
-msgstr ""
+msgstr "K dispozici je veřejná Wi-Fi síť"
 
 #: src/lib/marble/declarative/Placemark.cpp:790
 msgctxt ""
 "Marble::Placemark|Public wireless Internet is available here for no cost."
 msgid "Free public wifi available"
-msgstr ""
+msgstr "K dispozici je bezplatná veřejná Wi-Fi síť"
 
 #: src/lib/marble/declarative/Placemark.cpp:897
 #, qt-format
@@ -4783,82 +4783,82 @@ msgstr "%1 %2"
 #: src/lib/marble/declarative/RouteRelationModel.cpp:19
 msgctxt "Marble::RouteRelationModel|"
 msgid "International walking route"
-msgstr ""
+msgstr "Mezinárodní turistická trasa"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:20
 msgctxt "Marble::RouteRelationModel|"
 msgid "National walking route"
-msgstr ""
+msgstr "Národní turistická trasa"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:21
 msgctxt "Marble::RouteRelationModel|"
 msgid "Regional walking route"
-msgstr ""
+msgstr "Regionální turistická trasa"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:22
 msgctxt "Marble::RouteRelationModel|"
 msgid "Local walking route"
-msgstr ""
+msgstr "Místní turistická trasa"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:23
 msgctxt "Marble::RouteRelationModel|"
 msgid "International cycling route"
-msgstr ""
+msgstr "Mezinárodní cyklotrasa"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:24
 msgctxt "Marble::RouteRelationModel|"
 msgid "National cycling route"
-msgstr ""
+msgstr "Národní cyklotrasa"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:25
 msgctxt "Marble::RouteRelationModel|"
 msgid "Regional cycling route"
-msgstr ""
+msgstr "Regionální cyklotrasa"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:26
 msgctxt "Marble::RouteRelationModel|"
 msgid "Local cycling route"
-msgstr ""
+msgstr "Místní cyklotrasa"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:27
 msgctxt "Marble::RouteRelationModel|State or county road in Texas, USA"
 msgid "Farm to Market Road"
-msgstr ""
+msgstr "Cesta z farmy na trh"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:28
 msgctxt "Marble::RouteRelationModel|"
 msgid "Regional route"
-msgstr ""
+msgstr "Regionální silnice"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:29
 msgctxt "Marble::RouteRelationModel|"
 msgid "National route"
-msgstr ""
+msgstr "Státní silnice"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:30
 msgctxt "Marble::RouteRelationModel|"
 msgid "Municipal route"
-msgstr ""
+msgstr "Městská silnice"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:31
 msgctxt "Marble::RouteRelationModel|"
 msgid "Territorial route"
-msgstr ""
+msgstr "Oblastní silnice"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:32
 msgctxt "Marble::RouteRelationModel|"
 msgid "Local route"
-msgstr ""
+msgstr "Místní silnice"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:33
 msgctxt "Marble::RouteRelationModel|"
 msgid "Prefectural route"
-msgstr ""
+msgstr "Krajská silnice"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:34
 msgctxt "Marble::RouteRelationModel|"
 msgid "United States route"
-msgstr ""
+msgstr "Silnice ve Spojených státech"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:130
 msgctxt "Marble::DownloadRegionDialog|"
@@ -4878,7 +4878,7 @@ msgstr "Stáhnout cestu"
 #: src/lib/marble/DownloadRegionDialog.cpp:136
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Enabled when a route exists"
-msgstr ""
+msgstr "Zapnuto, pokud cesta existuje"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:149
 msgctxt "Marble::DownloadRegionDialog|"
@@ -4919,15 +4919,16 @@ msgstr "Dlaždice vektorů"
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Allows selection between layer types that are visibly being rendered."
 msgstr ""
+"Umožňuje výběr mezi typy překryvných vrstev, které se aktuálně zobrazují."
 
 #: src/lib/marble/DownloadRegionDialog.cpp:491
 #, qt-format
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "There is a limit of %n tile(s) to download."
 msgid_plural "There is a limit of %n tile(s) to download."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Stáhnout lze maximálně %n dlaždici."
+msgstr[1] "Stáhnout lze maximálně %n dlaždice."
+msgstr[2] "Stáhnout lze maximálně %n dlaždic."
 
 #: src/lib/marble/DownloadRegionDialog.cpp:497
 msgctxt "Marble::DownloadRegionDialog|"
@@ -5014,7 +5015,7 @@ msgstr "Přid&at složku…"
 #: src/lib/marble/EditPlacemarkDialog.cpp:106
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Untitled Placemark"
-msgstr ""
+msgstr "Značka místa bez názvu"
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:144
 msgctxt "Marble::EditPlacemarkDialog|"
@@ -5029,7 +5030,7 @@ msgstr "Vztahy"
 #: src/lib/marble/EditPlacemarkDialog.cpp:157
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Elevation"
-msgstr "Zdvih"
+msgstr "Nadmořská výška"
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:350
 msgctxt "Marble::EditPlacemarkDialog|"
@@ -5039,7 +5040,7 @@ msgstr "Nezadán název"
 #: src/lib/marble/EditPlacemarkDialog.cpp:350
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Please specify a name for this placemark."
-msgstr ""
+msgstr "Zadejte prosím název této značky místa."
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:352
 msgctxt "Marble::EditPlacemarkDialog|"
@@ -5049,42 +5050,43 @@ msgstr "Nezadáno ID"
 #: src/lib/marble/EditPlacemarkDialog.cpp:352
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Please specify a ID for this placemark."
-msgstr ""
+msgstr "Zadejte prosím ID této značky místa."
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:354
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "ID is invalid"
-msgstr ""
+msgstr "ID je neplatné"
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:354
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Please specify a valid ID for this placemark."
-msgstr ""
+msgstr "Uveďte prosím platné ID této značky místa."
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:356
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "No image specified"
-msgstr ""
+msgstr "Není zadán žádný obrázek"
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:356
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Please specify an icon for this placemark or add a valid tag."
 msgstr ""
+"Zadejte prosím ikonu pro tuto značku místa nebo přidejte platnou značku."
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:358
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Invalid icon path"
-msgstr ""
+msgstr "Neplatná cesta k ikoně"
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:358
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Please specify a valid path for the icon file."
-msgstr ""
+msgstr "Zadejte prosím platnou cestu k souboru s ikonou."
 
 #: src/lib/marble/EditPlacemarkDialog.ui:20
 msgctxt "UiEditPlacemarkDialog|"
 msgid "Edit placemark"
-msgstr ""
+msgstr "Upravit značku místa"
 
 #: src/lib/marble/EditPlacemarkDialog.ui:38
 msgctxt "UiEditPlacemarkDialog|"
@@ -5094,7 +5096,7 @@ msgstr "Popis"
 #: src/lib/marble/EditPlacemarkDialog.ui:47
 msgctxt "UiEditPlacemarkDialog|"
 msgid "Show Balloon Popup"
-msgstr ""
+msgstr "Zobrazit vyskakovací okno s bublinou"
 
 #: src/lib/marble/EditPlacemarkDialog.ui:55
 msgctxt "UiEditPlacemarkDialog|"
@@ -5126,7 +5128,7 @@ msgstr "Ikona"
 #: src/lib/marble/EditPlacemarkDialog.ui:285
 msgctxt "UiEditPlacemarkDialog|"
 msgid "Show placemark"
-msgstr ""
+msgstr "Zobrazit značku místa"
 
 #: src/lib/marble/EditPlacemarkDialog.ui:326
 #: src/lib/marble/EditPlacemarkDialog.ui:329
@@ -5161,7 +5163,7 @@ msgstr "Přidat odkaz"
 #: src/lib/marble/ElevationWidget.ui:19
 msgctxt "ElevationWidget|"
 msgid "Elevation:"
-msgstr "Převýšení:"
+msgstr "Nadmořská výška:"
 
 #: src/lib/marble/ElevationWidget.ui:26
 msgctxt "ElevationWidget|"
@@ -5206,11 +5208,15 @@ msgid ""
 "future. If you want to alter the default map editor later, you can do so in "
 "the Marble Settings."
 msgstr ""
+"Deaktivujte tuto možnost, aby se při příštím spuštění znovu zobrazila výzva "
+"k výběru editoru map. V opačném případě se váš výběr uloží a v budoucnu se "
+"bude používat automaticky. Pokud budete chtít výchozí editor map později "
+"změnit, můžete tak učinit v nastavení aplikace Marble."
 
 #: src/lib/marble/ExternalEditor.ui:51
 msgctxt "ExternalEditor|"
 msgid "Make my selection the default map editor"
-msgstr ""
+msgstr "Nastavit můj výběr jako výchozí editor map"
 
 #: src/lib/marble/ExternalEditor.ui:69
 msgctxt "ExternalEditor|"
@@ -5237,6 +5243,8 @@ msgid ""
 "Merkaartor is an OpenStreetMap editor that is powerful and easy to use. It "
 "integrates well into the used workspace."
 msgstr ""
+"Merkaartor je výkonný a snadno použitelný editor pro OpenStreetMap. Dobře se "
+"integruje do stávajícího pracovního prostředí."
 
 #: src/lib/marble/ExternalEditorDialog.cpp:92
 #: src/lib/marble/ExternalEditorDialog.cpp:101
@@ -5244,6 +5252,7 @@ msgstr ""
 msgctxt "Marble::ExternalEditorDialog|"
 msgid "Please ask your system administrator to install %1 on your system."
 msgstr ""
+"Požádejte prosím správce systému, aby do vašeho systému nainstaloval %1."
 
 #: src/lib/marble/ExternalEditorDialog.cpp:98
 msgctxt "Marble::ExternalEditorDialog|"
@@ -5253,6 +5262,11 @@ msgid ""
 "systems for which Java is available but does not integrate well into the "
 "workspace. A Java SE-compatible runtime is required."
 msgstr ""
+"JOSM je výkonný editor OpenStreetMap, jehož používání je složitější než u "
+"jiných editorů. Je postaven na platformě Java, a proto běží na všech "
+"systémech, na nichž je Java k dispozici, avšak není dobře integrován do "
+"pracovního prostředí. Je nutné mít nainstalované běhové prostředí "
+"kompatibilní s Java SE."
 
 #: src/lib/marble/ExternalEditorDialog.cpp:108
 msgctxt "Marble::ExternalEditorDialog|"
@@ -5260,6 +5274,9 @@ msgid ""
 "iD is a very easy to use OpenStreetMap editor, though lacks the power of "
 "Merkaartor and JOSM. It runs on all platforms with a web browser."
 msgstr ""
+"iD je velmi snadno použitelný editor OpenStreetMap, i když mu chybí "
+"výkonnost programů Merkaartor a JOSM. Funguje na všech platformách s webovým "
+"prohlížečem."
 
 #: src/lib/marble/FileViewWidget.cpp:69
 msgctxt "QObject|"
@@ -5314,7 +5331,7 @@ msgstr "Odraz"
 #: src/lib/marble/FlyToEditWidget.cpp:80
 msgctxt "Marble::FlyToEditWidget|"
 msgid "Current map center"
-msgstr ""
+msgstr "Současný střed mapy"
 
 #: src/lib/marble/FormattedTextWidget.cpp:180
 msgctxt "Marble::FormattedTextWidget|"
@@ -5527,7 +5544,7 @@ msgstr "Město"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:344
 msgctxt "GeoDataPlacemark|"
 msgid "County Capital"
-msgstr ""
+msgstr "Hlavní město okresu"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:322
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:330
@@ -5535,7 +5552,7 @@ msgstr ""
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:346
 msgctxt "GeoDataPlacemark|"
 msgid "State Capital"
-msgstr ""
+msgstr "Hlavní město státu"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:324
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:332
@@ -5619,7 +5636,7 @@ msgstr "Satelitní"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:384
 msgctxt "GeoDataPlacemark|"
 msgid "City Capital"
-msgstr ""
+msgstr "Hlavní město"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:386
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:398
@@ -5651,7 +5668,7 @@ msgstr "Město"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:396
 msgctxt "GeoDataPlacemark|"
 msgid "Town Capital"
-msgstr ""
+msgstr "Hlavní město"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:400
 msgctxt "GeoDataPlacemark|"
@@ -5661,7 +5678,7 @@ msgstr "Vesnice"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:402
 msgctxt "GeoDataPlacemark|"
 msgid "Village Capital"
-msgstr ""
+msgstr "Hlavní vesnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:406
 msgctxt "GeoDataPlacemark|"
@@ -5686,7 +5703,7 @@ msgstr "Beach"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:414
 msgctxt "GeoDataPlacemark|"
 msgid "Wetland"
-msgstr ""
+msgstr "Bažiny"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:416
 msgctxt "GeoDataPlacemark|"
@@ -5696,12 +5713,12 @@ msgstr "Ledovec"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:418
 msgctxt "GeoDataPlacemark|"
 msgid "Ice Shelf"
-msgstr ""
+msgstr "Ledový šelf"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:420
 msgctxt "GeoDataPlacemark|"
 msgid "Scrub"
-msgstr ""
+msgstr "Keř"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:422
 msgctxt "GeoDataPlacemark|"
@@ -5711,12 +5728,12 @@ msgstr "Útes"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:424
 msgctxt "GeoDataPlacemark|"
 msgid "Heath"
-msgstr ""
+msgstr "Vřesoviště"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:426
 msgctxt "GeoDataPlacemark|"
 msgid "Traffic Signals"
-msgstr ""
+msgstr "Dopravní semafory"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:428
 msgctxt "GeoDataPlacemark|"
@@ -5758,7 +5775,7 @@ msgstr "Cyklistická stezka"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:444
 msgctxt "GeoDataPlacemark|"
 msgid "Service Road"
-msgstr ""
+msgstr "Obslužná silnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:446
 msgctxt "GeoDataPlacemark|"
@@ -5768,12 +5785,12 @@ msgstr "Silnice"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:448
 msgctxt "GeoDataPlacemark|"
 msgid "Residential Road"
-msgstr ""
+msgstr "Obytná silnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:450
 msgctxt "GeoDataPlacemark|"
 msgid "Living Street"
-msgstr ""
+msgstr "Živá ulice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:452
 msgctxt "GeoDataPlacemark|"
@@ -5783,7 +5800,7 @@ msgstr "Silnice bez zařazení"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:454
 msgctxt "GeoDataPlacemark|"
 msgid "Tertiary Link Road"
-msgstr ""
+msgstr "Spojovací silnice třetí třídy"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:456
 msgctxt "GeoDataPlacemark|"
@@ -5793,7 +5810,7 @@ msgstr "Silnice třetí třídy"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:458
 msgctxt "GeoDataPlacemark|"
 msgid "Secondary Link Road"
-msgstr ""
+msgstr "Vedlejší spojovací silnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:460
 msgctxt "GeoDataPlacemark|"
@@ -5803,7 +5820,7 @@ msgstr "Vedlejší silnice"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:462
 msgctxt "GeoDataPlacemark|"
 msgid "Primary Link Road"
-msgstr ""
+msgstr "Hlavni spojovací silnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:464
 msgctxt "GeoDataPlacemark|"
@@ -5813,12 +5830,12 @@ msgstr "Hlavní silnice"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:466
 msgctxt "GeoDataPlacemark|"
 msgid "Raceway"
-msgstr ""
+msgstr "Závodní dráha"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:468
 msgctxt "GeoDataPlacemark|"
 msgid "Trunk Link Road"
-msgstr ""
+msgstr "Spojovací páteřní silnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:470
 msgctxt "GeoDataPlacemark|"
@@ -5828,7 +5845,7 @@ msgstr "Páteřní komunikace"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:472
 msgctxt "GeoDataPlacemark|"
 msgid "Motorway Link Road"
-msgstr ""
+msgstr "Spojovací dálnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:474
 msgctxt "GeoDataPlacemark|"
@@ -5838,7 +5855,7 @@ msgstr "Dálnice"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:476
 msgctxt "GeoDataPlacemark|"
 msgid "Corridor"
-msgstr ""
+msgstr "Chodba"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:478
 msgctxt "GeoDataPlacemark|"
@@ -5848,7 +5865,7 @@ msgstr "Budova"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:480
 msgctxt "GeoDataPlacemark|"
 msgid "Camping"
-msgstr ""
+msgstr "Kemp"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:482
 msgctxt "GeoDataPlacemark|"
@@ -5868,12 +5885,12 @@ msgstr "Motel"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:488
 msgctxt "GeoDataPlacemark|"
 msgid "Youth Hostel"
-msgstr ""
+msgstr "Mládežnická ubytovna"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:490
 msgctxt "GeoDataPlacemark|"
 msgid "Guest House"
-msgstr ""
+msgstr "Penzion"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:492
 msgctxt "GeoDataPlacemark|"
@@ -5908,7 +5925,7 @@ msgstr "Sloupec"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:504
 msgctxt "GeoDataPlacemark|"
 msgid "Biergarten"
-msgstr ""
+msgstr "Pivní zahrádka"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:506
 msgctxt "GeoDataPlacemark|"
@@ -5983,12 +6000,12 @@ msgstr "Nouzový telefon"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:534
 msgctxt "GeoDataPlacemark|"
 msgid "Mountain Rescue"
-msgstr ""
+msgstr "Horská záchranná služba"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:536
 msgctxt "GeoDataPlacemark|"
 msgid "Water Park"
-msgstr ""
+msgstr "Vodní park"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:538
 msgctxt "GeoDataPlacemark|"
@@ -6053,7 +6070,7 @@ msgstr "Recyklace"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:562
 msgctxt "GeoDataPlacemark|"
 msgid "Shelter"
-msgstr ""
+msgstr "Úkryt"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:564
 msgctxt "GeoDataPlacemark|"
@@ -6093,7 +6110,7 @@ msgstr "Dobíjecí stanice"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:578
 msgctxt "GeoDataPlacemark|"
 msgid "Car Wash"
-msgstr ""
+msgstr "Automyčka"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:580
 msgctxt "GeoDataPlacemark|"
@@ -6113,7 +6130,7 @@ msgstr "Brána"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:586
 msgctxt "GeoDataPlacemark|"
 msgid "Lift Gate"
-msgstr ""
+msgstr "Zvedací plošina"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:588
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:1004
@@ -6134,7 +6151,7 @@ msgstr "Strom"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:596
 msgctxt "GeoDataPlacemark|"
 msgid "Cave Entrance"
-msgstr ""
+msgstr "Vchod do jeskyně"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:598
 msgctxt "GeoDataPlacemark|"
@@ -6154,7 +6171,7 @@ msgstr "Supermarket"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:604
 msgctxt "GeoDataPlacemark|"
 msgid "Liquor Store"
-msgstr ""
+msgstr "Obchod s alkoholem"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:606
 msgctxt "GeoDataPlacemark|"
@@ -6174,7 +6191,7 @@ msgstr "Konfekce"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:612
 msgctxt "GeoDataPlacemark|"
 msgid "Convenience Shop"
-msgstr ""
+msgstr "Obchod s potravinami"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:614
 msgctxt "GeoDataPlacemark|"
@@ -6184,12 +6201,12 @@ msgstr "Zelinářství"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:616
 msgctxt "GeoDataPlacemark|"
 msgid "Seafood Shop"
-msgstr ""
+msgstr "Obchod s mořskými plody"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:618
 msgctxt "GeoDataPlacemark|"
 msgid "Department Store"
-msgstr ""
+msgstr "Obchodní dům"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:620
 msgctxt "GeoDataPlacemark|"
@@ -6199,37 +6216,37 @@ msgstr "Kiosek"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:622
 msgctxt "GeoDataPlacemark|"
 msgid "Bag Shop"
-msgstr ""
+msgstr "Obchod s taškami"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:624
 msgctxt "GeoDataPlacemark|"
 msgid "Clothes Shop"
-msgstr ""
+msgstr "Obchod s oblečením"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:626
 msgctxt "GeoDataPlacemark|"
 msgid "Fashion Shop"
-msgstr ""
+msgstr "Obchod s módou"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:628
 msgctxt "GeoDataPlacemark|"
 msgid "Jewelry Shop"
-msgstr ""
+msgstr "Klenotnictví"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:630
 msgctxt "GeoDataPlacemark|"
 msgid "Shoe Shop"
-msgstr ""
+msgstr "Obchod s obuví"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:632
 msgctxt "GeoDataPlacemark|"
 msgid "Variety Store"
-msgstr ""
+msgstr "Smíšený obchod"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:634
 msgctxt "GeoDataPlacemark|"
 msgid "Beauty Services"
-msgstr ""
+msgstr "Kosmetické služby"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:636
 msgctxt "GeoDataPlacemark|"
@@ -6260,7 +6277,7 @@ msgstr "Parfumerie"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:650
 msgctxt "GeoDataPlacemark|"
 msgid "Hardware Store"
-msgstr ""
+msgstr "Železářství"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:648
 msgctxt "GeoDataPlacemark|"
@@ -6270,32 +6287,32 @@ msgstr "Květinářství"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:652
 msgctxt "GeoDataPlacemark|"
 msgid "Furniture Store"
-msgstr ""
+msgstr "Obchod s nábytkem"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:654
 msgctxt "GeoDataPlacemark|"
 msgid "Electronics Shop"
-msgstr ""
+msgstr "Obchod s elektronikou"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:656
 msgctxt "GeoDataPlacemark|"
 msgid "Mobile Phone Shop"
-msgstr ""
+msgstr "Obchod s mobilními telefony"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:658
 msgctxt "GeoDataPlacemark|"
 msgid "Bicycle Shop"
-msgstr ""
+msgstr "Obchod s jízdními koly"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:660
 msgctxt "GeoDataPlacemark|"
 msgid "Car Dealer"
-msgstr ""
+msgstr "Autosalon"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:662
 msgctxt "GeoDataPlacemark|"
 msgid "Car Repair Shop"
-msgstr ""
+msgstr "Autoservis"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:664
 msgctxt "GeoDataPlacemark|"
@@ -6305,52 +6322,52 @@ msgstr "Náhradní součástky do auta"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:666
 msgctxt "GeoDataPlacemark|"
 msgid "Motorcycle Shop"
-msgstr ""
+msgstr "Obchod s motocykly"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:668
 msgctxt "GeoDataPlacemark|"
 msgid "Outdoor Shop"
-msgstr ""
+msgstr "Obchod s outdoorovým vybavením"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:670
 msgctxt "GeoDataPlacemark|"
 msgid "Sports Shop"
-msgstr ""
+msgstr "Obchod se sportovním vybavením"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:672
 msgctxt "GeoDataPlacemark|"
 msgid "Printing Services"
-msgstr ""
+msgstr "Tiskové služby"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:674
 msgctxt "GeoDataPlacemark|"
 msgid "Art Shop"
-msgstr ""
+msgstr "Obchod s uměním"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:676
 msgctxt "GeoDataPlacemark|"
 msgid "Musical Instrument Shop"
-msgstr ""
+msgstr "Obchod s hudebními nástroji"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:678
 msgctxt "GeoDataPlacemark|"
 msgid "Photo Shop"
-msgstr ""
+msgstr "Fotoateliér"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:680
 msgctxt "GeoDataPlacemark|"
 msgid "Bookshop"
-msgstr ""
+msgstr "Knihkupectví"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:682
 msgctxt "GeoDataPlacemark|"
 msgid "Gift Shop"
-msgstr ""
+msgstr "Obchod se suvenýry"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:684
 msgctxt "GeoDataPlacemark|"
 msgid "Stationery"
-msgstr ""
+msgstr "Kancelářské potřeby"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:686
 msgctxt "GeoDataPlacemark|"
@@ -6360,12 +6377,12 @@ msgstr "Prádelna"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:688
 msgctxt "GeoDataPlacemark|"
 msgid "Pet Shop"
-msgstr ""
+msgstr "Zverimex"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:690
 msgctxt "GeoDataPlacemark|"
 msgid "Toy Store"
-msgstr ""
+msgstr "Hračkářství"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:692
 msgctxt "GeoDataPlacemark|"
@@ -6375,27 +6392,27 @@ msgstr "Cestovní agentura"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:694
 msgctxt "GeoDataPlacemark|"
 msgid "Deli"
-msgstr ""
+msgstr "Občerstvení"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:696
 msgctxt "GeoDataPlacemark|"
 msgid "Tobacco Shop"
-msgstr ""
+msgstr "Obchod s tabákem"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:698
 msgctxt "GeoDataPlacemark|"
 msgid "Tea Shop"
-msgstr ""
+msgstr "Čajovna"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:700
 msgctxt "GeoDataPlacemark|"
 msgid "Computer Shop"
-msgstr ""
+msgstr "Obchod s počítači"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:702
 msgctxt "GeoDataPlacemark|"
 msgid "Garden Centre"
-msgstr ""
+msgstr "Zahradní centrum"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:704
 msgctxt "GeoDataPlacemark|"
@@ -6480,7 +6497,7 @@ msgstr "Divadlo"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:736
 msgctxt "GeoDataPlacemark|"
 msgid "Theme Park"
-msgstr ""
+msgstr "Zábavní park"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:738
 msgctxt "GeoDataPlacemark|"
@@ -6495,22 +6512,22 @@ msgstr "Zoo"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:742
 msgctxt "GeoDataPlacemark|"
 msgid "Alpine Hut"
-msgstr ""
+msgstr "Horská chata"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:744
 msgctxt "GeoDataPlacemark|"
 msgid "Wilderness Hut"
-msgstr ""
+msgstr "Chata v divočině"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:746
 msgctxt "GeoDataPlacemark|"
 msgid "Memorial"
-msgstr ""
+msgstr "Památník"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:748
 msgctxt "GeoDataPlacemark|"
 msgid "Aerodrome"
-msgstr ""
+msgstr "Letiště"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:750
 msgctxt "GeoDataPlacemark|"
@@ -6520,7 +6537,7 @@ msgstr "Helipad"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:752
 msgctxt "GeoDataPlacemark|"
 msgid "Airport Gate"
-msgstr ""
+msgstr "Letištní brána"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:754
 msgctxt "GeoDataPlacemark|"
@@ -6555,7 +6572,7 @@ msgstr "Autobusová zastávka"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:766
 msgctxt "GeoDataPlacemark|"
 msgid "Car Sharing"
-msgstr ""
+msgstr "Sdílení aut"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:768
 msgctxt "GeoDataPlacemark|"
@@ -6590,12 +6607,12 @@ msgstr "Půjčovna vozů"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:780
 msgctxt "GeoDataPlacemark|"
 msgid "Ski Rental"
-msgstr ""
+msgstr "Půjčovna lyží"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:782
 msgctxt "GeoDataPlacemark|"
 msgid "Taxi Rank"
-msgstr ""
+msgstr "Stanoviště taxi"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:784
 msgctxt "GeoDataPlacemark|"
@@ -6625,7 +6642,7 @@ msgstr "Vstup do metra"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:794
 msgctxt "GeoDataPlacemark|"
 msgid "Speed Camera"
-msgstr ""
+msgstr "Rychlostní radar"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:796
 msgctxt "GeoDataPlacemark|"
@@ -6635,7 +6652,7 @@ msgstr "Modlitebna"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:798
 msgctxt "GeoDataPlacemark|"
 msgid "Bahai"
-msgstr ""
+msgstr "Bahai"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:800
 msgctxt "GeoDataPlacemark|"
@@ -6680,7 +6697,7 @@ msgstr "Sikhská"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:816
 msgctxt "GeoDataPlacemark|"
 msgid "Taoist"
-msgstr ""
+msgstr "Taoistická"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:818
 msgctxt "GeoDataPlacemark|"
@@ -6690,7 +6707,7 @@ msgstr "Golfové hřiště"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:820
 msgctxt "GeoDataPlacemark|"
 msgid "Marina"
-msgstr ""
+msgstr "Marina"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:822
 msgctxt "GeoDataPlacemark|"
@@ -6725,7 +6742,7 @@ msgstr "Plavecký bazén"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:836
 msgctxt "GeoDataPlacemark|"
 msgid "Miniature Golf Course"
-msgstr ""
+msgstr "Hřiště na minigolf"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:838
 msgctxt "GeoDataPlacemark|"
@@ -6735,7 +6752,7 @@ msgstr "Pozemky"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:840
 msgctxt "GeoDataPlacemark|"
 msgid "Basin"
-msgstr ""
+msgstr "Basin"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:842
 msgctxt "GeoDataPlacemark|"
@@ -6780,7 +6797,7 @@ msgstr "Industriál"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:858
 msgctxt "GeoDataPlacemark|"
 msgid "Landfill"
-msgstr ""
+msgstr "Skládka"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:860
 msgctxt "GeoDataPlacemark|"
@@ -6830,12 +6847,12 @@ msgstr "Vinice"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:878
 msgctxt "GeoDataPlacemark|"
 msgid "Rail"
-msgstr ""
+msgstr "Železnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:880
 msgctxt "GeoDataPlacemark|"
 msgid "Narrow Gauge"
-msgstr ""
+msgstr "Úzký rozchod"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:882
 msgctxt "GeoDataPlacemark|"
@@ -6845,12 +6862,12 @@ msgstr "Tramvaj"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:884
 msgctxt "GeoDataPlacemark|"
 msgid "Light Rail"
-msgstr ""
+msgstr "Tramvaj"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:886
 msgctxt "GeoDataPlacemark|"
 msgid "Abandoned Railway"
-msgstr ""
+msgstr "Opuštěná železnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:888
 msgctxt "GeoDataPlacemark|"
@@ -6860,17 +6877,17 @@ msgstr "Podzemní dráha"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:890
 msgctxt "GeoDataPlacemark|"
 msgid "Preserved Railway"
-msgstr ""
+msgstr "Zachovalá železnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:892
 msgctxt "GeoDataPlacemark|"
 msgid "Miniature Railway"
-msgstr ""
+msgstr "Miniaturní železnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:894
 msgctxt "GeoDataPlacemark|"
 msgid "Railway Construction"
-msgstr ""
+msgstr "Výstavba železnice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:896
 msgctxt "GeoDataPlacemark|"
@@ -6880,7 +6897,7 @@ msgstr "Jednokolejka"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:898
 msgctxt "GeoDataPlacemark|"
 msgid "Funicular Railway"
-msgstr ""
+msgstr "Lanová dráha"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:900
 msgctxt "GeoDataPlacemark|"
@@ -6890,178 +6907,178 @@ msgstr "Trafostanice"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:902
 msgctxt "GeoDataPlacemark|"
 msgid "Aerialway Station"
-msgstr ""
+msgstr "Stanice lanovky"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:904
 msgctxt ""
 "GeoDataPlacemark|A pylon supporting the aerialway cable e.g. on a ski lift"
 msgid "Pylon"
-msgstr ""
+msgstr "Pylon"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:906
 msgctxt "GeoDataPlacemark|"
 msgid "Cable Car"
-msgstr ""
+msgstr "Kabina lanovky"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:908
 msgctxt "GeoDataPlacemark|"
 msgid "Gondola"
-msgstr ""
+msgstr "Gondola"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:910
 msgctxt "GeoDataPlacemark|"
 msgid "Chair Lift"
-msgstr ""
+msgstr "Sedačková lanovka"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:912
 msgctxt "GeoDataPlacemark|"
 msgid "Mixed Lift"
-msgstr ""
+msgstr "Smíšená lanovka"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:914
 msgctxt "GeoDataPlacemark|"
 msgid "Drag Lift"
-msgstr ""
+msgstr "Vlek"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:916
 msgctxt "GeoDataPlacemark|"
 msgid "T-Bar"
-msgstr ""
+msgstr "T-Bar"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:918
 msgctxt "GeoDataPlacemark|"
 msgid "J-Bar"
-msgstr ""
+msgstr "J-Bar"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:920
 msgctxt "GeoDataPlacemark|"
 msgid "Platter"
-msgstr ""
+msgstr "Talíř"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:922
 msgctxt "GeoDataPlacemark|"
 msgid "Rope Tow"
-msgstr ""
+msgstr "Lanový vlek"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:924
 msgctxt "GeoDataPlacemark|"
 msgid "Magic Carpet"
-msgstr ""
+msgstr "Pohyblivý koberec"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:926
 msgctxt "GeoDataPlacemark|"
 msgid "Zip Line"
-msgstr ""
+msgstr "Lanová dráha"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:928
 msgctxt "GeoDataPlacemark|"
 msgid "Goods"
-msgstr ""
+msgstr "Zboží"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:930
 msgctxt "GeoDataPlacemark|"
 msgid "Downhill Piste"
-msgstr ""
+msgstr "Sjezdovka"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:932
 msgctxt "GeoDataPlacemark|"
 msgid "Nordic Piste"
-msgstr ""
+msgstr "Severská sjezdovka"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:934
 msgctxt "GeoDataPlacemark|"
 msgid "Skitour"
-msgstr ""
+msgstr "Lyžařská túra"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:936
 msgctxt "GeoDataPlacemark|"
 msgid "Sled Piste"
-msgstr ""
+msgstr "Sáňkařská dráha"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:938
 msgctxt "GeoDataPlacemark|"
 msgid "Winter Hike"
-msgstr ""
+msgstr "Zimní túra"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:940
 msgctxt "GeoDataPlacemark|"
 msgid "Sleigh Piste"
-msgstr ""
+msgstr "Sáňkařská dráha"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:942
 msgctxt "GeoDataPlacemark|"
 msgid "Ice Skate"
-msgstr ""
+msgstr "Bruslení"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:944
 msgctxt "GeoDataPlacemark|"
 msgid "Snow Park"
-msgstr ""
+msgstr "Sněžný park"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:946
 msgctxt "GeoDataPlacemark|"
 msgid "Ski Playground"
-msgstr ""
+msgstr "Lyžařské hřiště"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:948
 msgctxt "GeoDataPlacemark|"
 msgid "Ski Jump"
-msgstr ""
+msgstr "Skokanský můstek"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:950
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 1)"
-msgstr ""
+msgstr "Správní hranice (úroveň 1)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:952
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 2)"
-msgstr ""
+msgstr "Správní hranice (úroveň 2)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:954
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 3)"
-msgstr ""
+msgstr "Správní hranice (úroveň 3)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:956
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 4)"
-msgstr ""
+msgstr "Správní hranice (úroveň 4)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:958
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 5)"
-msgstr ""
+msgstr "Správní hranice (úroveň 5)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:960
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 6)"
-msgstr ""
+msgstr "Správní hranice (úroveň 6)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:962
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 7)"
-msgstr ""
+msgstr "Správní hranice (úroveň 7)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:964
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 8)"
-msgstr ""
+msgstr "Správní hranice (úroveň 8)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:966
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 9)"
-msgstr ""
+msgstr "Správní hranice (úroveň 9)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:968
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 10)"
-msgstr ""
+msgstr "Správní hranice (úroveň 10)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:970
 msgctxt "GeoDataPlacemark|"
 msgid "Admin Boundary (Level 11)"
-msgstr ""
+msgstr "Správní hranice (úroveň 11)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:972
 msgctxt "GeoDataPlacemark|"
@@ -7071,7 +7088,7 @@ msgstr "Hranice (mořské)"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:974
 msgctxt "GeoDataPlacemark|"
 msgid "Land Mass"
-msgstr ""
+msgstr "Plocha pevniny"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:976
 msgctxt "GeoDataPlacemark|"
@@ -7081,27 +7098,27 @@ msgstr "Obydlená oblast"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:978
 msgctxt "GeoDataPlacemark|"
 msgid "International Date Line"
-msgstr ""
+msgstr "Mezinárodní datová hranice"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:980
 msgctxt "GeoDataPlacemark|"
 msgid "Bathymetry"
-msgstr ""
+msgstr "Batymetrie"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:982
 msgctxt "GeoDataPlacemark|"
 msgid "Canal"
-msgstr ""
+msgstr "Kanál"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:984
 msgctxt "GeoDataPlacemark|"
 msgid "Drain"
-msgstr ""
+msgstr "Kanalizační odtok"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:986
 msgctxt "GeoDataPlacemark|"
 msgid "Ditch"
-msgstr ""
+msgstr "Příkop"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:988
 msgctxt "GeoDataPlacemark|"
@@ -7116,19 +7133,19 @@ msgstr "Řeka"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:992
 msgctxt "GeoDataPlacemark|"
 msgid "Weir"
-msgstr ""
+msgstr "Přehrada"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:994
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:996
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:998
 msgctxt "GeoDataPlacemark|"
 msgid "Crosswalk"
-msgstr ""
+msgstr "Přechod pro chodce"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:1000
 msgctxt "GeoDataPlacemark|"
 msgid "Railway Crossing"
-msgstr ""
+msgstr "Železniční přejezd"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:1002
 msgctxt "GeoDataPlacemark|"
@@ -7185,12 +7202,12 @@ msgstr "*"
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:211
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Detour"
-msgstr ""
+msgstr "Objížďka"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:214
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Ferry Route"
-msgstr ""
+msgstr "Trasa trajektu"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:217
 msgctxt "GeoLineStringGraphicsItem|"
@@ -7220,22 +7237,22 @@ msgstr "Trolejbus"
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:232
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Bicycle Route"
-msgstr ""
+msgstr "Cyklotrasa"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:235
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Mountainbike Route"
-msgstr ""
+msgstr "Trasa pro horské kolo"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:238
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Walking Route"
-msgstr ""
+msgstr "Pěší trasa"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:241
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Hiking Route"
-msgstr ""
+msgstr "Turistická trasa"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:244
 msgctxt "GeoLineStringGraphicsItem|"
@@ -7245,27 +7262,27 @@ msgstr "Koňská stezka"
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:247
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Inline Skates Route"
-msgstr ""
+msgstr "Trasa pro inline brusle"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:250
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Downhill Piste"
-msgstr ""
+msgstr "Sjezdovka"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:253
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Nordic Ski Trail"
-msgstr ""
+msgstr "Trasa pro běžecké lyžování"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:256
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Skitour"
-msgstr ""
+msgstr "Lyžařská túra"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:259
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Sled Trail"
-msgstr ""
+msgstr "Sáňkařská dráha"
 
 #: src/lib/marble/geodata/handlers/dgml/DgmlMaximumTagHandler.cpp:35
 #, qt-format
@@ -7286,19 +7303,25 @@ msgid "Parsing failed line %1. Still %n unclosed tag(s) after document end. "
 msgid_plural ""
 "Parsing failed line %1. Still %n unclosed tag(s) after document end. "
 msgstr[0] ""
+"Zpracování řádku %1 se nezdařilo. Po konci dokumentu zůstává ještě %n "
+"neuzavřená značka. "
 msgstr[1] ""
+"Zpracování řádku %1 se nezdařilo. Po konci dokumentu zůstává ještě %n "
+"neuzavřené značky. "
 msgstr[2] ""
+"Zpracování řádku %1 se nezdařilo. Po konci dokumentu zůstává ještě %n "
+"neuzavřených značek. "
 
 #: src/lib/marble/geodata/parser/GeoParser.cpp:123
 #, qt-format
 msgctxt "QObject|"
 msgid "Error parsing file at line: %1 and column %2 . "
-msgstr ""
+msgstr "Chyba při zpracování souboru v řádku: %1 a sloupci %2. "
 
 #: src/lib/marble/geodata/parser/GeoParser.cpp:124
 msgctxt "QObject|"
 msgid "This is an Invalid File"
-msgstr ""
+msgstr "Toto je neplatný soubor"
 
 #: src/lib/marble/GeoDataTreeModel.cpp:156
 msgctxt "Marble::GeoDataTreeModel|"
@@ -7318,7 +7341,7 @@ msgstr "Popularita"
 #: src/lib/marble/GeoDataTreeModel.cpp:162
 msgctxt "Marble::GeoDataTreeModel|Popularity index"
 msgid "PopIndex"
-msgstr ""
+msgstr "PopIndex"
 
 #: src/lib/marble/GeoDataTreeModel.cpp:232
 msgctxt "Marble::GeoDataTreeModel|"
@@ -7339,16 +7362,16 @@ msgstr "Domů"
 #: src/lib/marble/GoToDialog.cpp:358
 msgctxt "Marble::GoToDialog|"
 msgid "Address or search term"
-msgstr ""
+msgstr "Adresa nebo hledaný výraz"
 
 #: src/lib/marble/GoToDialog.cpp:436
 #, qt-format
 msgctxt "QObject|Number of search results"
 msgid "%n result(s) found."
 msgid_plural "%n result(s) found."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%n nalezený výsledek."
+msgstr[1] "%n nalezené výsledky."
+msgstr[2] "%n nalezených výsledků."
 
 #: src/lib/marble/GoToDialog.ui:14
 msgctxt "GoTo|"
@@ -7521,7 +7544,7 @@ msgstr "Otevřít"
 #: src/lib/marble/MapThemeDownloadDialog.ui:14
 msgctxt "MapThemeDownloadDialog|"
 msgid "Install Maps"
-msgstr ""
+msgstr "Instalace map"
 
 #: src/lib/marble/MapThemeManager.cpp:374
 msgctxt "QObject|"
@@ -7531,12 +7554,12 @@ msgstr "Název"
 #: src/lib/marble/MapViewWidget.cpp:114
 msgctxt "Marble::MapViewWidget|"
 msgid "Globe View"
-msgstr ""
+msgstr "Globální pohled"
 
 #: src/lib/marble/MapViewWidget.cpp:118
 msgctxt "Marble::MapViewWidget|"
 msgid "Spherical view"
-msgstr ""
+msgstr "Sférický pohled"
 
 #: src/lib/marble/MapViewWidget.cpp:124 src/lib/marble/MapViewWidget.cpp:131
 msgctxt "Marble::MapViewWidget|"
@@ -7551,7 +7574,7 @@ msgstr "Obyčejný pohled"
 #: src/lib/marble/MapViewWidget.cpp:139
 msgctxt "Marble::MapViewWidget|"
 msgid "Gnomonic view"
-msgstr ""
+msgstr "Gnomonický pohled"
 
 #: src/lib/marble/MapViewWidget.cpp:143
 msgctxt "Marble::MapViewWidget|"
@@ -7561,22 +7584,22 @@ msgstr "Stereografický pohled"
 #: src/lib/marble/MapViewWidget.cpp:147
 msgctxt "Marble::MapViewWidget|"
 msgid "Lambert Azimuthal Equal-Area view"
-msgstr ""
+msgstr "Lambertův azimutální rovnoplošný projekční pohled"
 
 #: src/lib/marble/MapViewWidget.cpp:151
 msgctxt "Marble::MapViewWidget|"
 msgid "Azimuthal Equidistant view"
-msgstr ""
+msgstr "Azimutální ekvidistantní pohled"
 
 #: src/lib/marble/MapViewWidget.cpp:155
 msgctxt "Marble::MapViewWidget|"
 msgid "Perspective Globe view"
-msgstr ""
+msgstr "Perspektivní globální pohled"
 
 #: src/lib/marble/MapViewWidget.cpp:611
 msgctxt "Marble::MapViewWidget|"
 msgid "&Show Large Icons"
-msgstr ""
+msgstr "Zob&razit velké ikony"
 
 #: src/lib/marble/MapViewWidget.cpp:614
 msgctxt "Marble::MapViewWidget|"
@@ -7591,7 +7614,7 @@ msgstr "&Vytvořit novou mapu..."
 #: src/lib/marble/MapViewWidget.cpp:621
 msgctxt "Marble::MapViewWidget|"
 msgid "&Delete Map Theme"
-msgstr ""
+msgstr "Sma&zat motiv mapy"
 
 #: src/lib/marble/MapViewWidget.cpp:628
 msgctxt "Marble::MapViewWidget|"
@@ -7652,7 +7675,7 @@ msgstr "Azimutální ekvidistanční"
 #: src/lib/marble/MapViewWidget.ui:104
 msgctxt "MapViewWidget|"
 msgid "Vertical Perspective Globe"
-msgstr ""
+msgstr "Glóbus s vertikální perspektivou"
 
 #: src/lib/marble/MapViewWidget.ui:126
 msgctxt "MapViewWidget|"
@@ -7682,7 +7705,7 @@ msgstr "Chyba při zpracování"
 #: src/lib/marble/MapWizard.cpp:287
 msgctxt "Marble::MapWizard|"
 msgid "Wizard cannot parse server's response"
-msgstr ""
+msgstr "Průvodce nemůže zpracovat odpověď serveru"
 
 #: src/lib/marble/MapWizard.cpp:291
 msgctxt "Marble::MapWizard|"
@@ -7693,19 +7716,19 @@ msgstr "Server není server OWS."
 #: src/lib/marble/MapWizard.cpp:1091
 msgctxt "Marble::MapWizard|"
 msgid "Web Mercator (epsg:3857)"
-msgstr ""
+msgstr "Web Mercator (epsg:3857)"
 
 #: src/lib/marble/MapWizard.cpp:382 src/lib/marble/MapWizard.cpp:812
 #: src/lib/marble/MapWizard.cpp:936
 msgctxt "Marble::MapWizard|"
 msgid "Equirectangular (epsg:4326)"
-msgstr ""
+msgstr "Ekvirektangulární (epsg:4326)"
 
 #: src/lib/marble/MapWizard.cpp:383 src/lib/marble/MapWizard.cpp:814
 #: src/lib/marble/MapWizard.cpp:938
 msgctxt "Marble::MapWizard|"
 msgid "Equirectangular (crs:84)"
-msgstr ""
+msgstr "Ekvirektangulární (epsg:84)"
 
 #: src/lib/marble/MapWizard.cpp:394
 msgctxt "Marble::MapWizard|"
@@ -7742,7 +7765,7 @@ msgstr "%1"
 #, qt-format
 msgctxt "Marble::MapWizard|"
 msgid "The %1 could not be downloaded."
-msgstr ""
+msgstr "%1 se nepodařilo stáhnout."
 
 #: src/lib/marble/MapWizard.cpp:478
 #, qt-format
@@ -7752,6 +7775,9 @@ msgid ""
 "\n"
 "%2"
 msgstr ""
+"%1 se nepodařilo stáhnout. Server odpověděl:\n"
+"\n"
+"%2"
 
 #: src/lib/marble/MapWizard.cpp:557 src/lib/marble/MapWizard.cpp:1480
 #: src/lib/marble/MapWizard.cpp:1481 src/lib/marble/MapWizard.cpp:1490
@@ -7768,12 +7794,12 @@ msgstr "Archivování selhalo"
 #: src/lib/marble/MapWizard.cpp:766
 msgctxt "Marble::MapWizard|"
 msgid "Archiving process cannot be started."
-msgstr ""
+msgstr "Proces archivace nelze spustit."
 
 #: src/lib/marble/MapWizard.cpp:769
 msgctxt "Marble::MapWizard|"
 msgid "Archiving process crashed."
-msgstr ""
+msgstr "Proces archivace se zhroutil."
 
 #: src/lib/marble/MapWizard.cpp:862 src/lib/marble/MapWizard.cpp:868
 #: src/lib/marble/MapWizard.cpp:876
@@ -8052,7 +8078,7 @@ msgstr ""
 #: src/lib/marble/MapWizard.ui:314
 msgctxt "MapWizard|"
 msgid "Tile Projection:"
-msgstr ""
+msgstr "Promítání dlaždic:"
 
 #: src/lib/marble/MapWizard.ui:321
 msgctxt "MapWizard|"
@@ -8427,7 +8453,7 @@ msgid ""
 "aachen.de</a><br /><i>Elevation Profile</i></p>"
 msgstr ""
 "<p>Florian E&szlig;er <a href=\"mailto:f.esser@rwth-aachen.de\">f.esser@rwth-"
-"aachen.de</a><br /><i>Profil elevací</i></p>"
+"aachen.de</a><br /><i>Výškový profil</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:89
 msgctxt "QObject|"
@@ -9770,12 +9796,12 @@ msgstr "Sledovat ukazatel myši"
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:73
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "Use kinetic spinning when dragging the map"
-msgstr ""
+msgstr "Při přetahování mapy použít kinetické otáčení"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:76
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "&Inertial globe rotation"
-msgstr ""
+msgstr "&Inerciální rotace zeměkoule"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:83
 msgctxt "MarbleNavigationSettingsWidget|"
@@ -9809,12 +9835,12 @@ msgstr "&Animovat cestu k cíli"
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:96
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "Use right mouse button to rotate the camera around"
-msgstr ""
+msgstr "Pomocí pravého tlačítka myši otáčet kamerou kolem"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:99
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "&Mouse view rotation"
-msgstr ""
+msgstr "Otoče&ní pohledu myši"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:142
 msgctxt "MarbleNavigationSettingsWidget|"
@@ -10270,7 +10296,7 @@ msgstr "Míle, stopy"
 #: src/lib/marble/MarbleViewSettingsWidget.ui:71
 msgctxt "MarbleViewSettingsWidget|"
 msgid "Nautical miles, Knots"
-msgstr ""
+msgstr "Námořní míle, uzly"
 
 #: src/lib/marble/MarbleViewSettingsWidget.ui:85
 msgctxt "MarbleViewSettingsWidget|"
@@ -10315,7 +10341,7 @@ msgstr "Stupeň (desetinný způsob zápisu)"
 #: src/lib/marble/MarbleViewSettingsWidget.ui:115
 msgctxt "MarbleViewSettingsWidget|"
 msgid "Universal Transverse Mercator (UTM)"
-msgstr ""
+msgstr "Universal Transverse Mercator (UTM)"
 
 #: src/lib/marble/MarbleViewSettingsWidget.ui:126
 msgctxt "MarbleViewSettingsWidget|"
@@ -10560,12 +10586,12 @@ msgstr "Město"
 #: src/lib/marble/MarbleWidgetPopupMenu.cpp:387
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "State Capital"
-msgstr ""
+msgstr "Hlavní město státu"
 
 #: src/lib/marble/MarbleWidgetPopupMenu.cpp:389
 msgctxt "Marble::MarbleWidgetPopupMenu|"
 msgid "County Capital"
-msgstr ""
+msgstr "Hlavní město okresu"
 
 #: src/lib/marble/MarbleWidgetPopupMenu.cpp:391
 msgctxt "Marble::MarbleWidgetPopupMenu|"
@@ -10725,7 +10751,7 @@ msgstr "Nezadán název"
 #: src/lib/marble/osm/OsmRelationEditorDialog.cpp:80
 msgctxt "Marble::OsmRelationEditorDialog|"
 msgid "Please specify a name for this relation."
-msgstr ""
+msgstr "Zadejte prosím název této vazby."
 
 #: src/lib/marble/osm/OsmRelationEditorDialog.cpp:82
 msgctxt "Marble::OsmRelationEditorDialog|"
@@ -10735,12 +10761,12 @@ msgstr "Nezadána žádná značka typu"
 #: src/lib/marble/osm/OsmRelationEditorDialog.cpp:82
 msgctxt "Marble::OsmRelationEditorDialog|"
 msgid "Please add a type tag for this relation."
-msgstr ""
+msgstr "Přidejte prosím k této vazbě značku typu."
 
 #: src/lib/marble/osm/OsmRelationManagerWidget.cpp:59
 msgctxt "Marble::OsmRelationManagerWidget|"
 msgid "New Relation"
-msgstr ""
+msgstr "Nová vazva"
 
 #: src/lib/marble/osm/OsmRelationManagerWidget.cpp:136
 #: src/lib/marble/osm/OsmRelationManagerWidget.cpp:142
@@ -10782,7 +10808,7 @@ msgstr "Přidat vztah"
 #: src/lib/marble/osm/OsmRelationManagerWidget_p.cpp:75
 msgctxt "QObject|"
 msgid "New Relation"
-msgstr ""
+msgstr "Nová vazva"
 
 #: src/lib/marble/osm/OsmTagEditorWidget.cpp:86
 msgctxt "Marble::OsmTagEditorWidget|"
@@ -10819,12 +10845,12 @@ msgstr ">>"
 #: src/lib/marble/osm/OsmTagEditorWidget.ui:80
 msgctxt "OsmTagEditorWidgetPrivate|"
 msgid "Related Tags"
-msgstr ""
+msgstr "Související značky"
 
 #: src/lib/marble/osm/OsmTagEditorWidget_p.cpp:30
 msgctxt "QObject|"
 msgid "Add custom tag..."
-msgstr ""
+msgstr "Přidat vlastní značku..."
 
 #: src/lib/marble/osm/OsmTagEditorWidget_p.cpp:100
 msgctxt "QObject|"
@@ -10879,7 +10905,7 @@ msgstr ""
 #: src/lib/marble/PlacemarkPositionProviderPlugin.cpp:42
 msgctxt "Marble::PlacemarkPositionProviderPlugin|"
 msgid "Placemark"
-msgstr ""
+msgstr "Značka místa"
 
 #: src/lib/marble/PlacemarkPositionProviderPlugin.cpp:52
 msgctxt "Marble::PlacemarkPositionProviderPlugin|"
@@ -11045,6 +11071,9 @@ msgid ""
 "p><p>Applications: Display of seismic and radio data and for use in digital "
 "planetariums.</p>"
 msgstr ""
+"<p><b>Azimutální ekvidistantní projekce</b> (\"rybí oko\")</p><p>Použití: "
+"Zobrazování seismických a rádiových dat a využití v digitálních planetáriích."
+"</p>"
 
 #: src/lib/marble/projections/EquirectProjection.cpp:31
 msgctxt "QObject|"
@@ -11057,6 +11086,8 @@ msgid ""
 "<p><b>Equirectangular Projection</b> (\"Plate carrée\")</p><p>Applications: "
 "De facto standard for global texture data sets for computer software.</p>"
 msgstr ""
+"<p><b>Ekvirektangulární projekce</b> (\"Plate carrée\")</p><p>Použití: De "
+"facto standard pro globální sady textur v počítačovém softwaru.</p>"
 
 #: src/lib/marble/projections/GnomonicProjection.cpp:55
 msgctxt "QObject|"
@@ -11070,6 +11101,9 @@ msgid ""
 "displaying panorama photography. Also used for navigation, radio and seismic "
 "work.</p>"
 msgstr ""
+"<p><b>Gnomonická projekce</b> (\"přímková\")</p><p>Použití: Používá se k "
+"zobrazení panoramatických fotografií. Využívá se také v navigaci, "
+"rozhlasovém vysílání a seismických průzkumech.</p>"
 
 #: src/lib/marble/projections/LambertAzimuthalProjection.cpp:55
 msgctxt "QObject|"
@@ -11082,6 +11116,8 @@ msgid ""
 "<p><b>Lambert Azimuthal Equal-Area Projection</b></p><p>Applications: Used "
 "in structural geology to plot directional data.</p>"
 msgstr ""
+"<p><b>Lambertova azimutální rovno-plošná projekce</b></p><p>Použití: Používá "
+"se ve strukturální geologii k znázornění směrových údajů.</p>"
 
 #: src/lib/marble/projections/MercatorProjection.cpp:33
 msgctxt "QObject|"
@@ -11094,6 +11130,8 @@ msgid ""
 "<p><b>Mercator Projection</b></p><p>Applications: popular standard map "
 "projection for navigation.</p>"
 msgstr ""
+"<p><b>Mercatorova projekce</b></p><p>Použití: oblíbená standardní mapová "
+"projekce pro navigaci.</p>"
 
 #: src/lib/marble/projections/SphericalProjection.cpp:57
 msgctxt "QObject|"
@@ -11107,6 +11145,9 @@ msgid ""
 "perspective projection that is used to display the hemisphere of a globe as "
 "it appears from outer space.</p>"
 msgstr ""
+"<p><b>Ortografická projekce</b> (\"ortogonální\")</p><p>Použití: "
+"Perspektivní projekce, která se používá k zobrazení polokoule globusu tak, "
+"jak ji vidíme z vesmíru.</p>"
 
 #: src/lib/marble/projections/StereographicProjection.cpp:55
 msgctxt "QObject|"
@@ -11119,11 +11160,13 @@ msgid ""
 "<p><b>Stereographic Projection</b> (\"orthogonal\")</p><p>Applications: Used "
 "for planetary cartography, geology and panorama photography.</p>"
 msgstr ""
+"<p><b>Stereografická projekce</b> (\"ortogonální\")</p><p>Použití: Využívá "
+"se v planetární kartografii, geologii a panoramatické fotografii.</p>"
 
 #: src/lib/marble/projections/VerticalPerspectiveProjection.cpp:68
 msgctxt "QObject|"
 msgid "Vertical Perspective Projection"
-msgstr ""
+msgstr "Vertikální perspektivní projekce"
 
 #: src/lib/marble/projections/VerticalPerspectiveProjection.cpp:73
 msgctxt "QObject|"
@@ -11132,6 +11175,9 @@ msgid ""
 "earth as it appears from a relatively short distance above the surface. "
 "Applications: Used for Virtual Globes.</p>"
 msgstr ""
+"<p><b>Vertikální perspektivní projekce</b> (\"ortogonální\")</p><p> "
+"Zobrazuje Zemi tak, jak vypadá z relativně malé vzdálenosti nad povrchem. "
+"Použití: Používá se pro virtuální glóby.</p>"
 
 #: src/lib/marble/QtMarbleConfigDialog.cpp:99
 msgctxt "Marble::QtMarbleConfigDialog|"
@@ -11349,7 +11395,7 @@ msgstr ""
 #, qt-format
 msgctxt "QObject|"
 msgid "Continue on %1."
-msgstr ""
+msgstr "Pokračovat na %1."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:434
 #, qt-format
@@ -11480,7 +11526,7 @@ msgstr ""
 #: src/lib/marble/routing/RoutingManager.cpp:511
 msgctxt "Marble::RoutingManager|"
 msgid "Please use common sense while navigating."
-msgstr ""
+msgstr "Při navigaci se prosím řiďte zdravým rozumem."
 
 #: src/lib/marble/routing/RoutingManager.cpp:512
 msgctxt "Marble::RoutingManager|"
@@ -11919,7 +11965,7 @@ msgstr "Zvětšení"
 #: src/lib/marble/TileLevelRangeWidget.ui:37
 msgctxt "TileLevelRangeWidget|"
 msgid "&Tile level range:"
-msgstr ""
+msgstr "&Rozsah úrovní dlaždic:"
 
 #: src/lib/marble/TileLevelRangeWidget.ui:47
 msgctxt "TileLevelRangeWidget|"
@@ -12698,7 +12744,7 @@ msgstr ""
 #: src/plugins/render/annotate/EditGroundOverlayDialog.cpp:101
 msgctxt "Marble::EditGroundOverlayDialog|"
 msgid "No image specified"
-msgstr ""
+msgstr "Není zadán žádný obrázek"
 
 #: src/plugins/render/annotate/EditGroundOverlayDialog.cpp:101
 msgctxt "Marble::EditGroundOverlayDialog|"
@@ -12939,7 +12985,7 @@ msgstr "Zem. šířka"
 #: src/plugins/render/annotate/NodeModel.cpp:86
 msgctxt "Marble::NodeModel|"
 msgid "Elevation"
-msgstr "Zdvih"
+msgstr "Nadmořská výška"
 
 #: src/plugins/render/aprs/AprsConfigWidget.ui:14
 msgctxt "AprsConfigWidget|"
@@ -13184,7 +13230,7 @@ msgstr "Zbraň 2"
 #: src/plugins/render/crosshairs/CrosshairsConfigWidget.ui:70
 msgctxt "CrosshairsConfigWidget|"
 msgid "Circled"
-msgstr ""
+msgstr "V kruhu"
 
 #: src/plugins/render/crosshairs/CrosshairsConfigWidget.ui:79
 msgctxt "CrosshairsConfigWidget|"
@@ -13504,7 +13550,7 @@ msgstr ""
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileConfigWidget.ui:14
 msgctxt "ElevationProfileConfigWidget|"
 msgid "Configure Elevation Profile Plugin"
-msgstr "Nastavit modul profilu elevací"
+msgstr "Nastavení modulu pro výškový profil"
 
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileConfigWidget.ui:20
 msgctxt "ElevationProfileConfigWidget|"
@@ -13529,7 +13575,7 @@ msgstr "Cesta"
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileContextMenu.cpp:77
 msgctxt "Marble::ElevationProfileContextMenu|"
 msgid "Track: "
-msgstr "Skladba: "
+msgstr "Stopa: "
 
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileContextMenu.cpp:90
 msgctxt "Marble::ElevationProfileContextMenu|"
@@ -13539,12 +13585,12 @@ msgstr ""
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileFloatItem.cpp:95
 msgctxt "Marble::ElevationProfileFloatItem|"
 msgid "Elevation Profile"
-msgstr "Profil elevací"
+msgstr "Výškový profil"
 
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileFloatItem.cpp:100
 msgctxt "Marble::ElevationProfileFloatItem|"
 msgid "&Elevation Profile"
-msgstr "Profil &elevací"
+msgstr "Výškový pr&ofil"
 
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileFloatItem.cpp:115
 msgctxt "Marble::ElevationProfileFloatItem|"
@@ -13597,12 +13643,12 @@ msgstr "nm"
 #: src/plugins/render/elevationprofilemarker/ElevationProfileMarker.cpp:65
 msgctxt "Marble::ElevationProfileMarker|"
 msgid "Elevation Profile Marker"
-msgstr "Značka profilu elevací"
+msgstr "Značka výškového profilu"
 
 #: src/plugins/render/elevationprofilemarker/ElevationProfileMarker.cpp:70
 msgctxt "Marble::ElevationProfileMarker|"
 msgid "&Elevation Profile Marker"
-msgstr "Značka profilu &elevací"
+msgstr "Značka výškového pr&ofilu"
 
 #: src/plugins/render/elevationprofilemarker/ElevationProfileMarker.cpp:85
 msgctxt "Marble::ElevationProfileMarker|"
@@ -13762,7 +13808,7 @@ msgstr "Barva souřadnicové sítě."
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:922
 msgctxt "GraticuleConfigWidget|"
 msgid "&Tropics:"
-msgstr ""
+msgstr "&Obratníky:"
 
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:938
 msgctxt "GraticuleConfigWidget|"
@@ -13792,7 +13838,7 @@ msgstr "Pojme&nované popisky"
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:1408
 msgctxt "GraticuleConfigWidget|"
 msgid "Show Labels for Prime meridian, Equator, Tropics."
-msgstr ""
+msgstr "Zobrazit popisky pro nultý poledník, rovník a obratníky."
 
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:1415
 msgctxt "GraticuleConfigWidget|"
@@ -13822,17 +13868,17 @@ msgstr "Přídavný modul ukazující mřížku souřadnic."
 #: src/plugins/render/graticule/GraticulePlugin.cpp:200
 msgctxt "Marble::GraticulePlugin|"
 msgid "Please choose the color for the coordinate grid."
-msgstr ""
+msgstr "Vyberte prosím barvu pro sítě souřadnic."
 
 #: src/plugins/render/graticule/GraticulePlugin.cpp:211
 msgctxt "Marble::GraticulePlugin|"
 msgid "Please choose the color for the tropic circles."
-msgstr ""
+msgstr "Vyberte prosím barvu pro obratníky."
 
 #: src/plugins/render/graticule/GraticulePlugin.cpp:222
 msgctxt "Marble::GraticulePlugin|"
 msgid "Please choose the color for the equator."
-msgstr ""
+msgstr "Vyberte prosím barvu pro rovník."
 
 #: src/plugins/render/graticule/GraticulePlugin.cpp:293
 msgctxt "Marble::GraticulePlugin|"
@@ -13847,7 +13893,7 @@ msgstr "Nultý poledník"
 #: src/plugins/render/graticule/GraticulePlugin.cpp:299
 msgctxt "Marble::GraticulePlugin|"
 msgid "Antimeridian"
-msgstr ""
+msgstr "Antimeridián"
 
 #: src/plugins/render/graticule/GraticulePlugin.cpp:365
 msgctxt "Marble::GraticulePlugin|"
@@ -13897,12 +13943,12 @@ msgstr "&Zobrazit podrobnosti"
 #: src/plugins/render/mapscale/MapScaleConfigWidget.ui:14
 msgctxt "MapScaleConfigWidget|"
 msgid "Configure Scale Bar Plugin"
-msgstr ""
+msgstr "Nastavení modulu pro pruh s měřítkem"
 
 #: src/plugins/render/mapscale/MapScaleConfigWidget.ui:20
 msgctxt "MapScaleConfigWidget|"
 msgid "Show Ratio Scale"
-msgstr ""
+msgstr "Zobrazit měřítko poměru"
 
 #: src/plugins/render/mapscale/MapScaleConfigWidget.ui:30
 msgctxt "MapScaleConfigWidget|"
@@ -13963,17 +14009,17 @@ msgstr "&Nastavit..."
 #: src/plugins/render/mapscale/MapScaleFloatItem.cpp:355
 msgctxt "Marble::MapScaleFloatItem|"
 msgid "&Ratio Scale"
-msgstr ""
+msgstr "&Měřítko poměru"
 
 #: src/plugins/render/measure/MeasureConfigDialog.ui:14
 msgctxt "MeasureConfigDialog|"
 msgid "Measure Tool Configuration"
-msgstr ""
+msgstr "Nastavení nástroje měřítka"
 
 #: src/plugins/render/measure/MeasureConfigDialog.ui:20
 msgctxt "MeasureConfigDialog|"
 msgid "Ruler Type"
-msgstr ""
+msgstr "Typ pravítka"
 
 #: src/plugins/render/measure/MeasureConfigDialog.ui:28
 #: src/plugins/render/measure/MeasureConfigDialog.ui:45
@@ -13990,7 +14036,7 @@ msgstr "Kolečko"
 #: src/plugins/render/measure/MeasureConfigDialog.ui:51
 msgctxt "MeasureConfigDialog|"
 msgid "Segment labels"
-msgstr ""
+msgstr "Popisky segmentů"
 
 #: src/plugins/render/measure/MeasureConfigDialog.ui:60
 msgctxt "MeasureConfigDialog|"
@@ -14000,12 +14046,12 @@ msgstr "Vzdálenost "
 #: src/plugins/render/measure/MeasureConfigDialog.ui:70
 msgctxt "MeasureConfigDialog|"
 msgid "Bearing"
-msgstr ""
+msgstr "Těžiště"
 
 #: src/plugins/render/measure/MeasureConfigDialog.ui:80
 msgctxt "MeasureConfigDialog|"
 msgid "Bearing Change"
-msgstr ""
+msgstr "Změna těžiště"
 
 #: src/plugins/render/measure/MeasureConfigDialog.ui:90
 msgctxt "MeasureConfigDialog|"
@@ -14031,7 +14077,7 @@ msgstr "Poloměr"
 #: src/plugins/render/measure/MeasureConfigDialog.ui:152
 msgctxt "MeasureConfigDialog|"
 msgid "Circumference"
-msgstr ""
+msgstr "Obvod"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:86
 msgctxt "Marble::MeasureToolPlugin|"
@@ -14046,7 +14092,7 @@ msgstr "&Nástroj pro měření"
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:106
 msgctxt "Marble::MeasureToolPlugin|"
 msgid "Measure distances between two or more points."
-msgstr ""
+msgstr "Změřit vzdálenosti mezi dvěma nebo více body."
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:360
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:477
@@ -14066,6 +14112,8 @@ msgid ""
 "Circumference:\n"
 "%1"
 msgstr ""
+"Obvod:\n"
+"%1"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:497
 #, qt-format
@@ -14080,12 +14128,12 @@ msgstr ""
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:554
 msgctxt "Marble::MeasureToolPlugin|"
 msgid "Polygon Ruler"
-msgstr ""
+msgstr "Mnohouhelníkové pravítko"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:556
 msgctxt "Marble::MeasureToolPlugin|"
 msgid "Circle Ruler"
-msgstr ""
+msgstr "Kruhové pravítko"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:559
 #, qt-format
@@ -14116,7 +14164,7 @@ msgstr "Poloměr: %1<br/>\n"
 #, qt-format
 msgctxt "Marble::MeasureToolPlugin|"
 msgid "Circumference: %1<br/>\n"
-msgstr ""
+msgstr "Obvod: %1<br/>\n"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:617
 msgctxt "Marble::MeasureToolPlugin|"
@@ -14126,7 +14174,7 @@ msgstr "Přidat měřící &bod"
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:618
 msgctxt "Marble::MeasureToolPlugin|"
 msgid "Remove &Last Measure Point"
-msgstr ""
+msgstr "Odstranit &poslední měřící bod"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:620
 msgctxt "Marble::MeasureToolPlugin|"
@@ -14156,7 +14204,7 @@ msgstr "Ovládání myši pro přibližování a oddalování mapy a její posun
 #: src/plugins/render/navigation/NavigationFloatItem.cpp:233
 msgctxt "Marble::NavigationFloatItem|"
 msgid "Current Location Button"
-msgstr ""
+msgstr "Tlačítko současné polohy"
 
 #: src/plugins/render/navigation/NavigationFloatItem.cpp:234
 msgctxt "Marble::NavigationFloatItem|"
@@ -14408,17 +14456,17 @@ msgstr "Toto je plovoucí nástroj, který poskytuje přehledovou mapu."
 #: src/plugins/render/overviewmap/OverviewMap.cpp:453
 msgctxt "Marble::OverviewMap|"
 msgid "Choose Overview Map"
-msgstr ""
+msgstr "Vybrat přehledovou mapu"
 
 #: src/plugins/render/overviewmap/OverviewMap.cpp:482
 msgctxt "Marble::OverviewMap|"
 msgid "Please choose the color for the position indicator"
-msgstr ""
+msgstr "Vyberte prosím barvu indikátoru polohy"
 
 #: src/plugins/render/overviewmap/OverviewMapConfigWidget.ui:14
 msgctxt "OverviewMapConfigWidget|"
 msgid "Configure Overview Map"
-msgstr ""
+msgstr "Nastavení přehledové mapy"
 
 #: src/plugins/render/overviewmap/OverviewMapConfigWidget.ui:20
 msgctxt "OverviewMapConfigWidget|"
@@ -15040,7 +15088,7 @@ msgstr "Katalogy"
 #: src/plugins/render/satellites/SatellitesTLEItem.cpp:50
 msgctxt "QObject|"
 msgid "No info available."
-msgstr ""
+msgstr "Nejsou k dispozici žádné informace."
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:40
 msgctxt "Marble::SatellitesPlugin|"
@@ -15345,7 +15393,7 @@ msgstr "Omezení velikosti hvězd"
 #: src/plugins/render/stars/StarsConfigWidget.ui:58
 msgctxt "StarsConfigWidget|"
 msgid " mag"
-msgstr ""
+msgstr " mag"
 
 #: src/plugins/render/stars/StarsConfigWidget.ui:74
 msgctxt "StarsConfigWidget|"
@@ -16291,7 +16339,7 @@ msgstr ""
 #: src/plugins/runner/cache/CachePlugin.cpp:18
 msgctxt "Marble::CachePlugin|"
 msgid "Cache File Parser"
-msgstr ""
+msgstr "Zpracování souborů mezipaměti"
 
 #: src/plugins/runner/cache/CachePlugin.cpp:33
 msgctxt "Marble::CachePlugin|"
@@ -16301,7 +16349,7 @@ msgstr ""
 #: src/plugins/runner/cache/CachePlugin.cpp:48
 msgctxt "Marble::CachePlugin|"
 msgid "Marble Cache Files"
-msgstr ""
+msgstr "Soubory mezipaměti Marble"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsConfigWidget.ui:20
 msgctxt "CycleStreetsConfigWidget|"
@@ -16422,7 +16470,7 @@ msgstr ""
 #: src/plugins/runner/gpsbabel/GpsbabelPlugin.cpp:18
 msgctxt "Marble::GpsbabelPlugin|"
 msgid "GPSBabel NMEA File Parser"
-msgstr ""
+msgstr "Zpracování souborů GPSBabel NMEA"
 
 #: src/plugins/runner/gpsbabel/GpsbabelPlugin.cpp:33
 msgctxt "Marble::GpsbabelPlugin|"
@@ -16432,12 +16480,12 @@ msgstr ""
 #: src/plugins/runner/gpsbabel/GpsbabelPlugin.cpp:48
 msgctxt "Marble::GpsbabelPlugin|"
 msgid "GPSBabel files"
-msgstr ""
+msgstr "Soubory GPSBabel"
 
 #: src/plugins/runner/gpx/GpxPlugin.cpp:18
 msgctxt "Marble::GpxPlugin|"
 msgid "Gpx File Parser"
-msgstr ""
+msgstr "Zpracování souborů GPX"
 
 #: src/plugins/runner/gpx/GpxPlugin.cpp:33
 msgctxt "Marble::GpxPlugin|"
@@ -16467,7 +16515,7 @@ msgstr ""
 #: src/plugins/runner/json/JsonPlugin.cpp:21
 msgctxt "Marble::JsonPlugin|"
 msgid "GeoJSON File Parser"
-msgstr ""
+msgstr "Zpracování souborů GeoJSON"
 
 #: src/plugins/runner/json/JsonPlugin.cpp:36
 msgctxt "Marble::JsonPlugin|"
@@ -16477,12 +16525,12 @@ msgstr ""
 #: src/plugins/runner/json/JsonPlugin.cpp:52
 msgctxt "Marble::JsonPlugin|"
 msgid "GeoJSON"
-msgstr ""
+msgstr "GeoJSON"
 
 #: src/plugins/runner/kml/KmlPlugin.cpp:19
 msgctxt "Marble::KmlPlugin|"
 msgid "KML File Parser"
-msgstr ""
+msgstr "Zpracování souborů KML"
 
 #: src/plugins/runner/kml/KmlPlugin.cpp:34
 msgctxt "Marble::KmlPlugin|"
@@ -16492,7 +16540,7 @@ msgstr ""
 #: src/plugins/runner/kml/KmlPlugin.cpp:50
 msgctxt "Marble::KmlPlugin|"
 msgid "Google Earth KML"
-msgstr ""
+msgstr "Google Earth KML"
 
 #: src/plugins/runner/latlon/LatLonPlugin.cpp:19
 msgctxt "Marble::LatLonPlugin|"
@@ -16517,7 +16565,7 @@ msgstr ""
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:67
 msgctxt "QObject|"
 msgid "camping"
-msgstr ""
+msgstr "kemp"
 
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:69
 msgctxt "QObject|"
@@ -16537,7 +16585,7 @@ msgstr "motel"
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:75
 msgctxt "QObject|"
 msgid "youth hostel"
-msgstr ""
+msgstr "mládežnická ubytovna"
 
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:77
 msgctxt "QObject|"
@@ -16567,7 +16615,7 @@ msgstr "bar"
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:87
 msgctxt "QObject|"
 msgid "biergarten"
-msgstr ""
+msgstr "pivní zahrádka"
 
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:89
 msgctxt "QObject|"
@@ -16662,7 +16710,7 @@ msgstr "divadlo"
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:125
 msgctxt "QObject|"
 msgid "theme park"
-msgstr ""
+msgstr "zábavní park"
 
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:127
 msgctxt "QObject|"
@@ -16747,7 +16795,7 @@ msgstr "půjčovna vozů"
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:159
 msgctxt "QObject|"
 msgid "speed camera"
-msgstr ""
+msgstr "rychlostní radar"
 
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:161
 msgctxt "QObject|"
@@ -16757,7 +16805,7 @@ msgstr "taxi"
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:163
 msgctxt "QObject|"
 msgid "memorial"
-msgstr ""
+msgstr "památník"
 
 #: src/plugins/runner/local-osm-search/LocalOsmSearchPlugin.cpp:40
 msgctxt "Marble::LocalOsmSearchPlugin|"
@@ -17123,13 +17171,13 @@ msgstr ""
 #: src/plugins/runner/nominatim-reversegeocoding/NominatimReverseGeocodingPlugin.cpp:22
 msgctxt "Marble::NominatimPlugin|"
 msgid "OpenStreetMap Nominatim Reverse Geocoding"
-msgstr ""
+msgstr "Reverzní geokódování OpenStreetMap Nominatim"
 
 #: src/plugins/runner/nominatim-reversegeocoding/NominatimReverseGeocodingPlugin.cpp:27
 #: src/plugins/runner/nominatim-search/NominatimSearchPlugin.cpp:27
 msgctxt "Marble::NominatimPlugin|"
 msgid "OpenStreetMap Nominatim"
-msgstr ""
+msgstr "OpenStreetMap Nominatim"
 
 #: src/plugins/runner/nominatim-reversegeocoding/NominatimReverseGeocodingPlugin.cpp:42
 msgctxt "Marble::NominatimPlugin|"
@@ -17271,7 +17319,7 @@ msgstr ""
 #: src/plugins/runner/osm/OsmPlugin.cpp:18
 msgctxt "Marble::OsmPlugin|"
 msgid "Osm File Parser"
-msgstr ""
+msgstr "Zpracování souborů Osm"
 
 #: src/plugins/runner/osm/OsmPlugin.cpp:33
 msgctxt "Marble::OsmPlugin|"
@@ -17281,12 +17329,12 @@ msgstr ""
 #: src/plugins/runner/osm/OsmPlugin.cpp:49
 msgctxt "Marble::OsmPlugin|"
 msgid "OpenStreetMap Data"
-msgstr ""
+msgstr "Data OpenStreetMap"
 
 #: src/plugins/runner/pn2/Pn2Plugin.cpp:18
 msgctxt "Marble::Pn2Plugin|"
 msgid "Pn2 File Parser"
-msgstr ""
+msgstr "Zpracování souborů Pn2"
 
 #: src/plugins/runner/pn2/Pn2Plugin.cpp:33
 msgctxt "Marble::Pn2Plugin|"
@@ -17296,12 +17344,12 @@ msgstr ""
 #: src/plugins/runner/pn2/Pn2Plugin.cpp:48
 msgctxt "Marble::Pn2Plugin|"
 msgid "Compressed Pnt"
-msgstr ""
+msgstr "Komprimované Pnt"
 
 #: src/plugins/runner/pnt/PntPlugin.cpp:18
 msgctxt "Marble::PntPlugin|"
 msgid "Pnt File Parser"
-msgstr ""
+msgstr "Zpracování souborů Pnt"
 
 #: src/plugins/runner/pnt/PntPlugin.cpp:33
 msgctxt "Marble::PntPlugin|"
@@ -17311,7 +17359,7 @@ msgstr ""
 #: src/plugins/runner/pnt/PntPlugin.cpp:48
 msgctxt "Marble::PntPlugin|"
 msgid "Micro World Database II"
-msgstr ""
+msgstr "Micro World Database II"
 
 #: src/plugins/runner/routino/RoutinoConfigWidget.ui:17
 msgctxt "RoutinoConfigWidget|"
