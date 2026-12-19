@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: marble_qt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-05-14 08:01+0000\n"
-"PO-Revision-Date: 2026-12-17 11:39+0100\n"
+"PO-Revision-Date: 2026-12-18 23:28+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Qt-Contexts: true\n"
 
 #. file data/maps/moon/clementine/clementine.dgml:5
@@ -7810,7 +7810,7 @@ msgstr "Zdrojový obrázek"
 #: src/lib/marble/MapWizard.cpp:862
 msgctxt "Marble::MapWizard|"
 msgid "Please specify a source image."
-msgstr ""
+msgstr "Zadejte prosím zdrojový obrázek."
 
 #: src/lib/marble/MapWizard.cpp:868
 msgctxt "Marble::MapWizard|"
@@ -7818,6 +7818,7 @@ msgid ""
 "The source image you specified does not exist. Please specify a different "
 "one."
 msgstr ""
+"Zdrojový obrázek, který jste zadali, neexistuje. Zadejte prosím jiný obrázek."
 
 #: src/lib/marble/MapWizard.cpp:877
 msgctxt "Marble::MapWizard|"
@@ -7825,6 +7826,8 @@ msgid ""
 "The source image you specified does not seem to be an image. Please specify "
 "a different image file."
 msgstr ""
+"Zdá se, že vámi zadaný zdrojový obrázek není obrázek. Zadejte prosím jiný "
+"obrázkový soubor."
 
 #: src/lib/marble/MapWizard.cpp:907
 msgctxt "Marble::MapWizard|"
@@ -7834,7 +7837,7 @@ msgstr "Název mapy"
 #: src/lib/marble/MapWizard.cpp:907
 msgctxt "Marble::MapWizard|"
 msgid "Please specify a map title."
-msgstr ""
+msgstr "Zadejte prosím název mapy."
 
 #: src/lib/marble/MapWizard.cpp:914 src/lib/marble/MapWizard.cpp:921
 msgctxt "Marble::MapWizard|"
@@ -7844,7 +7847,7 @@ msgstr "Název mapy"
 #: src/lib/marble/MapWizard.cpp:914
 msgctxt "Marble::MapWizard|"
 msgid "Please specify a map name."
-msgstr ""
+msgstr "Zadejte prosím název mapy."
 
 #: src/lib/marble/MapWizard.cpp:921
 #, qt-format
@@ -7852,21 +7855,22 @@ msgctxt "Marble::MapWizard|"
 msgid ""
 "Please specify another map name, since there is already a map named \"%1\"."
 msgstr ""
+"Zadejte prosím jiný název mapy, protože mapa s názvem \"%1\" již existuje."
 
 #: src/lib/marble/MapWizard.cpp:928
 msgctxt "Marble::MapWizard|"
 msgid "Please specify a preview image."
-msgstr ""
+msgstr "Zadejte prosím náhledový obrázek."
 
 #: src/lib/marble/MapWizard.cpp:1424
 msgctxt "Marble::MapWizard|"
 msgid "Problem while creating files"
-msgstr ""
+msgstr "Problém při vytváření souborů"
 
 #: src/lib/marble/MapWizard.cpp:1424
 msgctxt "Marble::MapWizard|"
 msgid "Check if a theme with the same name exists."
-msgstr ""
+msgstr "Zkontrolujte, zda již existuje šablona se stejným názvem."
 
 #: src/lib/marble/MapWizard.cpp:1475
 msgctxt "Marble::MapWizard|"
@@ -7879,6 +7883,8 @@ msgid ""
 "<h4>WMS Server</h4>Please choose a <a href=\"https://en.wikipedia.org/wiki/"
 "Web_Map_Service\">WMS</a> server or enter a custom server URL."
 msgstr ""
+"<h4>Server WMS</h4>Vyberte prosím <a href=\"https://en.wikipedia.org/wiki/"
+"Web_Map_Service\">WMS</a> server nebo zadejte vlastní adresu URL serveru."
 
 #: src/lib/marble/MapWizard.cpp:1484
 msgctxt "Marble::MapWizard|"
@@ -7891,11 +7897,14 @@ msgid ""
 "<h4>WMTS Server</h4>Please choose a <a href=\"https://de.wikipedia.org/wiki/"
 "Web_Map_Tile_Service\">WMTS</a> server or enter a custom server URL."
 msgstr ""
+"<h4>Server WMTS</h4>Vyberte prosím <a href=\"https://de.wikipedia.org/wiki/"
+"Web_Map_Tile_Service\">server WMTS</a> nebo zadejte vlastní adresu URL "
+"serveru."
 
 #: src/lib/marble/MapWizard.ui:20
 msgctxt "MapWizard|"
 msgid "Map Theme Creation Wizard"
-msgstr ""
+msgstr "Průvodce vytvořením motivu mapy"
 
 #: src/lib/marble/MapWizard.ui:33
 msgctxt "MapWizard|"
@@ -7924,6 +7933,29 @@ msgid ""
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
 "p></body></html>"
 msgstr ""
+"<!DOCTYPE HTML PUBLIC „-//W3C//DTD HTML 4.0//EN“ „http://www.w3.org/TR/REC-"
+"html40/strict.dtd“>\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:‚Sans Serif‘; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Vítejte v Průvodci tvorbou map!</span></p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Provedeme vás procesem "
+"vytváření mapového motivu pro Marble. Na konci budete mít vlastní mapu, "
+"kterou si můžete prohlédnout v programu Marble.</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Vyberte prosím zdroj, "
+"který chcete použít pro data svého mapového motivu:</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p></body></html>"
 
 #: src/lib/marble/MapWizard.ui:54 src/lib/marble/MapWizard.ui:67
 msgctxt "MapWizard|"
@@ -7967,7 +7999,7 @@ msgstr ""
 #: src/lib/marble/MapWizard.ui:93
 msgctxt "MapWizard|"
 msgid "Online map providing indexed tiles (e.g. Open Street Map)"
-msgstr ""
+msgstr "Online mapa poskytující indexované dlaždice (např. OpenStreetMap)"
 
 #: src/lib/marble/MapWizard.ui:104
 msgctxt "MapWizard|"
@@ -8025,6 +8057,8 @@ msgid ""
 "Enter the base Url of the WMS service (e.g. <i>https://www.wms.nrw.de/"
 "geobasis/wms_nw_dop_overlay</i>)"
 msgstr ""
+"Zadejte základní URL služby WMS (např. <i>https://www.wms.nrw.de/geobasis/"
+"wms_nw_dop_overlay</i>)"
 
 #: src/lib/marble/MapWizard.ui:166 src/lib/marble/MapWizard.ui:465
 msgctxt "MapWizard|"
@@ -8034,7 +8068,7 @@ msgstr "https://"
 #: src/lib/marble/MapWizard.ui:218
 msgctxt "MapWizard|"
 msgid "Wms-Service:"
-msgstr ""
+msgstr "Služba WMS:"
 
 #: src/lib/marble/MapWizard.ui:232
 msgctxt "MapWizard|"
@@ -8057,6 +8091,8 @@ msgid ""
 "The order in which multiple layers are selected directly affects their "
 "rendering order."
 msgstr ""
+"Pořadí, v jakém je více vrstev vybráno, má přímý vliv na pořadí jejich "
+"vykreslování."
 
 #: src/lib/marble/MapWizard.ui:297
 msgctxt "MapWizard|"
@@ -8064,6 +8100,8 @@ msgid ""
 "Enable this to select multiple layers without keyboard shortcuts (Shift, "
 "Ctrl, Ctrl+A, …)"
 msgstr ""
+"Tuto možnost zapněte, chcete-li vybírat více vrstev bez použití klávesových "
+"zkratek (Shift, Ctrl, Ctrl+A, …)"
 
 #: src/lib/marble/MapWizard.ui:300
 msgctxt "MapWizard|"
@@ -8073,17 +8111,17 @@ msgstr "Více výběrů"
 #: src/lib/marble/MapWizard.ui:307
 msgctxt "MapWizard|"
 msgid "Custom Backdrop"
-msgstr ""
+msgstr "Vlastní pozadí"
 
 #: src/lib/marble/MapWizard.ui:314
 msgctxt "MapWizard|"
 msgid "Tile Projection:"
-msgstr "Promítání dlaždic:"
+msgstr "Projekce dlaždic:"
 
 #: src/lib/marble/MapWizard.ui:321
 msgctxt "MapWizard|"
 msgid "Indicates the projection in which the tiles are rendered."
-msgstr ""
+msgstr "Udává projekci, ve které se dlaždice vykreslují."
 
 #: src/lib/marble/MapWizard.ui:344
 msgctxt "MapWizard|"
@@ -8108,12 +8146,12 @@ msgstr "Informace o službě"
 #: src/lib/marble/MapWizard.ui:406
 msgctxt "MapWizard|"
 msgid "Customize Backdrop"
-msgstr ""
+msgstr "Přizpůsobit pozadí"
 
 #: src/lib/marble/MapWizard.ui:417
 msgctxt "MapWizard|"
 msgid "Preset Layers"
-msgstr ""
+msgstr "Přednastavené vrstvy"
 
 #: src/lib/marble/MapWizard.ui:437
 msgctxt "MapWizard|"
@@ -8128,7 +8166,7 @@ msgstr "URL serveru XYZ"
 #: src/lib/marble/MapWizard.ui:462
 msgctxt "MapWizard|"
 msgid "The XYZ server needs to provide map tiles in Mercator projection."
-msgstr ""
+msgstr "Server XYZ musí poskytovat mapové dlaždice v Mercatorově projekci."
 
 #: src/lib/marble/MapWizard.ui:479
 msgctxt "MapWizard|"
@@ -8138,7 +8176,7 @@ msgstr "Barva"
 #: src/lib/marble/MapWizard.ui:498
 msgctxt "MapWizard|"
 msgid "#87CEFA"
-msgstr ""
+msgstr "#87CEFA"
 
 #: src/lib/marble/MapWizard.ui:511
 msgctxt "MapWizard|"
@@ -8172,6 +8210,29 @@ msgid ""
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><img src=\":/data/svg/"
 "worldmap.svg\" width=\"150\" /></p></body></html>"
 msgstr ""
+"<!DOCTYPE HTML PUBLIC „-//W3C//DTD HTML 4.0//EN“ „http://www.w3.org/TR/REC-"
+"html40/strict.dtd“>\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:‚Sans Serif‘; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Bitmapový obrázek mapy světa</span></p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-"
+"weight:600;\"></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Vyberte prosím umístění "
+"mapy světa, která je uložena v jediném obrazovém souboru (JPG, PNG atd.). "
+"Musí být v <a href=\"https://en.wikipedia.org/wiki/Equirectangular_projection"
+"\"><span style=\" text-decoration: underline; color:#0057ae;"
+"\">ekvirektangulární projekci</span></a>, takže tvar by měl vypadat takto "
+"(poměr stran: 2:1):</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><img src=\":/data/svg/"
+"worldmap.svg\" width=\"150\" /></p></body></html>"
 
 #: src/lib/marble/MapWizard.ui:573
 msgctxt "MapWizard|"
@@ -8307,11 +8368,13 @@ msgid ""
 "about the purpose, origin, copyright and license of the data used in your "
 "map theme."
 msgstr ""
+"Stručný popis tématu vaší mapy. Zde můžete uvést informace o účelu, původu, "
+"autorských právech a licenci dat použitých ve vašem mapovém tématu."
 
 #: src/lib/marble/MapWizard.ui:775
 msgctxt "MapWizard|"
 msgid "It will appear in a tool tip and may contain HTML formatting."
-msgstr ""
+msgstr "Zobrazí se v popisku a může obsahovat formátování HTML."
 
 #: src/lib/marble/MapWizard.ui:788 src/lib/marble/MapWizard.ui:990
 msgctxt "MapWizard|"
@@ -8331,7 +8394,7 @@ msgstr "Změnit…"
 #: src/lib/marble/MapWizard.ui:855
 msgctxt "MapWizard|"
 msgid "<b>Optional: Addition of a Map Key</b>"
-msgstr ""
+msgstr "<b>Volitelné: Přidání klíče mapy</b>"
 
 #: src/lib/marble/MapWizard.ui:864
 msgctxt "MapWizard|"
@@ -8364,6 +8427,27 @@ msgid ""
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
 "p></body></html>"
 msgstr ""
+"<!DOCTYPE HTML PUBLIC „-//W3C//DTD HTML 4.0//EN“ „http://www.w3.org/TR/REC-"
+"html40/strict.dtd“>\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:‚Sans Serif‘; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Shrnutí</span></p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Gratulujeme! Zadali jste "
+"všechna data potřebná k vytvoření motivu mapy. Pečlivě zkontrolujte níže "
+"uvedené shrnutí a stisknutím tlačítka \"Dokončit\" motiv vytvořte. </p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Zvažte prosím, zda byste "
+"mohli mapovým motivem přispět zpět komunitě Marble, pokud to licence a "
+"podmínky použití umožňují.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p></body></html>"
 
 #: src/lib/marble/MapWizard.ui:957
 msgctxt "MapWizard|"
@@ -8398,7 +8482,7 @@ msgstr "Virtuální globus Marble"
 #: src/lib/marble/MarbleAboutDialog.cpp:74
 msgctxt "QObject|"
 msgid "<b>Active Development Team of Marble</b>"
-msgstr ""
+msgstr "<b>Aktivní vývojový tým projektu Marble</b>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:75
 msgctxt "QObject|"
@@ -8424,6 +8508,8 @@ msgid ""
 "<p>Bernhard Beschow <a href=\"mailto:bbeschow@cs.tu-berlin.de\">bbeschow@cs."
 "tu-berlin.de</a><br /><i>WMS Support, Mobile, Performance</i></p>"
 msgstr ""
+"<p>Bernhard Beschow <a href=\"mailto:bbeschow@cs.tu-berlin.de\">bbeschow@cs."
+"tu-berlin.de</a><br /><i>Podpora WMS, mobilní zařízení, výkon</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:81
 msgctxt "QObject|"
@@ -8431,6 +8517,8 @@ msgid ""
 "<p>Friedrich W. H. Kossebau, <a href=\"mailto:kossebau@kde.org"
 "\">kossebau@kde.org</a><br /><i>Plasma Integration, Bugfixes</i></p>"
 msgstr ""
+"<p>Friedrich W. H. Kossebau, <a href=\"mailto:kossebau@kde.org"
+"\">kossebau@kde.org</a><br /><i>Integrace do Plasmy, opravy chyb</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:83
 msgctxt "QObject|"
@@ -8438,6 +8526,8 @@ msgid ""
 "<p>Thibaut Gridel <a href=\"mailto:tgridel@free.fr\">tgridel@free.fr</a><br /"
 "><i>Geodata</i></p>"
 msgstr ""
+"<p>Thibaut Gridel <a href=\"mailto:tgridel@free.fr\">tgridel@free.fr</a><br /"
+"><i>Geodata</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:85
 msgctxt "QObject|"
@@ -8445,6 +8535,8 @@ msgid ""
 "<p>Jens-Michael Hoffmann <a href=\"mailto:jensmh@gmx.de\">jensmh@gmx.de</"
 "a><br /><i>OpenStreetMap Support, Download Management</i></p>"
 msgstr ""
+"<p>Jens-Michael Hoffmann <a href=\"mailto:jensmh@gmx.de\">jensmh@gmx.de</"
+"a><br /><i>Podpora OpenStreetMap, správa stahování</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:87
 msgctxt "QObject|"
@@ -8461,6 +8553,8 @@ msgid ""
 "<p>Wes Hardaker <a href=\"mailto:marble@hardakers.net\">marble@hardakers."
 "net</a><br /><i>Amateur Radio Support</i></p>"
 msgstr ""
+"<p>Wes Hardaker <a href=\"mailto:marble@hardakers.net\">marble@hardakers."
+"net</a><br /><i>Podpora amatérského rádia</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:91
 msgctxt "QObject|"
@@ -8468,6 +8562,8 @@ msgid ""
 "<p>Bastian Holst, <a href=\"mailto:bastianholst@gmx.de\">bastianholst@gmx."
 "de</a><br /><i>Online Services Support</i></p>"
 msgstr ""
+"<p>Bastian Holst, <a href=\"mailto:bastianholst@gmx.de\">bastianholst@gmx."
+"de</a><br /><i>Podpora online služeb</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:93
 msgctxt "QObject|"
@@ -8475,6 +8571,8 @@ msgid ""
 "<p>Guillaume Martres, <a href=\"mailto:smarter@ubuntu.com\">smarter@ubuntu."
 "com</a><br /><i>Satellites</i></p>"
 msgstr ""
+"<p>Guillaume Martres, <a href=\"mailto:smarter@ubuntu.com\">smarter@ubuntu."
+"com</a><br /><i>Satelity</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:95
 msgctxt "QObject|"
@@ -8482,6 +8580,8 @@ msgid ""
 "<p>Ren&#xE9; K&#xFC;ttner, <a href=\"mailto:rene@bitkanal.net"
 "\">rene@bitkanal.net</a><br /><i>Planetary Satellites</i></p>"
 msgstr ""
+"<p>Ren&#xE9; K&#xFC;ttner, <a href=\"mailto:rene@bitkanal.net"
+"\">rene@bitkanal.net</a><br /><i>Planetární satelity</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:97
 msgctxt "QObject|"
@@ -8489,6 +8589,8 @@ msgid ""
 "<p>Niko Sams <a href=\"mailto:niko.sams@gmail.com\">niko.sams@gmail.com</"
 "a><br /><i>Routing, Elevation Profile</i></p>"
 msgstr ""
+"<p>Niko Sams <a href=\"mailto:niko.sams@gmail.com\">niko.sams@gmail.com</"
+"a><br /><i>Trasa, výškový profil</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:99
 msgctxt "QObject|"
@@ -8496,6 +8598,8 @@ msgid ""
 "<p>Patrick Spendrin <a href=\"pspendrin@gmail.com\">pspendrin@gmail.com</"
 "a><br /><i>KML and Windows Support</i></p>"
 msgstr ""
+"<p>Patrick Spendrin <a href=\"pspendrin@gmail.com\">pspendrin@gmail.com</"
+"a><br /><i>Podpora formátu KML a systému Windows</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:101
 msgctxt "QObject|"
@@ -8503,6 +8607,8 @@ msgid ""
 "<p>Eckhart W&ouml;rner <a href=\"mailto:kde@ewsoftware.de\">kde@ewsoftware."
 "de</a><br /><i>Bugfixes</i></p>"
 msgstr ""
+"<p>Eckhart W&ouml;rner <a href=\"mailto:kde@ewsoftware.de\">kde@ewsoftware."
+"de</a><br /><i>Opravy chyb</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:103
 msgctxt "QObject|"
@@ -8515,6 +8621,8 @@ msgid ""
 "<p>M&eacute;d&eacute;ric Boquien <a href=\"mailto:mboquien@free.fr"
 "\">mboquien@free.fr</a><br /><i>Astronomical Observatories</i></p>"
 msgstr ""
+"<p>M&eacute;d&eacute;ric Boquien <a href=\"mailto:mboquien@free.fr"
+"\">mboquien@free.fr</a><br /><i>Astronomické observatoře</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:106
 msgctxt "QObject|"
@@ -8522,6 +8630,8 @@ msgid ""
 "<p>Harshit Jain <a href=\"mailto:sonu.itbhu@googlemail.com\">sonu."
 "itbhu@googlemail.com</a><br /><i>Planet Filter, Bugfixes</i></p>"
 msgstr ""
+"<p>Harshit Jain <a href=\"mailto:sonu.itbhu@googlemail.com\">sonu."
+"itbhu@googlemail.com</a><br /><i>Filtr planet, opravy chyb</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:108
 msgctxt "QObject|"
@@ -8529,6 +8639,8 @@ msgid ""
 "<p>Andrew Manson <a href=\"mailto:g.real.ate@gmail.com\">g.real.ate@gmail."
 "com</a><br /><i>Proxy Support</i></p>"
 msgstr ""
+"<p>Andrew Manson <a href=\"mailto:g.real.ate@gmail.com\">g.real.ate@gmail."
+"com</a><br /><i>Podpora proxy</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:110
 msgctxt "QObject|"
@@ -8545,11 +8657,13 @@ msgid ""
 "<p>Henry de Valence <a href=\"mailto:hdevalence@gmail.com\">hdevalence@gmail."
 "com</a><br /><i>Marble Runners, World-Clock Plasmoid</i></p>"
 msgstr ""
+"<p>Henry de Valence <a href=\"mailto:hdevalence@gmail.com\">hdevalence@gmail."
+"com</a><br /><i>Marble Runners, plasmoid Světové hodiny</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:114
 msgctxt "QObject|"
 msgid "<p>Magnus Valle<br /><i>Historical Maps</i></p>"
-msgstr ""
+msgstr "<p>Magnus Valle<br /><i>Historické mapy</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:115
 msgctxt "QObject|"
@@ -8557,6 +8671,8 @@ msgid ""
 "<p>Inge Wallin <a href=\"mailto:inge@lysator.liu.se\">inge@lysator.liu.se</"
 "a><br /><i>Original Co-Maintainer</i></p>"
 msgstr ""
+"<p>Inge Wallin <a href=\"mailto:inge@lysator.liu.se\">inge@lysator.liu.se</"
+"a><br /><i>Původní spolusprávce</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:117
 msgctxt "QObject|"
@@ -8567,11 +8683,11 @@ msgid ""
 "Frederik Gladhorn, Fredrik H&ouml;glund, Albert Astals Cid, Thomas Zander, "
 "Joseph Wenninger, Kris Thomsen, Daniel Molkentin  </p>"
 msgstr ""
-"<p><i>Vývoj &amp; opravy:</i> Simon Schmeisser, Claudiu Covaci, David "
-"Roberts, Nikolas Zimmermann, Jan Becker, Stefan Asserh&auml;ll, Laurent "
-"Montel, Prashanth Udupa, Anne-Marie Mahfouf, Josef Spillner, Frerich Raabe, "
-"Frederik Gladhorn, Fredrik H&ouml;glund, Albert Astals Cid, Thomas Zander, "
-"Joseph Wenninger, Kris Thomsen, Daniel Molkentin  </p>"
+"<p><i>Vývoj a opravy:</i> Simon Schmeisser, Claudiu Covaci, David Roberts, "
+"Nikolas Zimmermann, Jan Becker, Stefan Asserh&auml;ll, Laurent Montel, "
+"Prashanth Udupa, Anne-Marie Mahfouf, Josef Spillner, Frerich Raabe, Frederik "
+"Gladhorn, Fredrik H&ouml;glund, Albert Astals Cid, Thomas Zander, Joseph "
+"Wenninger, Kris Thomsen, Daniel Molkentin  </p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:121
 msgctxt "QObject|"
@@ -8580,6 +8696,9 @@ msgid ""
 "Ralf Habacker, Steffen Joeris, Marcus Czeslinski, Marcus D. Hanwell, "
 "Chitlesh Goorah, Sebastian Wiedenroth, Christophe Leske</p>"
 msgstr ""
+"<p><i>Platformy a distribuce:</i> Tim Sutton, Christian Ehrlicher, Ralf "
+"Habacker, Steffen Joeris, Marcus Czeslinski, Marcus D. Hanwell, Chitlesh "
+"Goorah, Sebastian Wiedenroth, Christophe Leske</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:124
 msgctxt "QObject|"
@@ -8597,6 +8716,8 @@ msgid ""
 "<p>You can reach the developers of the Marble Project at <a href=\"mailto:"
 "marble-devel@kde.org\">marble-devel@kde.org</a></p>"
 msgstr ""
+"<p>Vývojáře projektu Marble můžete kontaktovat na adrese <a href=\"mailto:"
+"marble-devel@kde.org\">marble-devel@kde.org</a></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:126
 msgctxt "QObject|"
@@ -8609,6 +8730,8 @@ msgid ""
 "<p> The Marble Team would like to thank its members who participated in ESA "
 "SoCiS for their successful work on Marble:</p>"
 msgstr ""
+"<p> Tým Marble by rád poděkoval svým členům, kteří se zúčastnili programu "
+"ESA SoCiS, za jejich úspěšnou práci na projektu Marble:</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:129
 #: src/lib/marble/MarbleAboutDialog.cpp:181
@@ -8623,6 +8746,9 @@ msgid ""
 "judit@gmail.com </a><br /><i>Project: Improving Marble's Satellite maps "
 "using Sentinel-2 mission data</i></p>"
 msgstr ""
+"<p>Judit Bartha, <a href=\"mailto:bartha.m.judit@gmail.com\"> bartha.m."
+"judit@gmail.com </a><br /><i>Projekt: Vylepšení satelitních map Marble "
+"pomocí dat z mise Sentinel-2</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:132
 #: src/lib/marble/MarbleAboutDialog.cpp:186
@@ -8637,6 +8763,9 @@ msgid ""
 "emacs@gmail.com </a><br /><i>Project: Integrate data provided by the "
 "Sentinel missions</i></p>"
 msgstr ""
+"<p>Ana Badescu, <a href=\"mailto:anabee.emacs@gmail.com\"> anabee."
+"emacs@gmail.com </a><br /><i>Projekt: Integrace dat získaných v rámci misí "
+"Sentinel</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:135
 #: src/lib/marble/MarbleAboutDialog.cpp:152
@@ -8652,6 +8781,9 @@ msgid ""
 "peterffy95@gmail.com </a><br /><i>Project: Panoramic Picture Support for "
 "celestial bodies in Marble   </i></p>"
 msgstr ""
+"<p>G&#xE1;bor P&#xE9;terffy, <a href=\"mailto:peterffy95@gmail.com\"> "
+"peterffy95@gmail.com </a><br /><i>Projekt: Podpora panoramatických snímků "
+"nebeských těles v programu Marble   </i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:138
 #: src/lib/marble/MarbleAboutDialog.cpp:158
@@ -8667,6 +8799,9 @@ msgid ""
 "marek@gmail.com</a><br /><i>Project: Displaying Solar / Lunar Eclipses in "
 "Marble </i></p>"
 msgstr ""
+"<p>Marek Hakala, <a href=\"mailto:hakala.marek@gmail.com\">hakala."
+"marek@gmail.com</a><br /><i>Projekt: Zobrazení slunečních a měsíčních "
+"zatmění v programu Marble </i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:141
 #: src/lib/marble/MarbleAboutDialog.cpp:163
@@ -8712,6 +8847,8 @@ msgid ""
 "<p> The Marble Team would like to thank its members who participated in the "
 "Google Code-in for their successful work on Marble:</p>"
 msgstr ""
+"<p> Tým Marble by rád poděkoval svým členům, kteří se zúčastnili akce Google "
+"Code-in, za jejich úspěšnou práci na projektu Marble:</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:153
 #: src/lib/marble/MarbleAboutDialog.cpp:159
@@ -8840,6 +8977,8 @@ msgid ""
 "<p> The Marble Team would like to thank its members who participated in the "
 "Google Summer of Code for their successful work on Marble:</p>"
 msgstr ""
+"<p> Tým Marble by rád poděkoval svým členům, kteří se zúčastnili programu "
+"Google Summer of Code, za jejich úspěšnou práci na projektu Marble:</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:176
 msgctxt "QObject|"
@@ -8861,6 +9000,8 @@ msgid ""
 "<p>Judit Bartha <a href=\"mailto:bartha.m.judit@gmail.com\">bartha.m."
 "judit@gmail.com</a><br /><i>Project: Marble Material Maps</i></p>"
 msgstr ""
+"<p>Judit Bartha <a href=\"mailto:bartha.m.judit@gmail.com\">bartha.m."
+"judit@gmail.com</a><br /><i>Projekt: Mapy materiálů Marble</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:182
 msgctxt "QObject|"
@@ -8880,6 +9021,9 @@ msgid ""
 "tandon@research.iiit.ac.in</a><br /><i>Project: Support for medium and low "
 "tile levels in the OSM Vector Map of Marble</i></p>"
 msgstr ""
+"<p>Akshat Tandon <a href=\"akshat.tandon@research.iiit.ac.in\">akshat."
+"tandon@research.iiit.ac.in</a><br /><i>Projekt: Podpora středních a nízkých "
+"úrovní dlaždic ve vektorové mapě OSM pro Marble</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:187
 msgctxt "QObject|"
@@ -8887,6 +9031,9 @@ msgid ""
 "<p>Dávid Kolozsvári <a href=\"freedawson@gmail.com\">freedawson@gmail.com</"
 "a><br /><i>Project: Improve Marble's OSM vector rendering support</i></p>"
 msgstr ""
+"<p>Dávid Kolozsvári <a href=\"freedawson@gmail.com\">freedawson@gmail.com</"
+"a><br /><i>Projekt: Vylepšení podpory vektorového vykreslování OSM v Marble</"
+"i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:189
 msgctxt "QObject|"
@@ -8894,6 +9041,8 @@ msgid ""
 "<p>Gábor Péterffy <a href=\"gabor.peterffy@gmail.com\">gabor.peterffy@gmail."
 "com</a><br /><i>Project: Porting Marble to Android platform</i></p>"
 msgstr ""
+"<p>Gábor Péterffy <a href=\"gabor.peterffy@gmail.com\">gabor.peterffy@gmail."
+"com</a><br /><i>Projekt: Portování Marble na platformu Android</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:191
 msgctxt "QObject|"
@@ -8902,6 +9051,9 @@ msgid ""
 "\">stanciumarius94@gmail.com</a><br /><i>Project: Offering OpenStreetMap "
 "support and improving Edit Mode for Marble</i></p>"
 msgstr ""
+"<p>Marius Valeriu Stanciu <a href=\"stanciumarius94@gmail.com"
+"\">stanciumarius94@gmail.com</a><br /><i>Projekt: Zavedení podpory "
+"OpenStreetMap a vylepšení editačního režimu v aplikaci Marble</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:194
 msgctxt "QObject|"
@@ -8993,6 +9145,8 @@ msgid ""
 "<p>Bernhard Beschow <a href=\"bbeschow@cs.tu-berlin.de\">bbeschow@cs.tu-"
 "berlin.de</a><br /><i>Project: OpenGL Mode for Marble</i></p>"
 msgstr ""
+"<p>Bernhard Beschow <a href=\"bbeschow@cs.tu-berlin.de\">bbeschow@cs.tu-"
+"berlin.de</a><br /><i>Projekt: Režim OpenGL pro Marble</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:217
 msgctxt "QObject|"
@@ -9043,6 +9197,9 @@ msgid ""
 "<p>Siddharth Srivastava <a href=\"mailto:akssps011@gmail.com"
 "\">akssps011@gmail.com</a><br /><i>Project: Turn-by-turn Navigation</i></p>"
 msgstr ""
+"<p>Siddharth Srivastava <a href=\"mailto:akssps011@gmail.com"
+"\">akssps011@gmail.com</a><br /><i>Projekt: Navigace s podrobnými pokyny</"
+"i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:228
 msgctxt "QObject|"
@@ -9064,6 +9221,8 @@ msgid ""
 "<p>Bastian Holst <a href=\"mailto:bastianholst@gmx.de\">bastianholst@gmx.de</"
 "a><br /><i>Project: Online Services</i></p>"
 msgstr ""
+"<p>Bastian Holst <a href=\"mailto:bastianholst@gmx.de\">bastianholst@gmx.de</"
+"a><br /><i>Projekt: Online služby</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:233
 msgctxt "QObject|"
@@ -9086,6 +9245,9 @@ msgid ""
 "personal@gmail.com</a><br /><i>Project: Panoramio / Wikipedia -photo support "
 "for Marble</i></p>"
 msgstr ""
+"<p>Shashank Singh <a href=\"mailto:shashank.personal@gmail.com\">shashank."
+"personal@gmail.com</a><br /><i>Projekt: Panoramio / Wikipedia – podpora "
+"fotografií pro Marble</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:238
 msgctxt "QObject|"
@@ -9099,6 +9261,9 @@ msgid ""
 "licea@kdemail.net</a><br /><i>Project: Equirectangular Projection (\"Flat Map"
 "\")</i></p>"
 msgstr ""
+"<p>Carlos Licea <a href=\"mailto:carlos.licea@kdemail.net\">carlos."
+"licea@kdemail.net</a><br /><i>Projekt: Ekvirektangulární projekce (\"plochá "
+"mapa\")</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:241
 msgctxt "QObject|"
@@ -9106,6 +9271,8 @@ msgid ""
 "<p>Andrew Manson <a href=\"mailto:g.real.ate@gmail.com\">g.real.ate@gmail."
 "com</a><br /><i>Project: GPS Support for Marble</i></p>"
 msgstr ""
+"<p>Andrew Manson <a href=\"mailto:g.real.ate@gmail.com\">g.real.ate@gmail."
+"com</a><br /><i>Projekt: Podpora GPS pro Marble</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:243
 msgctxt "QObject|"
@@ -9113,6 +9280,8 @@ msgid ""
 "<p>Murad Tagirov <a href=\"mailto:tmurad@gmail.com\">tmurad@gmail.com</"
 "a><br /><i>Project: KML Support for Marble</i></p>"
 msgstr ""
+"<p>Murad Tagirov <a href=\"mailto:tmurad@gmail.com\">tmurad@gmail.com</"
+"a><br /><i>Projekt: Podpora formátu KML pro Marble</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:245
 msgctxt "QObject|"
@@ -9120,6 +9289,8 @@ msgid ""
 "<p>... and of course we'd like to thank the people at Google Inc. for making "
 "these projects possible.</p>"
 msgstr ""
+"<p>... a samozřejmě bychom rádi poděkovali zaměstnancům společnosti Google "
+"Inc. za to, že tyto projekty umožnili.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:246
 msgctxt "QObject|"
@@ -9133,6 +9304,9 @@ msgid ""
 "Lubos Petrovic, Benoit Sigoure, Martin Konold, Matthias Welwarsky, Rainer "
 "Endres, Luis Silva, Ralf Gesellensetter, Tim Alder</p>"
 msgstr ""
+"<p><i>Různé návrhy a testování:</i> Stefan Jordan, Robert Scott, Luboš "
+"Petrovič, Benoit Sigoure, Martin Konold, Matthias Welwarsky, Rainer Endres, "
+"Luis Silva, Ralf Gesellensetter, Tim Alder</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:249
 msgctxt "QObject|"
@@ -9140,6 +9314,9 @@ msgid ""
 "<p> We'd especially like to thank John Layt who provided an important source "
 "of inspiration by creating Marble's predecessor \"Kartographer\".</p>"
 msgstr ""
+"<p> Zvláště bychom rádi poděkovali Johnu Laytovi, který se stal důležitým "
+"zdrojem inspirace tím, že vytvořil předchůdce programu Marble – "
+"\"Kartographer\".</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:259
 msgctxt "QObject|"
@@ -9154,6 +9331,10 @@ msgid ""
 "gov/Newsroom/BlueMarble/\">http://earthobservatory.nasa.gov/Newsroom/"
 "BlueMarble/</a></p>"
 msgstr ""
+"<p><i>Blue Marble Next Generation (500 m / pixel)</i><br />Pozorovatelna "
+"Země při Goddardově centru kosmických letů NASA <a href=\"http://"
+"earthobservatory.nasa.gov/Newsroom/BlueMarble/\">http://earthobservatory."
+"nasa.gov/Newsroom/BlueMarble/</a></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:264
 msgctxt "QObject|"
@@ -9162,6 +9343,9 @@ msgid ""
 "and Christopher Elvidge of NOAA NGDC. Image by Craig Mayhew and Robert "
 "Simmon, NASA GSFC.</p>"
 msgstr ""
+"<p><i>Světla měst na Zemi</i><br />Údaje poskytli Marc Imhoff z NASA GSFC a "
+"Christopher Elvidge z NOAA NGDC. Snímek pořídili Craig Mayhew a Robert "
+"Simmon z NASA GSFC.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:267
 msgctxt "QObject|"
@@ -9170,6 +9354,9 @@ msgid ""
 "Jet Propulsion Laboratory <a href=\"https://www2.jpl.nasa.gov/srtm/"
 "\">https://www2.jpl.nasa.gov/srtm/</a></p>"
 msgstr ""
+"<p><i>Mise Shuttle Radar Topography Mission (SRTM30, 1 km / pixel)</i><br /"
+">Laboratoř NASA pro tryskové pohony <a href=\"https://www2.jpl.nasa.gov/srtm/"
+"\">https://www2.jpl.nasa.gov/srtm/</a></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:270
 msgctxt "QObject|"
@@ -9177,6 +9364,8 @@ msgid ""
 "<p><i>Micro World Data Bank in Polygons (\"MWDB-POLY / MWDBII\")</i><br /"
 ">CIA ; Global Associates, Ltd.; Fred Pospeschil and Antonio Rivera</p>"
 msgstr ""
+"<p><i>Databáze Micro World v polygonech (\"MWDB-POLY / MWDBII\")</i><br /"
+">CIA; Global Associates, Ltd.; Fred Pospeschil a Antonio Rivera</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:272
 msgctxt "QObject|"
@@ -9193,6 +9382,18 @@ msgid ""
 "Climate Research 21.<a href=\"https://crudata.uea.ac.uk/cru/data/hrg"
 "\">https://crudata.uea.ac.uk/cru/data/hrg</a></li></ul></p>"
 msgstr ""
+"<p><i>Mapy teplot a srážek (červenec a prosinec)</i><br />Kombinace dvou "
+"datových sad:<ul><li>Legates, D.R. a Willmott, C.J. 1989. Průměrná měsíční "
+"teplota vzduchu u povrchu a srážky. Digitální rastrová data v geografické "
+"mřížce (zeměpisná šířka/délka) o rozměrech 361 × 721 s rozlišením 0,5 stupně "
+"(s centroidním registrací na polednících s rozlišením 0,5 stupně). Boulder, "
+"CO: Národní centrum pro atmosférický výzkum. <a href=\"http://www.ngdc.noaa."
+"gov/ecosys/cdroms/ged_iia/datasets/a04/lw.htm\">http://www.ngdc.noaa.gov/"
+"ecosys/cdroms/ged_iia/datasets/a04/lw.htm</a></li><li>CRU CL 2.0: New, M., "
+"Lister, D., Hulme, M. a Makin, I., 2002: Datový soubor s vysokým rozlišením "
+"o povrchovém klimatu globálních pevninských oblastí. Climate Research 21.<a "
+"href=\"https://crudata.uea.ac.uk/cru/data/hrg\">https://crudata.uea.ac.uk/"
+"cru/data/hrg</a></li></ul></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:284
 msgctxt "QObject|"
@@ -9210,6 +9411,13 @@ msgid ""
 "OpenStreetMap_License\">Creative Commons Attribution-ShareAlike 2.0 license</"
 "a>.</p>"
 msgstr ""
+"<p><i>OpenStreetMap</i><br />Mapy ulic, které se v aplikaci Marble používají "
+"a jsou stahovány, poskytuje projekt <a href=\"https://www.openstreetmap.org"
+"\">OpenStreetMap</a> (\"OSM\"). OSM je otevřená komunita, která vytváří "
+"volně editovatelné mapy.<br /><i>Licence</i>: Data OpenStreetMap lze volně "
+"používat v souladu s podmínkami licence <a href=\"https://wiki.openstreetmap."
+"org/index.php/OpenStreetMap_License\">Creative Commons Attribution-"
+"ShareAlike 2.0</a>.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:292
 msgctxt "QObject|"
@@ -9220,6 +9428,11 @@ msgid ""
 "href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0 "
 "Universal</a> license.</p>"
 msgstr ""
+"<p><i>Ikony</i><br />Některé ikony pocházejí z <a href=\"https://www.sjjb.co."
+"uk/mapicons\">SJJB Management</a> a <a href=\"https://thenounproject.com"
+"\">NounProject</a>. Tyto ikony lze volně používat v souladu s podmínkami "
+"licence <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 "
+"1.0 Universal</a>.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:297
 msgctxt "QObject|"
@@ -9229,6 +9442,10 @@ msgid ""
 "of the <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</"
 "a> license.</p>"
 msgstr ""
+"<p>Některé ikony pocházejí z <a href=\"https://fortawesome.github.com/Font-"
+"Awesome\">Font Awesome</a>. Tyto ikony lze volně používat v souladu s "
+"podmínkami licence <a href=\"https://creativecommons.org/licenses/by/3.0/"
+"\">CC BY 3.0</a>.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:300
 msgctxt "QObject|"
@@ -9240,6 +9457,12 @@ msgid ""
 "\"https://wiki.openstreetmap.org/index.php/OpenStreetMap_License\">Creative "
 "Commons Attribution-ShareAlike 2.0 license</a>.</p>"
 msgstr ""
+"<p><i>OpenRouteService</i><br />Některé trasy, které se v aplikaci Marble "
+"používají a jsou stahovány, poskytuje projekt <a href=\"https://maps."
+"openrouteservice.org\">OpenRouteService</a> (\"ORS\"). <br /><i>Licence</i>: "
+"Data OpenRouteService lze volně používat v souladu s podmínkami licence <a "
+"href=\"https://wiki.openstreetmap.org/index.php/OpenStreetMap_License"
+"\">Creative Commons Attribution-ShareAlike 2.0</a>.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:306
 msgctxt "QObject|"
@@ -9251,6 +9474,13 @@ msgid ""
 "href=\"https://wiki.openstreetmap.org/index.php/OpenStreetMap_License"
 "\">Creative Commons Attribution-ShareAlike 2.0 license</a>.</p>"
 msgstr ""
+"<p><i>Open Source Routing Machine</i><br />Některé trasy používané v "
+"aplikaci Marble, které lze stáhnout, poskytuje projekt <a href=\"http://"
+"project-osrm.org\">Open Source Routing Machine</a> (\"OSRM\"). <br /"
+"><i>Licence</i>: Data Open Source Routing Machine lze volně používat v "
+"souladu s podmínkami licence <a href=\"https://wiki.openstreetmap.org/index."
+"php/OpenStreetMap_License\">Creative Commons Attribution-ShareAlike 2.0</a>."
+"</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:312
 msgctxt "QObject|"
@@ -9264,6 +9494,15 @@ msgid ""
 "MapQuest routing service is subject to the <a href=\"https://info.mapquest."
 "com/terms-of-use/\">MapQuest terms of use</a>.</p>"
 msgstr ""
+"<p><i>MapQuest</i><br />Některé trasy používané v aplikaci Marble, které lze "
+"stáhnout, poskytuje <a href=\"https://www.mapquest.com/\">MapQuest</a> "
+"prostřednictvím svých API a webových služeb Open Data Map.<br />Trasy jsou "
+"poskytovány společností MapQuest na základě dat OpenStreetMap, která lze "
+"volně používat v souladu s podmínkami licence <a href=\"https://wiki."
+"openstreetmap.org/index.php/OpenStreetMap_License\">Creative Commons "
+"Attribution-ShareAlike 2.0</a>. Používání navigační služby MapQuest se řídí "
+"<a href=\"https://info.mapquest.com/terms-of-use/\">podmínkami použití "
+"MapQuest</a>.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:319
 msgctxt "QObject|"
@@ -9276,6 +9515,8 @@ msgid ""
 "<p><i>World Gazetteer</i><br />Stefan Helders <a href=\"http://www.world-"
 "gazetteer.com\">http://www.world-gazetteer.com</a></p>"
 msgstr ""
+"<p><i>World Gazetteer</i><br />Stefan Helders <a href=\"http://www.world-"
+"gazetteer.com\">http://www.world-gazetteer.com</a></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:322
 msgctxt "QObject|"
@@ -9285,6 +9526,10 @@ msgid ""
 "under the terms of the <a href=\"https://creativecommons.org/licenses/by/3.0/"
 "\">Creative Commons Attribution 3.0 license</a>.</p>"
 msgstr ""
+"<p><i>Geonames.org</i><br /><a href=\"https://www.geonames.org/\">https://"
+"www.geonames.org/</a><i>Licence</i>: Data Geonames.org lze volně používat v "
+"souladu s podmínkami licence <a href=\"https://creativecommons.org/licenses/"
+"by/3.0/\">Creative Commons Attribution 3.0</a>.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:326
 msgctxt "QObject|"
@@ -9309,6 +9554,11 @@ msgid ""
 "openclipart.org</a> and reworked them. All flags are under the public domain "
 "(see comments inside the svg files).</p>"
 msgstr ""
+"<p><i>Vlajky světa</i><br />Vlajky byly převzaty z Wikipedie (<a href="
+"\"https://www.wikipedia.org\">https://www.wikipedia.org</a>), která je zase "
+"převzala z <a href=\"https://www.openclipart.org\">https://www.openclipart."
+"org</a> a upravila je. Všechny vlajky jsou ve veřejné doméně (viz komentáře "
+"uvnitř souborů SVG).</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:334
 msgctxt "QObject|"
@@ -9323,12 +9573,16 @@ msgid ""
 "(1991)<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p."
 "html\"> https://heasarc.gsfc.nasa.gov</a></p>"
 msgstr ""
+"<p><i>Katalog jasných hvězd</i><br />5. revidované vydání (předběžná verze) "
+"Hoffleit D., Warren Jr W.H., Astronomical Data Center, NSSDC/ADC (1991)<a "
+"href=\"https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html\"> "
+"https://heasarc.gsfc.nasa.gov</a></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:366
 #, qt-format
 msgctxt "Marble::MarbleAboutDialog|"
 msgid "Using Marble Library version %1"
-msgstr ""
+msgstr "Používá se knihovna Marble ve verzi %1"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:375
 #, qt-format
@@ -9631,21 +9885,23 @@ msgid ""
 "Allows you to store routes in owncloud. Each route must be uploaded/"
 "downloaded manually."
 msgstr ""
+"Umožňuje ukládat trasy do OwnCloud. Každou trasu je nutné nahrát nebo "
+"stáhnout ručně."
 
 #: src/lib/marble/MarbleCloudSyncSettingsWidget.ui:51
 msgctxt "MarbleCloudSyncSettingsWidget|"
 msgid "Enable route synchronization"
-msgstr ""
+msgstr "Povolit synchronizaci tras"
 
 #: src/lib/marble/MarbleCloudSyncSettingsWidget.ui:84
 msgctxt "MarbleCloudSyncSettingsWidget|"
 msgid "Automatically sync all bookmarks to the server."
-msgstr ""
+msgstr "Automaticky synchronizovat všechny záložky se serverem."
 
 #: src/lib/marble/MarbleCloudSyncSettingsWidget.ui:87
 msgctxt "MarbleCloudSyncSettingsWidget|"
 msgid "Enable bookmark synchronization"
-msgstr ""
+msgstr "Povolit synchronizaci záložek"
 
 #: src/lib/marble/MarbleCloudSyncSettingsWidget.ui:119
 msgctxt "MarbleCloudSyncSettingsWidget|"
@@ -9665,7 +9921,7 @@ msgstr "Server:"
 #: src/lib/marble/MarbleCloudSyncSettingsWidget.ui:160
 msgctxt "MarbleCloudSyncSettingsWidget|"
 msgid "Remote server URL, e.g. myserver.com/owncloud"
-msgstr ""
+msgstr "URL vzdáleného serveru, např. myserver.com/owncloud"
 
 #: src/lib/marble/MarbleCloudSyncSettingsWidget.ui:167
 msgctxt "MarbleCloudSyncSettingsWidget|"
@@ -9720,7 +9976,7 @@ msgstr "stop"
 #: src/lib/marble/MarbleLocale.cpp:125
 msgctxt "QObject|means inches"
 msgid "in"
-msgstr ""
+msgstr "palců"
 
 #: src/lib/marble/MarbleLocale.cpp:127
 msgctxt "QObject|means yards"
@@ -9740,7 +9996,7 @@ msgstr "nm"
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:17
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "Dragging and Animation"
-msgstr ""
+msgstr "Přetahování a animace"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:37
 msgctxt "MarbleNavigationSettingsWidget|"
@@ -9895,6 +10151,10 @@ msgid ""
 "josm or merkaartor, make sure that the respective application is installed.</"
 "p>"
 msgstr ""
+"<p>Aplikace, která se spouští pro úpravy map. Potlatch (výchozí volba) "
+"vyžaduje nainstalovaný webový prohlížeč s podporou technologie Flash. Pokud "
+"zvolíte josm nebo merkaartor, ujistěte se, že je příslušná aplikace "
+"nainstalována.</p>"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:198
 msgctxt "MarbleNavigationSettingsWidget|"
@@ -9924,7 +10184,7 @@ msgstr "Nahoru"
 #: src/lib/marble/MarbleNavigator.ui:65
 msgctxt "MarbleNavigator|"
 msgid "Tilts the globe's axis towards the user."
-msgstr ""
+msgstr "Naklání osu zeměkoule směrem k uživateli."
 
 #: src/lib/marble/MarbleNavigator.ui:68 src/lib/marble/MarbleNavigator.ui:84
 #: src/lib/marble/MarbleNavigator.ui:103 src/lib/marble/MarbleNavigator.ui:122
@@ -9942,7 +10202,7 @@ msgstr "Vlevo"
 #: src/lib/marble/MarbleNavigator.ui:81
 msgctxt "MarbleNavigator|"
 msgid "Rotates the globe counterclockwise around its axis."
-msgstr ""
+msgstr "Otáčí glóbusem proti směru hodinových ručiček kolem své osy."
 
 #: src/lib/marble/MarbleNavigator.ui:97
 msgctxt "MarbleNavigator|"
@@ -9969,7 +10229,7 @@ msgstr "Vpravo"
 #: src/lib/marble/MarbleNavigator.ui:119
 msgctxt "MarbleNavigator|"
 msgid "Rotates the globe clockwise around its axis."
-msgstr ""
+msgstr "Otáčí glóbusem ve směru hodinových ručiček kolem své osy."
 
 #: src/lib/marble/MarbleNavigator.ui:135
 msgctxt "MarbleNavigator|"
@@ -9979,7 +10239,7 @@ msgstr "Dolů"
 #: src/lib/marble/MarbleNavigator.ui:138
 msgctxt "MarbleNavigator|"
 msgid "Tilts the globe's axis away from the user."
-msgstr ""
+msgstr "Nakloní osu zeměkoule směrem od uživatele."
 
 #: src/lib/marble/MarbleNavigator.ui:151
 msgctxt "MarbleNavigator|"
@@ -10055,6 +10315,26 @@ msgid ""
 "family:'Sans Serif';\">Also some of the plugins might allow for tweaking "
 "their configuration a bit. </span></p></body></html>"
 msgstr ""
+"<!DOCTYPE HTML PUBLIC „-//W3C//DTD HTML 4.0//EN“ „http://www.w3.org/TR/REC-"
+"html40/strict.dtd“>\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:‚DejaVu Sans‘; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:"
+"‚Sans Serif‘;\">Toto je strojovna Marble pro pokročilé uživatele. Zde můžete "
+"vybírat a odznačovat funkce, které jsou poskytovány prostřednictvím modulů. "
+"</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:"
+"‚Sans Serif‘;\">Zrušením výběru modulu odstraníte danou funkci z mapy, "
+"nabídek a panelů nástrojů. </span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:"
+"‚Sans Serif‘;\">Některé moduly také umožňují mírně upravit jejich nastavení. "
+"</span></p></body></html>"
 
 #: src/lib/marble/MarblePluginSettingsWidget.ui:26
 msgctxt "MarblePluginSettingsWidget|"
