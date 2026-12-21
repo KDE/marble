@@ -32,6 +32,7 @@
                 "Name[sv]": "Friedrich W. H. Kossebau",
                 "Name[tr]": "Friedrich W. H. Kossebau",
                 "Name[uk]": "Friedrich W. H. Kossebau",
+                "Name[uz]": "Friedrich W. H. Kossebau",
                 "Name[zh_CN]": "Friedrich W. H. Kossebau"
             }
         ],
@@ -63,6 +64,7 @@
         "Description[sv]": "Visar tiden i olika delar av världen",
         "Description[tr]": "Dünyanın farklı bölgelerindeki zamanı gösterir",
         "Description[uk]": "Показує вам час у різних частинах світу",
+        "Description[uz]": "Dunyoning turli qismlaridagi vaqtni körsatadi",
         "Description[zh_CN]": "显示世界各地时间",
         "Icon": "marble",
         "Id": "org.kde.plasma.worldclock",
@@ -96,6 +98,7 @@
         "Name[tr]": "Dünya Saati",
         "Name[ug]": "دۇنيا سائىتى",
         "Name[uk]": "Світовий годинник",
+        "Name[uz]": "Dunyo soati",
         "Name[zh_CN]": "世界时钟",
         "Version": "0.2",
         "Website": "https://marble.kde.org/"

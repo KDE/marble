@@ -30,6 +30,7 @@
         "Name[tr]": "Bilye Part",
         "Name[ug]": "Marble بۆلەك",
         "Name[uk]": "Компонент Marble",
+        "Name[uz]": "Marble komponenti",
         "Name[zh_CN]": "Marble 组件",
         "ServiceTypes": [
             "Browser/View",

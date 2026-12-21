@@ -31,6 +31,7 @@
                 "Name[sv]": "Friedrich W. H. Kossebau",
                 "Name[tr]": "Friedrich W. H. Kossebau",
                 "Name[uk]": "Friedrich W. H. Kossebau",
+                "Name[uz]": "Friedrich W. H. Kossebau",
                 "Name[zh_CN]": "Friedrich W. H. Kossebau"
             }
         ],
@@ -61,6 +62,7 @@
         "Description[sv]": "Slå upp platser i OpenStreetMap med Marble",
         "Description[tr]": "Bilye ile yerlere OpenStreetMap kullanarak bakın",
         "Description[uk]": "Пошук місць на картах OpenStreetMap за допомогою Marble",
+        "Description[uz]": "Marble yordamida OpenStreetMap'dan joylarni qidiriş",
         "Description[zh_CN]": "用 Marble 查找 OpenStreetMap 中的位置",
         "EnabledByDefault": true,
         "Icon": "marble",
@@ -92,6 +94,7 @@
         "Name[sv]": "OpenStreetMap med Marble",
         "Name[tr]": "Bilye ile OpenStreetMap",
         "Name[uk]": "OpenStreetMap за допомогою Marble",
+        "Name[uz]": "Marble bilan OpenStreetMap",
         "Name[zh_CN]": "通过 Marble 使用 OpenStreetMap",
         "Version": "0.1",
         "Website": "https://edu.kde.org/marble"
