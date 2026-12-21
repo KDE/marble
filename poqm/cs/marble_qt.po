@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: marble_qt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-05-14 08:01+0000\n"
-"PO-Revision-Date: 2026-12-19 23:31+0100\n"
+"PO-Revision-Date: 2026-12-21 00:33+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -1771,7 +1771,7 @@ msgstr "Mapa ukazující průměrné prosincové teploty."
 #. file data/maps/earth/bluemarble/bluemarble.dgml:11
 msgctxt "DGML|"
 msgid "Satellite View"
-msgstr "Družicový pohled"
+msgstr "Satelitní pohled"
 
 #. file data/maps/earth/bluemarble/bluemarble.dgml:21
 msgctxt "DGML|"
@@ -8834,7 +8834,7 @@ msgid ""
 "com</a><br /><i>Project: Visualization of Satellite Orbits</i></p>"
 msgstr ""
 "<p>Guillaume Martres, <a href=\"mailto:smarter@ubuntu.com\">smarter@ubuntu."
-"com</a><br /><i>Projekt: Vizualizace orbitů družic</i></p>"
+"com</a><br /><i>Projekt: Vizualizace oběžných drah satelitů</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:149
 msgctxt "QObject|"
@@ -10905,7 +10905,7 @@ msgid ""
 "Marble requires additional software in order to create movies. Please get %1 "
 msgstr ""
 "Pro vytváření videí v programu Marble je zapotřebí další software. Stáhněte "
-"si prosím %1"
+"si prosím %1 "
 
 #: src/lib/marble/MovieCapture.cpp:62
 msgctxt "Marble::MovieCapture|"
@@ -12246,7 +12246,7 @@ msgstr ""
 "white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-"
 "weight:400; font-style:normal; text-decoration:none;\"><p style=\" margin-"
 "top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-"
-"indent:0; text-indent:0px;\"><span style=\" font-weight:600;\">Družicový "
+"indent:0; text-indent:0px;\"><span style=\" font-weight:600;\">Satelitní "
 "pohled</span></p><p style=\" margin-top:0px; margin-bottom:0px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Země jak "
 "vypadá při pohledu z vesmíru. Mapa je postavena na krásných obrázcích \"Blue "
@@ -13988,7 +13988,7 @@ msgstr "Značka výškového pr&ofilu"
 #: src/plugins/render/elevationprofilemarker/ElevationProfileMarker.cpp:85
 msgctxt "Marble::ElevationProfileMarker|"
 msgid "Marks the current elevation of the elevation profile on the map."
-msgstr ""
+msgstr "Označuje aktuální nadmořskou výšku výškového profilu na mapě."
 
 #: src/plugins/render/elevationprofilemarker/ElevationProfileMarker.cpp:134
 msgctxt "Marble::ElevationProfileMarker|"
@@ -14014,7 +14014,7 @@ msgstr "Pro&hlížení souborů"
 #: src/plugins/render/fileview/FileViewFloatItem.cpp:65
 msgctxt "Marble::FileViewFloatItem|"
 msgid "A list of currently opened files"
-msgstr ""
+msgstr "Seznam aktuálně otevřených souborů"
 
 #: src/plugins/render/fileview/FileViewFloatItem.cpp:201
 msgctxt "Marble::FileViewFloatItem|"
@@ -14053,7 +14053,7 @@ msgstr "&Místa"
 #: src/plugins/render/foursquare/FoursquarePlugin.cpp:56
 msgctxt "Marble::FoursquarePlugin|"
 msgid "Displays trending Foursquare places"
-msgstr ""
+msgstr "Zobrazuje nejoblíbenější místa na Foursquare"
 
 #: src/plugins/render/gpsinfo/GpsInfo.cpp:41
 msgctxt "Marble::GpsInfo|"
@@ -14068,7 +14068,7 @@ msgstr "&GpsInfo"
 #: src/plugins/render/gpsinfo/GpsInfo.cpp:61
 msgctxt "Marble::GpsInfo|"
 msgid "This is a float item that provides Gps Information."
-msgstr ""
+msgstr "Jedná se o plovoucí prvek, který poskytuje informace o poloze GPS."
 
 #: src/plugins/render/gpsinfo/GpsInfo.cpp:115
 msgctxt "Marble::GpsInfo|"
@@ -14264,11 +14264,12 @@ msgstr "&Licence"
 msgctxt "Marble::License|"
 msgid "This is a float item that provides copyright information."
 msgstr ""
+"Jedná se o plovoucí prvek, který obsahuje informace o autorských právech."
 
 #: src/plugins/render/license/License.cpp:229
 msgctxt "Marble::License|"
 msgid "&Full License"
-msgstr ""
+msgstr "&Plná licence"
 
 #: src/plugins/render/license/License.cpp:233
 msgctxt "Marble::License|"
@@ -14554,12 +14555,12 @@ msgstr "anonymní"
 #: src/plugins/render/notes/NotesPlugin.cpp:34
 msgctxt "Marble::NotesPlugin|"
 msgid "OSM Mapper Notes"
-msgstr ""
+msgstr "Poznámky pro OSM Mapper"
 
 #: src/plugins/render/notes/NotesPlugin.cpp:64
 msgctxt "Marble::NotesPlugin|"
 msgid "Display OpenStreetMap Mapper Notes."
-msgstr ""
+msgstr "Zobrazit poznámky k nástroji OpenStreetMap Mapper."
 
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:14
 msgctxt "OpenCachingCacheDialog|"
@@ -14574,7 +14575,7 @@ msgstr "Obecné"
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:36
 msgctxt "OpenCachingCacheDialog|"
 msgid "Cache name:"
-msgstr ""
+msgstr "Název keše:"
 
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:56
 msgctxt "OpenCachingCacheDialog|"
@@ -14624,7 +14625,7 @@ msgstr "Zeměpisná šířka:"
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:236
 msgctxt "OpenCachingCacheDialog|"
 msgid "Date hidden:"
-msgstr ""
+msgstr "Skryté datum:"
 
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:256
 msgctxt "OpenCachingCacheDialog|"
@@ -14704,7 +14705,7 @@ msgstr "Konec:"
 #: src/plugins/render/opencaching/OpenCachingItem.cpp:173
 msgctxt "Marble::OpenCachingItem|"
 msgid "<tr><td align=\"right\">Cache name</td>"
-msgstr ""
+msgstr "<tr><td align=\"right\">Název keše</td>"
 
 #: src/plugins/render/opencaching/OpenCachingItem.cpp:174
 msgctxt "Marble::OpenCachingItem|"
@@ -14714,7 +14715,7 @@ msgstr "<tr><td align=\"right\">Uživatelské jméno</td><td>"
 #: src/plugins/render/opencaching/OpenCachingItem.cpp:177
 msgctxt "Marble::OpenCachingItem|"
 msgid "<tr><td align=\"right\">Date hidden</td><td>"
-msgstr ""
+msgstr "<tr><td align=\"right\">Skryté datum</td><td>"
 
 #: src/plugins/render/opencaching/OpenCachingItem.cpp:179
 msgctxt "Marble::OpenCachingItem|"
@@ -14729,27 +14730,27 @@ msgstr "<tr><td align=\"right\">Velikost</td><td>"
 #: src/plugins/render/opencaching/OpenCachingPlugin.cpp:23
 msgctxt "Marble::OpenCachingPlugin|"
 msgid "Cache positions by opencaching.de."
-msgstr ""
+msgstr "Umístění keší podle opencaching.de."
 
 #: src/plugins/render/opencaching/OpenCachingPlugin.cpp:46
 msgctxt "Marble::OpenCachingPlugin|"
 msgid "OpenCaching"
-msgstr ""
+msgstr "OpenCaching"
 
 #: src/plugins/render/opencaching/OpenCachingPlugin.cpp:51
 msgctxt "Marble::OpenCachingPlugin|"
 msgid "&OpenCaching"
-msgstr ""
+msgstr "&OpenCaching"
 
 #: src/plugins/render/opencaching/OpenCachingPlugin.cpp:56
 msgctxt "Marble::OpenCachingPlugin|"
 msgid "Shows caches from OpenCaching.de on the screen."
-msgstr ""
+msgstr "Zobrazuje na obrazovce keše ze stránky OpenCaching.de."
 
 #: src/plugins/render/opendesktop/OpenDesktopConfigWidget.ui:14
 msgctxt "OpenDesktopConfigWidget|"
 msgid "OpenDesktop plugin configuration"
-msgstr ""
+msgstr "Nastavení modulu OpenDesktop"
 
 #: src/plugins/render/opendesktop/OpenDesktopConfigWidget.ui:22
 msgctxt "OpenDesktopConfigWidget|"
@@ -14772,6 +14773,8 @@ msgid ""
 "Shows OpenDesktop users' avatars and some extra information about them on "
 "the map."
 msgstr ""
+"Na mapě zobrazuje avatary uživatelů OpenDesktop a některé doplňující "
+"informace o nich."
 
 #: src/plugins/render/overviewmap/OverviewMap.cpp:71
 msgctxt "Marble::OverviewMap|"
@@ -14871,7 +14874,7 @@ msgstr "Dotaz selhal"
 #: src/plugins/render/photo/FlickrParser.cpp:39
 msgctxt "QObject|"
 msgid "The file is not a valid Flickr answer."
-msgstr ""
+msgstr "Tento soubor není platnou odpovědí na Flickru."
 
 #: src/plugins/render/photo/PhotoConfigWidget.ui:14
 msgctxt "PhotoConfigWidget|"
@@ -14910,36 +14913,38 @@ msgstr ""
 msgctxt "Marble::PhotoPlugin|"
 msgid "Attribution-NonCommercial-ShareAlike License"
 msgstr ""
+"Licence \"Uveďte autora – Pouze pro nekomerční účely – Sdílejte pod stejnými "
+"podmínkami\""
 
 #: src/plugins/render/photo/PhotoPlugin.cpp:118
 msgctxt "Marble::PhotoPlugin|"
 msgid "Attribution-NonCommercial License"
-msgstr ""
+msgstr "Licence \"Uveďte autora – Pouze pro nekomerční účely\""
 
 #: src/plugins/render/photo/PhotoPlugin.cpp:125
 msgctxt "Marble::PhotoPlugin|"
 msgid "Attribution-NonCommercial-NoDerivs License"
-msgstr ""
+msgstr "Licence \"Uveďte autora – Pouze pro nekomerční účely – Bez úprav\""
 
 #: src/plugins/render/photo/PhotoPlugin.cpp:132
 msgctxt "Marble::PhotoPlugin|"
 msgid "Attribution License"
-msgstr ""
+msgstr "Licence \"Uveďte autora\""
 
 #: src/plugins/render/photo/PhotoPlugin.cpp:139
 msgctxt "Marble::PhotoPlugin|"
 msgid "Attribution-ShareAlike License"
-msgstr ""
+msgstr "Licence \"Uveďte autora – Sdílejte pod stejnými podmínkami\""
 
 #: src/plugins/render/photo/PhotoPlugin.cpp:146
 msgctxt "Marble::PhotoPlugin|"
 msgid "Attribution-NoDerivs License"
-msgstr ""
+msgstr "Licence \"Uveďte autora – Žádné úpravy\""
 
 #: src/plugins/render/photo/PhotoPlugin.cpp:153
 msgctxt "Marble::PhotoPlugin|"
 msgid "No known copyright restrictions"
-msgstr ""
+msgstr "Nejsou známa žádná omezení vyplývající z autorských práv"
 
 #: src/plugins/render/positionmarker/PositionMarker.cpp:79
 msgctxt "Marble::PositionMarker|"
@@ -14954,29 +14959,29 @@ msgstr "Značka &pozice"
 #: src/plugins/render/positionmarker/PositionMarker.cpp:99
 msgctxt "Marble::PositionMarker|"
 msgid "draws a marker at the current position"
-msgstr ""
+msgstr "nakreslí značku na aktuální pozici"
 
 #: src/plugins/render/positionmarker/PositionMarker.cpp:327
 #: src/plugins/render/positionmarker/PositionMarker.cpp:428
 #, qt-format
 msgctxt "Marble::PositionMarker|"
 msgid "Cursor Size: %1"
-msgstr ""
+msgstr "Velikost kurzoru: %1"
 
 #: src/plugins/render/positionmarker/PositionMarker.cpp:367
 msgctxt "Marble::PositionMarker|"
 msgid "Choose Custom Cursor"
-msgstr ""
+msgstr "Vyberte vlastní kurzor"
 
 #: src/plugins/render/positionmarker/PositionMarker.cpp:406
 msgctxt "Marble::PositionMarker|"
 msgid "Please choose a color"
-msgstr ""
+msgstr "Vyberte si prosím barvu"
 
 #: src/plugins/render/positionmarker/PositionMarkerConfigWidget.ui:14
 msgctxt "PositionMarkerConfigWidget|"
 msgid "Configure Position Marker Plugin"
-msgstr ""
+msgstr "Nastavení modulu pro značení polohy"
 
 #: src/plugins/render/positionmarker/PositionMarkerConfigWidget.ui:20
 msgctxt "PositionMarkerConfigWidget|"
@@ -15004,6 +15009,8 @@ msgctxt "PositionMarkerConfigWidget|"
 msgid ""
 "Position marker images indicating the direction should point north (top)."
 msgstr ""
+"Obrázky orientačních značek udávající směr by měly směřovat na sever "
+"(nahoru)."
 
 #: src/plugins/render/positionmarker/PositionMarkerConfigWidget.ui:150
 msgctxt "PositionMarkerConfigWidget|"
@@ -15023,7 +15030,7 @@ msgstr "Pře&snost:"
 #: src/plugins/render/positionmarker/PositionMarkerConfigWidget.ui:191
 msgctxt "PositionMarkerConfigWidget|"
 msgid "Color of the position marker's accuracy indicator."
-msgstr ""
+msgstr "Barva ukazatele přesnosti polohového značkovače."
 
 #: src/plugins/render/positionmarker/PositionMarkerConfigWidget.ui:201
 msgctxt "PositionMarkerConfigWidget|"
@@ -15039,12 +15046,12 @@ msgstr "Barva značení stopy."
 #: src/plugins/render/postalcode/PostalCodePlugin.cpp:38
 msgctxt "Marble::PostalCodePlugin|"
 msgid "Postal Codes"
-msgstr ""
+msgstr "Poštovní směrovací čísla"
 
 #: src/plugins/render/postalcode/PostalCodePlugin.cpp:63
 msgctxt "Marble::PostalCodePlugin|"
 msgid "Shows postal codes of the area on the map."
-msgstr ""
+msgstr "Na mapě se zobrazí poštovní směrovací čísla dané oblasti."
 
 #: src/plugins/render/progress/ProgressFloatItem.cpp:70
 msgctxt "Marble::ProgressFloatItem|"
@@ -15059,12 +15066,12 @@ msgstr "&Průběh stahování"
 #: src/plugins/render/progress/ProgressFloatItem.cpp:90
 msgctxt "Marble::ProgressFloatItem|"
 msgid "Shows a pie chart download progress indicator"
-msgstr ""
+msgstr "Zobrazuje indikátor průběhu stahování ve formě výsečového grafu"
 
 #: src/plugins/render/routing/RoutingConfigDialog.ui:14
 msgctxt "RoutingConfigDialog|"
 msgid "Routing Configuration"
-msgstr ""
+msgstr "Nastavení trasy"
 
 #: src/plugins/render/routing/RoutingConfigDialog.ui:20
 msgctxt "RoutingConfigDialog|"
@@ -15093,28 +15100,28 @@ msgstr ""
 #: src/plugins/render/routing/RoutingPlugin.cpp:235
 msgctxt "QObject|"
 msgid "Starting guidance mode, please wait..."
-msgstr ""
+msgstr "Spouštění režimu navádění, prosím čekejte..."
 
 #: src/plugins/render/routing/RoutingPlugin.cpp:289
 msgctxt "QObject|"
 msgid "Calculate a route to get directions."
-msgstr ""
+msgstr "Výpočet trasy pro získání pokynů k cestě."
 
 #: src/plugins/render/routing/RoutingPlugin.cpp:292
 msgctxt "QObject|"
 msgid "Route left."
-msgstr ""
+msgstr "Odbočte vlevo."
 
 #: src/plugins/render/routing/RoutingPlugin.cpp:295
 msgctxt "QObject|"
 msgid "Destination ahead."
-msgstr ""
+msgstr "Cíl je před námi."
 
 #: src/plugins/render/routing/RoutingPlugin.cpp:308
 msgctxt "QObject|"
 msgid ""
 "Arrived at destination. <a href=\"#reverse\">Calculate the way back.</a>"
-msgstr ""
+msgstr "Dorazili jsme do cíle. <a href=\"#reverse\">Vypočítat cestu zpět.</a>"
 
 #: src/plugins/render/routing/RoutingPlugin.cpp:440
 msgctxt "Marble::RoutingPlugin|"
@@ -15129,7 +15136,7 @@ msgstr "T&rasa"
 #: src/plugins/render/routing/RoutingPlugin.cpp:460
 msgctxt "Marble::RoutingPlugin|"
 msgid "Routing information and navigation controls"
-msgstr ""
+msgstr "Informace o trase a ovládací prvky navigace"
 
 #: src/plugins/render/routing/RoutingPlugin.ui:129
 msgctxt "RoutingPlugin|"
@@ -15189,12 +15196,12 @@ msgstr "Jiné"
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:34
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Spacecrafts"
-msgstr ""
+msgstr "Kosmické lodě"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:35
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Spaceprobes"
-msgstr ""
+msgstr "Kosmické sondy"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:37
 msgctxt "Marble::SatellitesConfigDialog|"
@@ -15249,7 +15256,7 @@ msgstr "Neptun"
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:128
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "&Satellites"
-msgstr "&Družice"
+msgstr "&Satelity"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:129
 msgctxt "Marble::SatellitesConfigDialog|"
@@ -15264,22 +15271,22 @@ msgstr "&Aktivovat modul"
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:231
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Add Data Source"
-msgstr ""
+msgstr "Přidat zdroj dat"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:231
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "URL or File path:"
-msgstr ""
+msgstr "URL nebo cesta k souboru:"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:237
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Invalid data source input"
-msgstr ""
+msgstr "Neplatný vstup zdroje dat"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:237
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Please enter a valid URL or file path!"
-msgstr ""
+msgstr "Zadejte prosím platnou adresu URL nebo cestu k souboru!"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:260
 msgctxt "Marble::SatellitesConfigDialog|"
@@ -15289,12 +15296,12 @@ msgstr "Všechny podporované soubory (*.txt *.msc)"
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:260
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Marble Satellite Catalog (*.msc)"
-msgstr ""
+msgstr "Katalog satelitů Marble (*.msc)"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:260
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Two Line Element Set (*.txt)"
-msgstr ""
+msgstr "Sada dvouřádkových prvků (*.txt)"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:260
 msgctxt "Marble::SatellitesConfigDialog|"
@@ -15304,27 +15311,27 @@ msgstr "Všechny soubory (*.*)"
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:262
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Open Satellite Data File"
-msgstr ""
+msgstr "Otevřít soubor se satelitními daty"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:289
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Delete selected data source"
-msgstr ""
+msgstr "Odstranit vybraný zdroj dat"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:290
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Do you really want to delete the selected data source?"
-msgstr ""
+msgstr "Opravdu chcete odstranit vybraný zdroj dat?"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:14
 msgctxt "SatellitesConfigDialog|"
 msgid "Satellites Configuration"
-msgstr "Nastavení družic"
+msgstr "Nastavení satelitů"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:27
 msgctxt "SatellitesConfigDialog|"
 msgid "&Satellites"
-msgstr "&Družice"
+msgstr "&Satelity"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:44
 msgctxt "SatellitesConfigDialog|"
@@ -15349,7 +15356,7 @@ msgstr "-"
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:104
 msgctxt "SatellitesConfigDialog|"
 msgid "&Reload All Data Sources"
-msgstr ""
+msgstr "&Obnovit všechny zdroje dat"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:127
 msgctxt "SatellitesConfigDialog|"
@@ -15359,7 +15366,7 @@ msgstr "Zdroje satelitních dat:"
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:147
 msgctxt "SatellitesConfigDialog|"
 msgid "Add a new data source (URL)."
-msgstr ""
+msgstr "Přidat nový zdroj dat (URL)."
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:150
 msgctxt "SatellitesConfigDialog|"
@@ -15369,12 +15376,12 @@ msgstr "+"
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:161
 msgctxt "SatellitesConfigDialog|"
 msgid "Open a new data source from disk."
-msgstr ""
+msgstr "Otevřít nový zdroj dat z disku."
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:178
 msgctxt "SatellitesConfigDialog|"
 msgid "Remove selected data source."
-msgstr ""
+msgstr "Odstranit vybraný zdroj dat."
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:181
 msgctxt "SatellitesConfigDialog|"
@@ -15384,7 +15391,7 @@ msgstr "…"
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:204
 msgctxt "SatellitesConfigDialog|"
 msgid "(Built-in Data Sources for Earth Satellites)"
-msgstr ""
+msgstr "(Integrované zdroje dat pro zemské satelity)"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:232
 msgctxt "SatellitesConfigDialog|"
@@ -15396,6 +15403,12 @@ msgid ""
 "decoration: underline; color:#0000ff;\">Two-Line-Element Set</span></a></p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Podporované formáty: <a href=\"https://techbase.kde."
+"org/Projects/Marble/SatelliteCatalogFormat\"><span style=\" text-decoration: "
+"underline; color:#0000ff;\" >Seznam satelitů Marble</span></a>, <a href="
+"\"https://en.wikipedia.org/wiki/Two-line_element_set\"><span style=\" text-"
+"decoration: underline; color:#0000ff;\">Sada dvouřádkových prvků</span></a></"
+"p></body></html>"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:255
 msgctxt "SatellitesConfigDialog|"
@@ -15413,6 +15426,8 @@ msgid ""
 "Configuration options not available since the plugin is disabled at the "
 "moment."
 msgstr ""
+"Možnosti nastavení nejsou k dispozici, protože je modul momentálně "
+"deaktivován."
 
 #: src/plugins/render/satellites/SatellitesConfigModel.cpp:147
 msgctxt "Marble::SatellitesConfigModel|"
@@ -15428,27 +15443,27 @@ msgstr "Nejsou k dispozici žádné informace."
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:40
 msgctxt "Marble::SatellitesPlugin|"
 msgid "Display orbit"
-msgstr ""
+msgstr "Zobrazit oběžnou dráhu"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:44
 msgctxt "Marble::SatellitesPlugin|"
 msgid "Keep centered"
-msgstr ""
+msgstr "Udržovat na středu"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:76
 msgctxt "Marble::SatellitesPlugin|"
 msgid "Satellites"
-msgstr "Družice"
+msgstr "Satelity"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:86
 msgctxt "Marble::SatellitesPlugin|"
 msgid "&Satellites"
-msgstr "&Družice"
+msgstr "&Satelity"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:96
 msgctxt "Marble::SatellitesPlugin|"
 msgid "This plugin displays satellites and their orbits."
-msgstr ""
+msgstr "Tento modul zobrazuje satelity a jejich oběžné dráhy."
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:113
 msgctxt "Marble::SatellitesPlugin|"
@@ -15458,46 +15473,50 @@ msgid ""
 "orbital elements from <ul><li><a href=\"https://ssd.jpl.nasa.gov/?horizons"
 "\">JPL Horizons</a></li></ul>"
 msgstr ""
+"Orbitální prvky zemských satelitů z<ul><li><a href=\"https://www.celestrak."
+"com\">https://www.celestrak.com</a></li></ul>Orbitální prvky planetárních "
+"satelitů z<ul><li><a href=\"https://ssd.jpl.nasa.gov/?horizons\">JPL "
+"Horizons</a></li></ul>"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:417
 msgctxt "Marble::SatellitesPlugin|"
 msgid "Special-Interest Satellites"
-msgstr ""
+msgstr "Satelity pro speciální účely"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:419
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Last 30 Days' Launches"
-msgstr ""
+msgstr "Nově vypuštěné za posledních 30 dní"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:422
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Space Stations"
-msgstr ""
+msgstr "Vesmírné stanice"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:425
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "100 (or so) Brightest"
-msgstr ""
+msgstr "100 (přibližně) nejjasnějších"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:428
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "FENGYUN 1C Debris"
-msgstr ""
+msgstr "Úlomky FENGYUN 1C"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:431
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "IRIDIUM 33 Debris"
-msgstr ""
+msgstr "Úlomky IRIDIUM 33"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:434
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "COSMOS 2251 Debris"
-msgstr ""
+msgstr "Úlomky COSMOS 2251"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:437
 msgctxt "Marble::SatellitesPlugin|"
 msgid "Weather & Earth Resources Satellites"
-msgstr ""
+msgstr "Satelity pro sledování počasí a zemských zdrojů"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:439
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15507,12 +15526,12 @@ msgstr "Počasí"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:442
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "NOAA"
-msgstr ""
+msgstr "NOAA"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:445
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "GOES"
-msgstr ""
+msgstr "GOES"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:448
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15522,22 +15541,22 @@ msgstr "Zdroje dat o Zemi"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:451
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Search & Rescue (SARSAT)"
-msgstr ""
+msgstr "Pátrací a záchranné služby (SARSAT)"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:454
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Disaster Monitoring"
-msgstr ""
+msgstr "Sledování katastrof"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:457
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Tracking and Data Relay Satellite System (TDRSS)"
-msgstr ""
+msgstr "Satelitní systém pro sledování a přenos dat (TDRSS)"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:460
 msgctxt "Marble::SatellitesPlugin|"
 msgid "Communications Satellites"
-msgstr ""
+msgstr "Komunikační satelity"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:462
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15557,12 +15576,12 @@ msgstr "Gorizont"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:471
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Raduga"
-msgstr ""
+msgstr "Raduga"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:474
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Molniya"
-msgstr ""
+msgstr "Molniya"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:477
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15572,7 +15591,7 @@ msgstr "Iridium"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:480
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Orbcomm"
-msgstr ""
+msgstr "Orbcomm"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:483
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15598,17 +15617,17 @@ msgstr "Jiné"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:495
 msgctxt "Marble::SatellitesPlugin|"
 msgid "Navigation Satellites"
-msgstr ""
+msgstr "Navigační satelity"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:497
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "GPS Operational"
-msgstr "GPS běží"
+msgstr "GPS v provozu"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:500
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Glonass Operational"
-msgstr "Glonass běží"
+msgstr "Glonass v provozu"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:503
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15618,12 +15637,12 @@ msgstr "Galileo"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:506
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Satellite-Based Augmentation System (WAAS/EGNOS/MSAS)"
-msgstr ""
+msgstr "Satelitní navigační systém (WAAS/EGNOS/MSAS)"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:509
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Navy Navigation Satellite System (NNSS)"
-msgstr ""
+msgstr "Námořní navigační satelitní systém (NNSS)"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:512
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15633,17 +15652,17 @@ msgstr "Ruská navigace LEO"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:515
 msgctxt "Marble::SatellitesPlugin|"
 msgid "Scientific Satellites"
-msgstr ""
+msgstr "Vědecké satelity"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:517
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Space & Earth Science"
-msgstr ""
+msgstr "Výzkum Země a vesmíru"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:520
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Geodetic"
-msgstr ""
+msgstr "Geodézie"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:523
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15658,12 +15677,12 @@ msgstr "Vzdělání"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:529
 msgctxt "Marble::SatellitesPlugin|"
 msgid "Miscellaneous Satellites"
-msgstr ""
+msgstr "Různé satelity"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:531
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Miscellaneous Military"
-msgstr ""
+msgstr "Různé vojenské"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:534
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15673,7 +15692,7 @@ msgstr "Kalibrace radaru"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:537
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "CubeSats"
-msgstr ""
+msgstr "CubeSaty"
 
 #: src/plugins/render/speedometer/Speedometer.cpp:49
 msgctxt "Marble::Speedometer|"
@@ -15688,7 +15707,7 @@ msgstr "&Rychloměr"
 #: src/plugins/render/speedometer/Speedometer.cpp:69
 msgctxt "Marble::Speedometer|"
 msgid "Display the current cruising speed."
-msgstr ""
+msgstr "Zobrazit aktuální cestovní rychlost."
 
 #: src/plugins/render/speedometer/Speedometer.cpp:120
 msgctxt "Marble::Speedometer|"
@@ -15713,7 +15732,7 @@ msgstr "km/h"
 #: src/plugins/render/stars/StarsConfigWidget.ui:14
 msgctxt "StarsConfigWidget|"
 msgid "Configure Stars Plugin"
-msgstr "Nastavit modul Hvězdy"
+msgstr "Nastavit modul hvězd"
 
 #: src/plugins/render/stars/StarsConfigWidget.ui:24
 msgctxt "StarsConfigWidget|"
@@ -15843,7 +15862,7 @@ msgstr "Latinský název"
 #: src/plugins/render/stars/StarsConfigWidget.ui:406
 msgctxt "StarsConfigWidget|"
 msgid "Native Translation"
-msgstr ""
+msgstr "Původní překlad"
 
 #: src/plugins/render/stars/StarsConfigWidget.ui:411
 msgctxt "StarsConfigWidget|"
@@ -15888,22 +15907,22 @@ msgstr "Přídavný modul ukazující hvězdnou oblohu a Slunce."
 #: src/plugins/render/stars/StarsPlugin.cpp:447
 msgctxt "Marble::StarsPlugin|"
 msgid "Please choose the color for the constellation lines."
-msgstr ""
+msgstr "Vyberte prosím barvu čar znázorňujících souhvězdí."
 
 #: src/plugins/render/stars/StarsPlugin.cpp:458
 msgctxt "Marble::StarsPlugin|"
 msgid "Please choose the color for the constellation labels."
-msgstr ""
+msgstr "Vyberte prosím barvu popisků souhvězdí."
 
 #: src/plugins/render/stars/StarsPlugin.cpp:469
 msgctxt "Marble::StarsPlugin|"
 msgid "Please choose the color for the dso labels."
-msgstr ""
+msgstr "Vyberte prosím barvu štítků pro DSO."
 
 #: src/plugins/render/stars/StarsPlugin.cpp:480
 msgctxt "Marble::StarsPlugin|"
 msgid "Please choose the color for the ecliptic."
-msgstr ""
+msgstr "Vyberte prosím barvu ekliptiky."
 
 #: src/plugins/render/stars/StarsPlugin.cpp:491
 #: src/plugins/render/stars/StarsPlugin.cpp:502
@@ -15950,7 +15969,7 @@ msgstr "Slunce"
 #: src/plugins/render/sun/SunPlugin.cpp:68
 msgctxt "Marble::SunPlugin|"
 msgid "A plugin that shows the Sun."
-msgstr ""
+msgstr "Modul, který zobrazuje Slunce."
 
 #: src/plugins/render/twitter/twitterPlugin.cpp:41
 msgctxt "Marble::twitterPlugin|"
@@ -15965,12 +15984,12 @@ msgstr "&twitter"
 #: src/plugins/render/twitter/twitterPlugin.cpp:56
 msgctxt "Marble::twitterPlugin|"
 msgid "show public twitts in their places"
-msgstr ""
+msgstr "zobrazit veřejné tweety na příslušných místech"
 
 #: src/plugins/render/weather/BBCParser.cpp:238
 msgctxt "QObject|"
 msgid "The file is not a valid BBC answer."
-msgstr ""
+msgstr "Tento soubor není platnou odpovědí BBC."
 
 #: src/plugins/render/weather/BBCWeatherItem.cpp:78
 msgctxt "Marble::BBCWeatherItem|"
@@ -15978,6 +15997,9 @@ msgid ""
 "Supported by <a href=\"https://www.bbc.co.uk/blogs/bbcbackstage\" target="
 "\"_BLANK\">backstage.bbc.co.uk</a>.<br>Weather data from UK MET Office"
 msgstr ""
+"S podporou <a href=\"https://www.bbc.co.uk/blogs/bbcbackstage\" target="
+"\"_BLANK\">backstage.bbc.co.uk</a>.<br>Údaje o počasí od britské "
+"meteorologické služby (MET Office)"
 
 #: src/plugins/render/weather/GeoNamesWeatherItem.cpp:30
 msgctxt "Marble::GeoNamesWeatherItem|"
@@ -15985,11 +16007,13 @@ msgid ""
 "Supported by <a href=\"https://www.geonames.org/export/JSON-webservices.html"
 "\" target=\"_BLANK\">geonames.org</a>"
 msgstr ""
+"S podporou <a href=\"https://www.geonames.org/export/JSON-webservices.html\" "
+"target=\"_BLANK\">geonames.org</a>"
 
 #: src/plugins/render/weather/StationListParser.cpp:42
 msgctxt "QObject|"
 msgid "The file is not a valid file."
-msgstr ""
+msgstr "Tento soubor není platný."
 
 #: src/plugins/render/weather/WeatherConfigWidget.ui:14
 msgctxt "WeatherConfigWidget|"
@@ -16289,7 +16313,7 @@ msgstr "déšť"
 #: src/plugins/render/weather/WeatherData.cpp:320
 msgctxt "WeatherData|"
 msgid "occasionally thunderstorm"
-msgstr ""
+msgstr "občasné bouřky"
 
 #: src/plugins/render/weather/WeatherData.cpp:322
 msgctxt "WeatherData|"
@@ -16304,7 +16328,7 @@ msgstr "krupobití"
 #: src/plugins/render/weather/WeatherData.cpp:327
 msgctxt "WeatherData|"
 msgid "occasionally snow"
-msgstr ""
+msgstr "občasné sněžení"
 
 #: src/plugins/render/weather/WeatherData.cpp:329
 msgctxt "WeatherData|"
@@ -16454,7 +16478,7 @@ msgstr "mmHg"
 #: src/plugins/render/weather/WeatherData.cpp:682
 msgctxt "WeatherData|"
 msgid "inch Hg"
-msgstr ""
+msgstr "inch Hg"
 
 #: src/plugins/render/weather/WeatherData.cpp:708
 msgctxt "WeatherData|air pressure is rising"
@@ -16475,7 +16499,7 @@ msgstr "klesající"
 #, qt-format
 msgctxt "WeatherData|"
 msgid "Publishing time: %1<br>"
-msgstr ""
+msgstr "Čas zveřejnění: %1<br>"
 
 #: src/plugins/render/weather/WeatherData.cpp:746
 #, qt-format
@@ -16523,7 +16547,7 @@ msgstr "Tlak: %1<br>"
 #, qt-format
 msgctxt "WeatherData|"
 msgid "Pressure development: %1<br>"
-msgstr ""
+msgstr "Vývoj tlaku: %1<br>"
 
 #: src/plugins/render/weather/WeatherData.cpp:770
 #, qt-format
@@ -16540,7 +16564,7 @@ msgstr "Počasí"
 #, qt-format
 msgctxt "WeatherItemPrivate|"
 msgid "Station: %1\n"
-msgstr ""
+msgstr "Stanice: %1\n"
 
 #: src/plugins/render/weather/WeatherItem.cpp:107
 #, qt-format
@@ -16609,6 +16633,7 @@ msgctxt "Marble::WeatherPlugin|"
 msgid ""
 "Download weather information from many weather stations all around the world"
 msgstr ""
+"Stáhněte si informace o počasí z mnoha meteorologických stanic po celém světě"
 
 #: src/plugins/render/weather/WeatherPlugin.cpp:109
 msgctxt "Marble::WeatherPlugin|"
@@ -16616,11 +16641,13 @@ msgid ""
 "Supported by backstage.bbc.co.uk.\n"
 "Weather data from UK MET Office"
 msgstr ""
+"S podporou webu backstage.bbc.co.uk.\n"
+"Údaje o počasí od britské meteorologické služby (MET Office)"
 
 #: src/plugins/render/wikipedia/GeonamesParser.cpp:36
 msgctxt "QObject|"
 msgid "The file is not a valid Geonames answer."
-msgstr ""
+msgstr "Tento soubor není platnou odpovědí Geonames."
 
 #: src/plugins/render/wikipedia/WikipediaConfigWidget.ui:14
 msgctxt "WikipediaConfigWidget|"
@@ -16661,6 +16688,8 @@ msgid ""
 "Automatically downloads Wikipedia articles and shows them on the right "
 "position on the map"
 msgstr ""
+"Automaticky stahuje články z Wikipedie a zobrazuje je na správném místě na "
+"mapě"
 
 #: src/plugins/render/wikipedia/WikipediaPlugin.cpp:96
 msgctxt "Marble::WikipediaPlugin|"
@@ -16679,7 +16708,7 @@ msgstr "Zpracování souborů mezipaměti"
 #: src/plugins/runner/cache/CachePlugin.cpp:33
 msgctxt "Marble::CachePlugin|"
 msgid "Create GeoDataDocument from Cache Files"
-msgstr ""
+msgstr "Vytvořit objekt GeoDataDocument ze souborů v mezipaměti"
 
 #: src/plugins/runner/cache/CachePlugin.cpp:48
 msgctxt "Marble::CachePlugin|"
@@ -16699,7 +16728,7 @@ msgstr "Rychlost:"
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:36
 msgctxt "Marble::CycleStreetsConfigWidget|"
 msgid "balanced"
-msgstr "vyvážený"
+msgstr "vyvážené"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:37
 msgctxt "Marble::CycleStreetsConfigWidget|"
@@ -16709,98 +16738,100 @@ msgstr "nejrychlejší"
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:38
 msgctxt "Marble::CycleStreetsConfigWidget|"
 msgid "quietest"
-msgstr ""
+msgstr "nejtišší"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:41
 msgctxt "Marble::CycleStreetsConfigWidget|"
 msgid "slow (16 km/h)"
-msgstr ""
+msgstr "pomalá (16 km/h)"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:42
 msgctxt "Marble::CycleStreetsConfigWidget|"
 msgid "normal (20 km/h)"
-msgstr ""
+msgstr "normální (20 km/h)"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:43
 msgctxt "Marble::CycleStreetsConfigWidget|"
 msgid "fast (24 km/h)"
-msgstr ""
+msgstr "rychlá (24 km/h)"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:45
 msgctxt "Marble::CycleStreetsConfigWidget|"
 msgid "slow (10 mph)"
-msgstr ""
+msgstr "pomalá (10 mph)"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:46
 msgctxt "Marble::CycleStreetsConfigWidget|"
 msgid "normal (12 mph)"
-msgstr ""
+msgstr "normální (12 mph)"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:47
 msgctxt "Marble::CycleStreetsConfigWidget|"
 msgid "fast (15 mph)"
-msgstr ""
+msgstr "rychlá (15 mph)"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:84
 msgctxt "Marble::CycleStreetsPlugin|"
 msgid "This service requires an Internet connection."
-msgstr ""
+msgstr "Tato služba vyžaduje připojení k internetu."
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:89
 msgctxt "Marble::CycleStreetsPlugin|"
 msgid "CycleStreets Routing"
-msgstr ""
+msgstr "Trasy CycleStreets"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:94
 msgctxt "Marble::CycleStreetsPlugin|"
 msgid "CycleStreets"
-msgstr ""
+msgstr "CycleStreets"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:109
 msgctxt "Marble::CycleStreetsPlugin|"
 msgid "Bicycle routing for the United Kingdom using cyclestreets.net"
 msgstr ""
+"Plánování tras pro cyklisty ve Spojeném království pomocí webu cyclestreets."
+"net"
 
 #: src/plugins/runner/geouri/GeoUriPlugin.cpp:20
 msgctxt "Marble::GeoUriPlugin|"
 msgid "Geo URI Search"
-msgstr ""
+msgstr "Vyhledávání podle Geo URI"
 
 #: src/plugins/runner/geouri/GeoUriPlugin.cpp:25
 msgctxt "Marble::GeoUriPlugin|"
 msgid "Geo URI"
-msgstr ""
+msgstr "Geo URI"
 
 #: src/plugins/runner/geouri/GeoUriPlugin.cpp:40
 msgctxt "Marble::GeoUriPlugin|"
 msgid "Input of geographic coordinates by the geo URI scheme"
-msgstr ""
+msgstr "Zadávání zeměpisných souřadnic pomocí schématu geo URI"
 
 #: src/plugins/runner/gosmore-reversegeocoding/GosmoreReverseGeocodingPlugin.cpp:26
 msgctxt "Marble::GosmorePlugin|"
 msgid "Gosmore Reverse Geocoding"
-msgstr ""
+msgstr "Reverzní geokódování Gosmore"
 
 #: src/plugins/runner/gosmore-reversegeocoding/GosmoreReverseGeocodingPlugin.cpp:31
 #: src/plugins/runner/gosmore-routing/GosmoreRoutingPlugin.cpp:31
 msgctxt "Marble::GosmorePlugin|"
 msgid "Gosmore"
-msgstr ""
+msgstr "Gosmore"
 
 #: src/plugins/runner/gosmore-reversegeocoding/GosmoreReverseGeocodingPlugin.cpp:46
 msgctxt "Marble::GosmorePlugin|"
 msgid "Offline reverse geocoding using Gosmore."
-msgstr ""
+msgstr "Offline reverzní geokódování pomocí Gosmore."
 
 #: src/plugins/runner/gosmore-routing/GosmoreRoutingPlugin.cpp:26
 msgctxt "Marble::GosmorePlugin|"
 msgid "Gosmore Routing"
-msgstr ""
+msgstr "Trasy Gosmore"
 
 #: src/plugins/runner/gosmore-routing/GosmoreRoutingPlugin.cpp:46
 msgctxt "Marble::GosmorePlugin|"
 msgid "Offline route retrieval using Gosmore"
-msgstr ""
+msgstr "Načtení trasy v režimu offline pomocí Gosmore"
 
 #: src/plugins/runner/gpsbabel/GpsbabelPlugin.cpp:18
 msgctxt "Marble::GpsbabelPlugin|"
@@ -16810,7 +16841,7 @@ msgstr "Zpracování souborů GPSBabel NMEA"
 #: src/plugins/runner/gpsbabel/GpsbabelPlugin.cpp:33
 msgctxt "Marble::GpsbabelPlugin|"
 msgid "Allows loading of NMEA files through GPSBabel."
-msgstr ""
+msgstr "Umožňuje načítání souborů NMEA prostřednictvím programu GPSBabel."
 
 #: src/plugins/runner/gpsbabel/GpsbabelPlugin.cpp:48
 msgctxt "Marble::GpsbabelPlugin|"
@@ -16825,7 +16856,7 @@ msgstr "Zpracování souborů GPX"
 #: src/plugins/runner/gpx/GpxPlugin.cpp:33
 msgctxt "Marble::GpxPlugin|"
 msgid "Create GeoDataDocument from Gpx Files"
-msgstr ""
+msgstr "Vytvořit objekt GeoDataDocument ze souborů GPX"
 
 #: src/plugins/runner/gpx/GpxPlugin.cpp:48
 msgctxt "Marble::GpxPlugin|"
@@ -16835,7 +16866,7 @@ msgstr "Data GPS"
 #: src/plugins/runner/hostip/HostipPlugin.cpp:22
 msgctxt "Marble::HostipPlugin|"
 msgid "Hostip.info Search"
-msgstr ""
+msgstr "Vyhledávání na Hostip.info"
 
 #: src/plugins/runner/hostip/HostipPlugin.cpp:27
 msgctxt "Marble::HostipPlugin|"
@@ -16846,6 +16877,7 @@ msgstr "Hostip.info"
 msgctxt "Marble::HostipPlugin|"
 msgid "Host name and IP geolocation search using the hostip.info service"
 msgstr ""
+"Vyhledávání názvu hostitele a geolokace IP adresy pomocí služby hostip.info"
 
 #: src/plugins/runner/json/JsonPlugin.cpp:21
 msgctxt "Marble::JsonPlugin|"
@@ -16855,7 +16887,7 @@ msgstr "Zpracování souborů GeoJSON"
 #: src/plugins/runner/json/JsonPlugin.cpp:36
 msgctxt "Marble::JsonPlugin|"
 msgid "Create GeoDataDocument from GeoJSON Files"
-msgstr ""
+msgstr "Vytvořit objekt GeoDataDocument ze souborů GeoJSON"
 
 #: src/plugins/runner/json/JsonPlugin.cpp:52
 msgctxt "Marble::JsonPlugin|"
@@ -16870,7 +16902,7 @@ msgstr "Zpracování souborů KML"
 #: src/plugins/runner/kml/KmlPlugin.cpp:34
 msgctxt "Marble::KmlPlugin|"
 msgid "Create GeoDataDocument from KML and KMZ Files"
-msgstr ""
+msgstr "Vytvořit objekt GeoDataDocument ze souborů KML a KMZ"
 
 #: src/plugins/runner/kml/KmlPlugin.cpp:50
 msgctxt "Marble::KmlPlugin|"
@@ -16880,7 +16912,7 @@ msgstr "Google Earth KML"
 #: src/plugins/runner/latlon/LatLonPlugin.cpp:19
 msgctxt "Marble::LatLonPlugin|"
 msgid "Geographic Coordinates Search"
-msgstr ""
+msgstr "Vyhledávání zeměpisných souřadnic"
 
 #: src/plugins/runner/latlon/LatLonPlugin.cpp:24
 msgctxt "Marble::LatLonPlugin|"
@@ -16890,12 +16922,12 @@ msgstr "Geografické souřadnice"
 #: src/plugins/runner/latlon/LatLonPlugin.cpp:39
 msgctxt "Marble::LatLonPlugin|"
 msgid "Direct input of geographic coordinates"
-msgstr ""
+msgstr "Přímé zadávání zeměpisných souřadnic"
 
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:65
 msgctxt "QObject|"
 msgid "pois"
-msgstr ""
+msgstr "pois"
 
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:67
 msgctxt "QObject|"
@@ -17090,7 +17122,7 @@ msgstr "autobusová zastávka"
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:143
 msgctxt "QObject|"
 msgid "car share"
-msgstr ""
+msgstr "sdílení aut"
 
 #: src/plugins/runner/local-osm-search/DatabaseQuery.cpp:145
 msgctxt "QObject|"
@@ -17145,17 +17177,17 @@ msgstr "památník"
 #: src/plugins/runner/local-osm-search/LocalOsmSearchPlugin.cpp:40
 msgctxt "Marble::LocalOsmSearchPlugin|"
 msgid "Local OSM Search"
-msgstr ""
+msgstr "Místní vyhledávání v OSM"
 
 #: src/plugins/runner/local-osm-search/LocalOsmSearchPlugin.cpp:45
 msgctxt "Marble::LocalOsmSearchPlugin|"
 msgid "Offline OpenStreetMap Search"
-msgstr ""
+msgstr "Offline vyhledávání v OpenStreetMap"
 
 #: src/plugins/runner/local-osm-search/LocalOsmSearchPlugin.cpp:60
 msgctxt "Marble::LocalOsmSearchPlugin|"
 msgid "Searches for addresses and points of interest in offline maps."
-msgstr ""
+msgstr "Vyhledávání adres a zajímavých míst v offline mapách."
 
 #: src/plugins/runner/local-osm-search/OsmDatabase.cpp:265
 #: src/plugins/runner/local-osm-search/OsmDatabase.cpp:267
@@ -17176,7 +17208,7 @@ msgstr "západ"
 #: src/plugins/runner/local-osm-search/OsmDatabase.cpp:273
 msgctxt "QObject|"
 msgid "south-west"
-msgstr ""
+msgstr "jihozápad"
 
 #: src/plugins/runner/local-osm-search/OsmDatabase.cpp:275
 msgctxt "QObject|"
@@ -17201,37 +17233,37 @@ msgstr "severovýchod"
 #: src/plugins/runner/localdatabase/LocalDatabasePlugin.cpp:19
 msgctxt "Marble::LocalDatabasePlugin|"
 msgid "Local Database Search"
-msgstr ""
+msgstr "Vyhledávání v lokální databázi"
 
 #: src/plugins/runner/localdatabase/LocalDatabasePlugin.cpp:24
 msgctxt "Marble::LocalDatabasePlugin|"
 msgid "Local Database"
-msgstr ""
+msgstr "Lokální databáze"
 
 #: src/plugins/runner/localdatabase/LocalDatabasePlugin.cpp:39
 msgctxt "Marble::LocalDatabasePlugin|"
 msgid "Searches the internal Marble database for placemarks"
-msgstr ""
+msgstr "Prohledává interní databázi Marble a hledá značky míst"
 
 #: src/plugins/runner/log/LogPlugin.cpp:18
 msgctxt "Marble::LogfilePlugin|"
 msgid "TangoGPS Log File Parser"
-msgstr ""
+msgstr "Zpracování souborů záznamů TangoGPS"
 
 #: src/plugins/runner/log/LogPlugin.cpp:33
 msgctxt "Marble::LogfilePlugin|"
 msgid "Allows loading of TangoGPS log files."
-msgstr ""
+msgstr "Umožňuje načítání souborů záznamů TangoGPS."
 
 #: src/plugins/runner/log/LogPlugin.cpp:48
 msgctxt "Marble::LogfilePlugin|"
 msgid "TangoGPS Log Files"
-msgstr ""
+msgstr "Soubory záznamů TangoGPS"
 
 #: src/plugins/runner/mapquest/MapQuestConfigWidget.ui:17
 msgctxt "MapQuestConfigWidget|"
 msgid "AppKey"
-msgstr ""
+msgstr "Aplikační klíč"
 
 #: src/plugins/runner/mapquest/MapQuestConfigWidget.ui:30
 msgctxt "MapQuestConfigWidget|"
@@ -17256,12 +17288,12 @@ msgstr "Vyhnout se přívozům"
 #: src/plugins/runner/mapquest/MapQuestConfigWidget.ui:64
 msgctxt "MapQuestConfigWidget|"
 msgid "Ascending slope:"
-msgstr ""
+msgstr "Stoupající svah:"
 
 #: src/plugins/runner/mapquest/MapQuestConfigWidget.ui:77
 msgctxt "MapQuestConfigWidget|"
 msgid "Descending slope:"
-msgstr ""
+msgstr "Klesající svah:"
 
 #: src/plugins/runner/mapquest/MapQuestConfigWidget.ui:96
 msgctxt "MapQuestConfigWidget|"
@@ -17270,26 +17302,30 @@ msgid ""
 "href=\"https://developer.mapquest.com/plan_purchase/steps/business_edition/"
 "business_edition_free/register\">here</a>."
 msgstr ""
+"Aby fungovalo plánování trasy v MapQuestu, je zapotřebí aplikační klíč. "
+"Můžete si jej zaregistrovat <a href=\"https://developer.mapquest.com/"
+"plan_purchase/steps/business_edition/business_edition_free/register\">zde</"
+"a>."
 
 #: src/plugins/runner/mapquest/MapQuestPlugin.cpp:19
 msgctxt "Marble::MapQuestPlugin|"
 msgid "This service requires an Internet connection."
-msgstr ""
+msgstr "Tato služba vyžaduje připojení k internetu."
 
 #: src/plugins/runner/mapquest/MapQuestPlugin.cpp:24
 msgctxt "Marble::MapQuestPlugin|"
 msgid "MapQuest Routing"
-msgstr ""
+msgstr "Trasy MapQuest"
 
 #: src/plugins/runner/mapquest/MapQuestPlugin.cpp:29
 msgctxt "Marble::MapQuestPlugin|"
 msgid "MapQuest"
-msgstr ""
+msgstr "MapQuest"
 
 #: src/plugins/runner/mapquest/MapQuestPlugin.cpp:44
 msgctxt "Marble::MapQuestPlugin|"
 msgid "Worldwide routing using mapquest.org"
-msgstr ""
+msgstr "Plánování tras po celém světě pomocí mapquest.org"
 
 #: src/plugins/runner/mapquest/MapQuestPlugin.cpp:73
 msgctxt "Marble::MapQuestConfigWidget|"
@@ -17314,7 +17350,7 @@ msgstr "Kolo"
 #: src/plugins/runner/mapquest/MapQuestPlugin.cpp:77
 msgctxt "Marble::MapQuestConfigWidget|"
 msgid "Transit (Public Transport)"
-msgstr ""
+msgstr "Veřejná doprava"
 
 #: src/plugins/runner/mapquest/MapQuestPlugin.cpp:79
 #: src/plugins/runner/mapquest/MapQuestPlugin.cpp:83
@@ -17355,22 +17391,22 @@ msgstr "%1/%2 MB"
 #: src/plugins/runner/monav/MonavConfigWidget.cpp:610
 msgctxt "QObject|"
 msgid "An update is available. Click to install it."
-msgstr ""
+msgstr "Je k dispozici aktualizace. Kliknutím ji nainstalujte."
 
 #: src/plugins/runner/monav/MonavConfigWidget.cpp:611
 msgctxt "QObject|"
 msgid "No update available. You are running the latest version."
-msgstr ""
+msgstr "K dispozici není žádná aktualizace. Používáte nejnovější verzi."
 
 #: src/plugins/runner/monav/MonavConfigWidget.cpp:639
 msgctxt "Marble::MonavConfigWidget|"
 msgid "Are you sure you want to delete this map from the system?"
-msgstr ""
+msgstr "Opravdu chcete tuto mapu odstranit ze systému?"
 
 #: src/plugins/runner/monav/MonavConfigWidget.cpp:640
 msgctxt "Marble::MonavConfigWidget|"
 msgid "Remove Map"
-msgstr ""
+msgstr "Odstranit mapu"
 
 #: src/plugins/runner/monav/MonavConfigWidget.cpp:671
 msgctxt "QObject|"
@@ -17481,12 +17517,12 @@ msgstr "%1 MB"
 #: src/plugins/runner/monav/MonavPlugin.cpp:217
 msgctxt "Marble::MonavPlugin|"
 msgid "No offline maps installed yet."
-msgstr ""
+msgstr "Zatím nejsou nainstalovány žádné offline mapy."
 
 #: src/plugins/runner/monav/MonavPlugin.cpp:220
 msgctxt "Marble::MonavPlugin|"
 msgid "The monav routing daemon does not seem to be installed on your system."
-msgstr ""
+msgstr "Zdá se, že ve vašem systému není nainstalován navigační démon monav."
 
 #: src/plugins/runner/monav/MonavPlugin.cpp:233
 msgctxt "Marble::MonavPlugin|"
@@ -17501,7 +17537,7 @@ msgstr "Monav"
 #: src/plugins/runner/monav/MonavPlugin.cpp:253
 msgctxt "Marble::MonavPlugin|"
 msgid "Offline routing using the monav daemon"
-msgstr ""
+msgstr "Offline navigace pomocí démona monav"
 
 #: src/plugins/runner/nominatim-reversegeocoding/NominatimReverseGeocodingPlugin.cpp:22
 msgctxt "Marble::NominatimPlugin|"
@@ -17517,22 +17553,22 @@ msgstr "OpenStreetMap Nominatim"
 #: src/plugins/runner/nominatim-reversegeocoding/NominatimReverseGeocodingPlugin.cpp:42
 msgctxt "Marble::NominatimPlugin|"
 msgid "Online reverse geocoding using the OpenStreetMap Nominatim service"
-msgstr ""
+msgstr "Online reverzní geokódování pomocí služby Nominatim od OpenStreetMap"
 
 #: src/plugins/runner/nominatim-search/NominatimSearchPlugin.cpp:22
 msgctxt "Marble::NominatimPlugin|"
 msgid "OpenStreetMap Nominatim Search"
-msgstr ""
+msgstr "Vyhledávání v OpenStreetMap pomocí Nominatim"
 
 #: src/plugins/runner/nominatim-search/NominatimSearchPlugin.cpp:42
 msgctxt "Marble::NominatimPlugin|"
 msgid "Online search for placemarks using the OpenStreetMap Nominatim service"
-msgstr ""
+msgstr "Online vyhledávání značek míst pomocí služby Nominatim v OpenStreetMap"
 
 #: src/plugins/runner/open-source-routing-machine/OSRMPlugin.cpp:17
 msgctxt "Marble::OSRMPlugin|"
 msgid "This service requires an Internet connection."
-msgstr ""
+msgstr "Tato služba vyžaduje připojení k internetu."
 
 #: src/plugins/runner/open-source-routing-machine/OSRMPlugin.cpp:22
 msgctxt "Marble::OSRMPlugin|"
@@ -17547,12 +17583,12 @@ msgstr "OSRM"
 #: src/plugins/runner/open-source-routing-machine/OSRMPlugin.cpp:42
 msgctxt "Marble::OSRMPlugin|"
 msgid "Worldwide routing using project-osrm.org"
-msgstr ""
+msgstr "Celosvětová navigace pomocí project-osrm.org"
 
 #: src/plugins/runner/openlocation-code-search/OpenLocationCodeSearchPlugin.cpp:19
 msgctxt "Marble::OpenLocationCodeSearchPlugin|"
 msgid "Open Location Code Search"
-msgstr ""
+msgstr "Otevřít vyhledávání kódů polohy"
 
 #: src/plugins/runner/openlocation-code-search/OpenLocationCodeSearchPlugin.cpp:24
 msgctxt "Marble::OpenLocationCodeSearchPlugin|"
@@ -17565,6 +17601,8 @@ msgid ""
 "Decodes an Open Location Code and creates a placemark with the respective "
 "coordinates"
 msgstr ""
+"Dekóduje kód otevřené polohy a vytvoří značku místa s příslušnými "
+"souřadnicemi"
 
 #: src/plugins/runner/openrouteservice/OpenRouteServiceConfigWidget.ui:17
 msgctxt "OpenRouteServiceConfigWidget|"
@@ -17589,27 +17627,27 @@ msgstr "Vyhnout se přívozům"
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:19
 msgctxt "Marble::OpenRouteServicePlugin|"
 msgid "This service requires an Internet connection."
-msgstr ""
+msgstr "Tato služba vyžaduje připojení k internetu."
 
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:24
 msgctxt "Marble::OpenRouteServicePlugin|"
 msgid "OpenRouteService Routing"
-msgstr ""
+msgstr "Trasy OpenRouteService"
 
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:29
 msgctxt "Marble::OpenRouteServicePlugin|"
 msgid "OpenRouteService"
-msgstr ""
+msgstr "OpenRouteService"
 
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:44
 msgctxt "Marble::OpenRouteServicePlugin|"
 msgid "Routing in Europe using openrouteservice.org"
-msgstr ""
+msgstr "Navigace v Evropě pomocí openrouteservice.org"
 
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:73
 msgctxt "Marble::OpenRouteServiceConfigWidget|"
 msgid "Car (recommended way)"
-msgstr ""
+msgstr "Autem (doporučená trasa)"
 
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:74
 msgctxt "Marble::OpenRouteServiceConfigWidget|"
@@ -17624,7 +17662,7 @@ msgstr "Auto (nejkratší trasa)"
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:76
 msgctxt "Marble::OpenRouteServiceConfigWidget|"
 msgid "Pedestrian (shortest way)"
-msgstr ""
+msgstr "Pěší (nejkratší trasa)"
 
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:77
 msgctxt "Marble::OpenRouteServiceConfigWidget|"
@@ -17649,7 +17687,7 @@ msgstr "Kolo (nejbezpečnější trasa)"
 #: src/plugins/runner/openrouteservice/OpenRouteServicePlugin.cpp:81
 msgctxt "Marble::OpenRouteServiceConfigWidget|"
 msgid "Bicycle (preferred Cycleway/-route)"
-msgstr ""
+msgstr "Kolo (nejlépe po cyklostezce/cyklotrase)"
 
 #: src/plugins/runner/osm/OsmPlugin.cpp:18
 msgctxt "Marble::OsmPlugin|"
@@ -17659,7 +17697,7 @@ msgstr "Zpracování souborů Osm"
 #: src/plugins/runner/osm/OsmPlugin.cpp:33
 msgctxt "Marble::OsmPlugin|"
 msgid "Create GeoDataDocument from Osm Files"
-msgstr ""
+msgstr "Vytvořit objekt GeoDataDocument ze souborů OSM"
 
 #: src/plugins/runner/osm/OsmPlugin.cpp:49
 msgctxt "Marble::OsmPlugin|"
@@ -17674,7 +17712,7 @@ msgstr "Zpracování souborů Pn2"
 #: src/plugins/runner/pn2/Pn2Plugin.cpp:33
 msgctxt "Marble::Pn2Plugin|"
 msgid "Create GeoDataDocument from Pn2 Files"
-msgstr ""
+msgstr "Vytvořit objekt GeoDataDocument ze souborů Pn2"
 
 #: src/plugins/runner/pn2/Pn2Plugin.cpp:48
 msgctxt "Marble::Pn2Plugin|"
@@ -17689,7 +17727,7 @@ msgstr "Zpracování souborů Pnt"
 #: src/plugins/runner/pnt/PntPlugin.cpp:33
 msgctxt "Marble::PntPlugin|"
 msgid "Create GeoDataDocument from Pnt Files"
-msgstr ""
+msgstr "Vytvořit objekt GeoDataDocument ze souborů Pnt"
 
 #: src/plugins/runner/pnt/PntPlugin.cpp:48
 msgctxt "Marble::PntPlugin|"
@@ -17729,7 +17767,7 @@ msgstr "Routino"
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:44
 msgctxt "Marble::RoutinoPlugin|"
 msgid "Retrieves routes from routino"
-msgstr ""
+msgstr "Načte trasy z Routino"
 
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:73
 msgctxt "Marble::RoutinoConfigWidget|"
@@ -17764,7 +17802,7 @@ msgstr "Motocykl"
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:79
 msgctxt "Marble::RoutinoConfigWidget|"
 msgid "Motorcar"
-msgstr ""
+msgstr "Automobil"
 
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:80
 msgctxt "Marble::RoutinoConfigWidget|"
@@ -17779,37 +17817,37 @@ msgstr "Velká dodávka"
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:82
 msgctxt "Marble::RoutinoConfigWidget|"
 msgid "Public Service Vehicle"
-msgstr ""
+msgstr "Veřejný dopravní prostředek"
 
 #: src/plugins/runner/shp/ShpPlugin.cpp:18
 msgctxt "Marble::ShpPlugin|"
 msgid "Shp File Parser"
-msgstr ""
+msgstr "Zpracování souborů Shp"
 
 #: src/plugins/runner/shp/ShpPlugin.cpp:33
 msgctxt "Marble::ShpPlugin|"
 msgid "Create GeoDataDocument from Shp Files"
-msgstr ""
+msgstr "Vytvořit objekt GeoDataDocument ze souborů Shp"
 
 #: src/plugins/runner/shp/ShpPlugin.cpp:48
 msgctxt "Marble::ShpPlugin|"
 msgid "Shapefile Map Files"
-msgstr ""
+msgstr "Mapové soubory Shapefile"
 
 #: src/plugins/runner/traveling-salesman/TravelingSalesmanPlugin.cpp:18
 msgctxt "Marble::TravelingSalesmanPlugin|"
 msgid "Traveling Salesman"
-msgstr ""
+msgstr "Traveling Salesman"
 
 #: src/plugins/runner/traveling-salesman/TravelingSalesmanPlugin.cpp:20
 msgctxt "Marble::TravelingSalesmanPlugin|"
 msgid "Retrieves routes from traveling salesman"
-msgstr ""
+msgstr "Načte trasy z Traveling Salesman"
 
 #: src/plugins/runner/traveling-salesman/TravelingSalesmanPlugin.cpp:21
 msgctxt "Marble::TravelingSalesmanPlugin|"
 msgid "Traveling Salesman Routing"
-msgstr ""
+msgstr "Trasy Traveling Salesman"
 
 #: src/plugins/runner/yours/YoursConfigWidget.ui:17
 msgctxt "YoursConfigWidget|"
@@ -17834,12 +17872,12 @@ msgstr "Nejkratší"
 #: src/plugins/runner/yours/YoursPlugin.cpp:20
 msgctxt "Marble::YoursPlugin|"
 msgid "This service requires an Internet connection."
-msgstr ""
+msgstr "Tato služba vyžaduje připojení k internetu."
 
 #: src/plugins/runner/yours/YoursPlugin.cpp:25
 msgctxt "Marble::YoursPlugin|"
 msgid "Yours Routing"
-msgstr ""
+msgstr "Vaše trasy"
 
 #: src/plugins/runner/yours/YoursPlugin.cpp:30
 msgctxt "Marble::YoursPlugin|"
@@ -17849,7 +17887,7 @@ msgstr "Vaše"
 #: src/plugins/runner/yours/YoursPlugin.cpp:45
 msgctxt "Marble::YoursPlugin|"
 msgid "Worldwide routing using a YOURS server"
-msgstr ""
+msgstr "Celosvětová navigace pomocí vašeho serveru"
 
 #: src/plugins/runner/yours/YoursPlugin.cpp:74
 msgctxt "Marble::YoursConfigWidget|"
@@ -17864,7 +17902,7 @@ msgstr "Kolo"
 #: src/plugins/runner/yours/YoursPlugin.cpp:76
 msgctxt "Marble::YoursConfigWidget|"
 msgid "Motorcar"
-msgstr ""
+msgstr "Automobil"
 
 #: src/plugins/templates/floatitem/FITemplateFloatItem.cpp:44
 msgctxt "Marble::FITemplateFloatItem|"
