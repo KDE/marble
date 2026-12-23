@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the marble package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: marble\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2024-10-19 11:15+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -50,7 +51,7 @@ msgid ""
 "1853. CC BY-SA 3.0."
 msgstr ""
 "Digitalizētās kartes pamatā ir kartes attēli, ko ir izstrādājusi TU Vienna, "
-"1990. Vācijas Nacionālais muzejs un Erlangenes—Nirnbergas  Frīdriha—"
+"1990. Vācijas Nacionālais muzejs un Erlangenes-Nirnbergas Frīdriha-"
 "Aleksandra universitāte, CC BY-SA 3.0. Gilanī kartes pamatā ir divas "
 "proporcionālas pasaules kartes, kas ir izmantotas kā pielikums pie F.V. "
 "Gilanī „Geschichte des Seefahrers Ritter Martin Behaim nach den ältesten "
@@ -67,8 +68,8 @@ msgid ""
 "Digital reproduction of a globe crafted at the time of Columbus' first sea "
 "travel to the west."
 msgstr ""
-"Digitāla globusa reprodukcija, ko izveidoja Kolumbusa pirmā brauciena uz "
-"rietumiem laikos."
+"Digitāla reprodukcija globusam, kas izgatavots Kolumba pirmā brauciena uz "
+"rietumiem laikā."
 
 #: main.cpp:37
 #, kde-format
@@ -91,7 +92,7 @@ msgstr ""
 "\"https://lv.wikipedia.org/wiki/Kristofors_Kolumbs\">Kristofors Kolumbs</a> "
 "devās pirmajā braucienā pāri okeānam rietumu virzienā. Līdz ar to šajā "
 "globusā nav redzama Amerika. Tāpat tajā varat redzēt sīkāku informāciju "
-"senākā modernajā vācu valodā.</p><p>Skatiet <a href=\"https://en.wikipedia."
+"agrīnajā jaunaugšvācu valodā.</p><p>Skatiet <a href=\"https://en.wikipedia."
 "org/wiki/Erdapfel\">Vikipēdija: Erdapfel (angļu valodā)</a>, lai uzzinātu "
 "vairāk par Behaima globusu."
 
@@ -153,7 +154,7 @@ msgstr "Rādīt precīzu krasta līniju"
 #, kde-format
 msgctxt "@title:group"
 msgid "Globe Variant"
-msgstr "Globusa varianti"
+msgstr "Globusa variants"
 
 #: MainScreen.qml:111
 #, kde-format
@@ -165,7 +166,7 @@ msgstr "Oriģināls (1492)"
 #, kde-format
 msgid "Digital imagery taken directly from the original Behaim globe."
 msgstr ""
-"Digitāls attēls, kas ir tiešā veidā paņemts no Behaima globusa oriģināla"
+"Digitāls attēls, kas ir tiešā veidā paņemts no Behaima globusa oriģināla."
 
 #: MainScreen.qml:124
 #, kde-format
@@ -176,7 +177,7 @@ msgstr "Gilanī (1853)"
 #: MainScreen.qml:125
 #, kde-format
 msgid "A (rough) facsimile created by Friedrich Wilhelm Ghillany in 1853."
-msgstr "Rupjš faksimils, ko 1853. gadā izveidoja Frīdrihs Vilhelms Gilanī"
+msgstr "Rupjš faksimils, ko 1853. gadā izveidoja Frīdrihs Vilhelms Gilanī."
 
 #: MainScreen.qml:136
 #, kde-format

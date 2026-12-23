@@ -9,13 +9,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2011, 2012, 2013.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: marble_qt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-05-14 08:01+0000\n"
-"PO-Revision-Date: 2024-10-28 16:12+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -38,14 +39,14 @@ msgid ""
 "(UVVIS Basemap Mosaic). Credits: NASA/SDIO, Courtesy <a href=\"http://"
 "astrogeology.usgs.gov\">USGS Astrogeology Research Program</a></p>"
 msgstr ""
-"<p>Mēness.</p><p>Kartes pamatā ir dati no „Clementine Moon“ misija (UVVIS "
+"<p>Mēness.</p><p>Kartes pamatā ir dati no „Clementine Moon“ misijas (UVVIS "
 "Basemap Mosaic). Paldies: NASA/SDIO, ar atļauju no <a href=\"http://"
 "astrogeology.usgs.gov\">USGS Astrogeology Research Program</a></p>"
 
 #. file data/maps/moon/clementine/clementine.dgml:111
 msgctxt "DGML|"
 msgid "Explore the Moon"
-msgstr "Izpēti Mēnesi"
+msgstr "Izpētiet Mēnesi"
 
 #. file data/maps/moon/clementine/clementine.dgml:118
 msgctxt "DGML|"
@@ -139,18 +140,18 @@ msgid ""
 "<a href=\"tour://moon/clementine/tour.kml\">Play a tour of different landing "
 "sites.</a>"
 msgstr ""
-"<a href=\"tour://moon/clementine/tour.kml\">Dodies tūrē pa dažādām "
-"nolaišanās vietām.</a>"
+"<a href=\"tour://moon/clementine/tour.kml\">Dodieties tūrē pa dažādām "
+"nosēšanās vietām.</a>"
 
 #. file data/maps/moon/clementine/clementine.dgml:121
 msgctxt "DGML|"
 msgid "Manned landing site"
-msgstr "Cilvēku nosēšanās vietas"
+msgstr "Cilvēku nosēšanās vieta"
 
 #. file data/maps/moon/clementine/clementine.dgml:125
 msgctxt "DGML|"
 msgid "Robotic rover"
-msgstr "Robots"
+msgstr "Robotizēts visurgājējs"
 
 #. file data/maps/moon/clementine/clementine.dgml:129
 msgctxt "DGML|"
@@ -783,7 +784,7 @@ msgid ""
 "<p>A <i>global roadmap</i> created by the OpenStreetMap (OSM) project.</"
 "p><p>OSM is an open community which creates free editable maps.</p>"
 msgstr ""
-"<p><i>Vispārīgs plāns</i>, ko izveidojis „OpenStreetMap“ (OSM) projekts.</"
+"<p><i>Globāla ceļu karte</i>, ko izveidojis „OpenStreetMap“ (OSM) projekts.</"
 "p><p>OSM ir atvērta kopiena, kuras dalībnieki veido brīvi rediģējamas kartes."
 "</p>"
 
@@ -794,7 +795,7 @@ msgstr ""
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:112
 msgctxt "DGML|"
 msgid "Explore the Earth"
-msgstr "Izpēti Zemi"
+msgstr "Izpētiet Zemi"
 
 #. file data/maps/earth/vectorosm-dev/vectorosm-dev.dgml:87
 #. ----------
@@ -806,7 +807,7 @@ msgid ""
 "<a href=\"tour://earth/openstreetmap/tour.kml\">Play a tour of popular "
 "places.</a>"
 msgstr ""
-"<a href=\"tour://earth/openstreetmap/tour.kml\">Dodies tūrē pa populārām "
+"<a href=\"tour://earth/openstreetmap/tour.kml\">Dodieties tūrē pa populārām "
 "vietām.</a>"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:12
@@ -823,14 +824,14 @@ msgid ""
 "p><p>OSM is an open community which creates free editable maps. The OSM data "
 "was rendered using Mapnik.</p>"
 msgstr ""
-"<p><i>Vispārīgs plāns</i>, ko izveidojis „OpenStreetMap“ (OSM) projekts.</"
+"<p><i>Globāla ceļu karte</i>, ko izveidojis „OpenStreetMap“ (OSM) projekts.</"
 "p><p>OSM ir atvērta kopiena, kuras dalībnieki veido brīvi rediģējamas "
 "kartes. OSM dati ir atveidoti, izmantojot „Mapnik“.</p>"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:105
 msgctxt "DGML|"
 msgid "OSM Bitmap Tiles"
-msgstr "OSM bitkaršu flīzes"
+msgstr "OSM bitkaršu kartes fragmenti"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:119
 #. ----------
@@ -1103,7 +1104,7 @@ msgstr "Tūrisma objekts"
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:235
 msgctxt "DGML|"
 msgid "Common, meadow"
-msgstr "Vispārīgs, pļava"
+msgstr "Koplietošanas zeme, pļava"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:233
 #. ----------
@@ -1166,7 +1167,7 @@ msgstr "Kapsēta"
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:271
 msgctxt "DGML|"
 msgid "Allotments"
-msgstr "Cilšu zemes"
+msgstr "Mazdārziņi"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:269
 #. ----------
@@ -1187,7 +1188,7 @@ msgstr "Sporta centrs"
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:283
 msgctxt "DGML|"
 msgid "Nature reserve"
-msgstr "Dabas rezervuārs"
+msgstr "Dabas rezervāts"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:281
 #. ----------
@@ -1509,21 +1510,21 @@ msgstr "Drēbes"
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:500
 msgctxt "DGML|"
 msgid "Convenience"
-msgstr "Veikals"
+msgstr "Ikdienas preču veikals"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:498
 #. ----------
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:504
 msgctxt "DGML|"
 msgid "Gas"
-msgstr "Benzīns"
+msgstr "Degvielas uzpildes stacija"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:502
 #. ----------
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:508
 msgctxt "DGML|"
 msgid "Gift"
-msgstr "Dāvana"
+msgstr "Dāvanu veikals"
 
 #. file data/maps/earth/empty/empty.dgml:6
 msgctxt "DGML|"
@@ -1536,8 +1537,8 @@ msgid ""
 "<p>An <i>empty globe</i> used as a base to load and view .osm files (offline "
 "maps).</p>"
 msgstr ""
-"<p><i>Tukšs globuss</i>, ko programma izmanto „.osm“ datņu (nesaistes karšu) "
-"ielādēšanai un parādīšanai.</p>"
+"<p><i>Tukšs globuss</i>, ko programma izmanto „.osm“ datņu (bezsaistes "
+"karšu) ielādēšanai un parādīšanai.</p>"
 
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:12
 msgctxt "DGML|"
@@ -1547,7 +1548,7 @@ msgstr "OpenStreetMap"
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:122
 msgctxt "DGML|"
 msgid "Humanitarian OSM Team"
-msgstr "Humanitāro OSM komanda"
+msgstr "Humanitārā OSM komanda"
 
 #. file data/maps/earth/plain/plain.dgml:11
 msgctxt "DGML|"
@@ -1575,9 +1576,9 @@ msgid ""
 "Earth. <i>Credits: Germanisches Nationalmuseum, Nuremberg, License: CC BY-SA "
 "3.0.</i></p>"
 msgstr ""
-"<p> Martina Behaima <i>Erdapfel</i> ir senākais saglabājušais globuss "
-"pasaulē. <i>Pateicība: Vācijas dabas muzejs, Nirnberga. Licence: CC BY-SA "
-"3.0.</i></p>"
+"<p> Martina Behaima <i>Erdapfel</i> ir senākais saglabājies globuss pasaulē. "
+"<i>Pateicība: Vācijas Nacionālais muzejs, Nirnberga. Licence: CC BY-SA 3.0.</"
+"i></p>"
 
 #. file data/maps/earth/behaim1492/behaim1492.dgml:181
 msgctxt "DGML|"
@@ -1587,7 +1588,7 @@ msgstr "Vietas (vācu valodā)"
 #. file data/maps/earth/behaim1492/behaim1492.dgml:184
 msgctxt "DGML|"
 msgid "Behaim Places"
-msgstr "Behraima vietas"
+msgstr "Behaima vietas"
 
 #. file data/maps/earth/behaim1492/behaim1492.dgml:187
 msgctxt "DGML|"
@@ -1630,7 +1631,8 @@ msgstr "Nokrišņi (jūlijā)"
 msgctxt "DGML|"
 msgid ""
 "A map which shows the average precipitation (rain/snow/hail/etc) in July."
-msgstr "Karte, kurā redzami vidējo nokrišņi (lietus/sniegs/krusa/utt.) jūlijā."
+msgstr ""
+"Karte, kurā redzami vidējie nokrišņi (lietus/sniegs/krusa/utt.) jūlijā."
 
 #. file data/maps/earth/precip-july/precip-july.dgml:229
 #. ----------
@@ -1724,7 +1726,7 @@ msgid ""
 "Amsterdam."
 msgstr ""
 "<i>Vēsturiska pasaules karte</i>, ko 1689. gadā Amsterdamā izveidoja G. van "
-"Šāgens"
+"Šāgens."
 
 #. file data/maps/earth/schagen1689/schagen1689.dgml:148
 msgctxt "DGML|"
@@ -1785,8 +1787,7 @@ msgid ""
 "p>"
 msgstr ""
 "<p>Zeme no kosmosa.</p><p>Šīs kartes pamatā ir skaistās NASA fotogrāfijas "
-"„Nākamās paaudzes Zilā marmora bumbiņa“. Pateicība: NASA Zemes "
-"observatorija</p>"
+"„Blue Marble Next Generation“. Pateicība: NASA Zemes observatorija</p>"
 
 #. file data/maps/earth/bluemarble/bluemarble.dgml:252
 msgctxt "DGML|"
@@ -1819,7 +1820,7 @@ msgstr ""
 #. file data/legend.html
 msgctxt "Legends|"
 msgid "Marble: Legend"
-msgstr "Marmora bumbiņa: apzīmējumi"
+msgstr "„Marble“: apzīmējumi"
 
 #. file data/legend.html
 msgctxt "Legends|"
@@ -1834,7 +1835,7 @@ msgstr "Apdzīvotas vietas"
 #. file data/legend.html
 msgctxt "Legends|"
 msgid "Population:"
-msgstr "Iedzīvotāju skaists:"
+msgstr "Iedzīvotāju skaits:"
 
 #. file data/legend.html
 msgctxt "Legends|"
@@ -1874,12 +1875,12 @@ msgstr "Sarkans:&nbsp;valsts"
 #. file data/legend.html
 msgctxt "Legends|"
 msgid "Orange:&nbsp;State"
-msgstr "oranžs:&nbsp;štata"
+msgstr "Oranžs:&nbsp;štata"
 
 #. file data/legend.html
 msgctxt "Legends|"
 msgid "Yellow:&nbsp;County"
-msgstr "dzeltens:&nbsp;apriņķa"
+msgstr "Dzeltens:&nbsp;apriņķa"
 
 #. file data/legend.html
 msgctxt "Legends|"
@@ -2064,7 +2065,7 @@ msgstr "Pūķis"
 #. file data/stars/names.csv
 msgctxt "StarNames|"
 msgid "Equuleus"
-msgstr "Mazais zirgs"
+msgstr "Mazais Zirgs"
 
 #. file data/stars/names.csv
 msgctxt "StarNames|"
@@ -2387,7 +2388,7 @@ msgctxt "Marble::MainWindow|"
 msgid "Download a map region in different zoom levels for offline usage"
 msgstr ""
 "Lejupielādēt reģiona karti atšķirīgos tuvinājuma līmeņos izmantošanai "
-"nesaistē"
+"bezsaistē"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:283
 msgctxt "Marble::MainWindow|"
@@ -2408,7 +2409,7 @@ msgstr "Drukāt kartes ekrānattēlu"
 #: src/apps/marble-qt/QtMainWindow.cpp:288
 msgctxt "Marble::MainWindow|"
 msgid "Print Previe&w ..."
-msgstr "Dr&ukāt priekšskatījumu..."
+msgstr "Drukas priekšskatī&jums..."
 
 #: src/apps/marble-qt/QtMainWindow.cpp:292
 msgctxt "Marble::MainWindow|"
@@ -2448,12 +2449,12 @@ msgstr "Rediģēt pašreizējo kartes reģionu ārējā redaktorā"
 #: src/apps/marble-qt/QtMainWindow.cpp:308
 msgctxt "Marble::MainWindow|"
 msgid "&Record Movie"
-msgstr "&Ierakstīt videoceliņu"
+msgstr "&Ierakstīt video"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:309
 msgctxt "Marble::MainWindow|"
 msgid "Records a movie of the globe"
-msgstr "Ieraksta videoceliņu ar globusu"
+msgstr "Ieraksta globusa video"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:314
 msgctxt "Marble::MainWindow|"
@@ -2463,7 +2464,7 @@ msgstr "&Pārtraukt ierakstīšanu"
 #: src/apps/marble-qt/QtMainWindow.cpp:315
 msgctxt "Marble::MainWindow|"
 msgid "Stop recording a movie of the globe"
-msgstr "Pārtraukt globusa videoceliņa ierakstīšanu"
+msgstr "Pārtraukt globusa video ierakstīšanu"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:320
 msgctxt "Marble::MainWindow|"
@@ -2513,7 +2514,7 @@ msgstr "Slēgt novietojumu"
 #: src/apps/marble-qt/QtMainWindow.cpp:341
 msgctxt "Marble::MainWindow|"
 msgid "Lock Position of Floating Items"
-msgstr "Slēgt peldošo elementu novietojumu"
+msgstr "Slēgt peldošo vienumu novietojumu"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:344
 msgctxt "Marble::MainWindow|"
@@ -2548,7 +2549,7 @@ msgstr "Sa&ules kontrole..."
 #: src/apps/marble-qt/QtMainWindow.cpp:358
 msgctxt "Marble::MainWindow|"
 msgid "Configure Sun Control"
-msgstr "Konfigurē saules kontroli"
+msgstr "Konfigurēt saules kontroli"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:361
 msgctxt "Marble::MainWindow|"
@@ -2659,7 +2660,7 @@ msgstr "Vednis, kas palīdzēs jums izveidot savu kartes motīvu."
 #: src/apps/marble-qt/QtMainWindow.cpp:413
 msgctxt "Marble::MainWindow|"
 msgid "Show Tile Zoom Level"
-msgstr "Rādīt flīzes tuvinājuma līmeni"
+msgstr "Rādīt flīžu tuvinājuma līmeni"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:420
 msgctxt "Marble::MainWindow|"
@@ -2734,7 +2735,7 @@ msgstr "&Mājas"
 #: src/apps/marble-qt/QtMainWindow.cpp:602
 msgctxt "Marble::MainWindow|"
 msgid "Default"
-msgstr "Noklusētais"
+msgstr "Noklusējuma"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:718
 msgctxt "Marble::MainWindow|"
@@ -2760,7 +2761,7 @@ msgstr "Radās kļūda, mēģinot saglabāt datni.\n"
 #, qt-format
 msgctxt "Marble::MainWindow|"
 msgid "Marble Virtual Globe %1"
-msgstr "„Marble„ virtuālais globuss %1"
+msgstr "„Marble“ virtuālais globuss %1"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:921
 #: src/apps/marble-qt/QtMainWindow.cpp:998
@@ -2876,7 +2877,7 @@ msgstr "„Marble“ izstrādātāju komanda vēl jums patīkamu un drošu ceļo
 #: src/apps/marble-ui/ControlView.cpp:468
 msgctxt "Marble::ControlView|"
 msgid "Caution: Driving instructions may be incomplete or inaccurate."
-msgstr "Uzmanību: braukšanas norādes var būt nepilnīgas vai neprecīzas"
+msgstr "Uzmanību: braukšanas norādes var būt nepilnīgas vai neprecīzas."
 
 #: src/apps/marble-ui/ControlView.cpp:469
 msgctxt "Marble::ControlView|"
@@ -2902,7 +2903,7 @@ msgid ""
 "different external editor in the settings dialog."
 msgstr ""
 "Neizdevās palaist ārējo redaktoru. Pārbaudiet, vai „%1“ ir instalēts, vai "
-"arī iestatījumu lodziņā izvēlieties citu ārējo redaktoru."
+"arī iestatījumu dialoglodziņā izvēlieties citu ārējo redaktoru."
 
 #: src/apps/marble-ui/ControlView.cpp:557
 msgctxt "Marble::ControlView|"
@@ -2959,7 +2960,7 @@ msgstr "Rediģēt kartes"
 #: src/apps/marble-ui/ControlView.cpp:842
 msgctxt "Marble::ControlView|"
 msgid "Hide &All Panels"
-msgstr "Paslēpt &Visus paneļus"
+msgstr "Paslēpt &visus paneļus"
 
 #: src/apps/marble-ui/ControlView.cpp:706
 msgctxt "Marble::ControlView|"
@@ -2989,7 +2990,7 @@ msgstr "&Konfigurēt..."
 #: src/lib/marble/AddLinkDialog.cpp:62
 msgctxt "Marble::AddLinkDialog|"
 msgid "No URL specified"
-msgstr "Nav norādīta URL"
+msgstr "Nav norādīts URL"
 
 #: src/lib/marble/AddLinkDialog.cpp:62
 msgctxt "Marble::AddLinkDialog|"
@@ -3004,7 +3005,7 @@ msgstr "Nav norādīts nosaukums"
 #: src/lib/marble/AddLinkDialog.cpp:64
 msgctxt "Marble::AddLinkDialog|"
 msgid "Please specify a name for this link."
-msgstr "Precizējiet nosaukumu šai saitei."
+msgstr "Norādiet nosaukumu šai saitei."
 
 #: src/lib/marble/AddLinkDialog.ui:14
 msgctxt "UiAddLinkDialog|"
@@ -3024,7 +3025,7 @@ msgstr "Nosaukums:"
 #: src/lib/marble/BookmarkManager.cpp:51
 msgctxt "QObject|"
 msgid "Default"
-msgstr "Noklusētais"
+msgstr "Noklusējuma"
 
 #: src/lib/marble/BookmarkManager.cpp:55
 msgctxt "QObject|"
@@ -3034,7 +3035,7 @@ msgstr "Grāmatzīmes"
 #: src/lib/marble/BookmarkManager.cpp:243
 msgctxt "Marble::BookmarkManager|"
 msgid "Default"
-msgstr "Noklusētais"
+msgstr "Noklusējuma"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:179
 #, qt-format
@@ -3064,7 +3065,7 @@ msgstr "KML datnes (*.kml)"
 #: src/lib/marble/BookmarkManagerDialog.cpp:416
 msgctxt "Marble::BookmarkManagerDialog|"
 msgid "Unable to save bookmarks. Please check that the file is writable."
-msgstr "Neizdevās saglabāt grāmatzīmes, pārbaudiet, vai datne ir rakstāma."
+msgstr "Neizdevās saglabāt grāmatzīmes. Pārbaudiet, vai datne ir rakstāma."
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:417
 msgctxt "Marble::BookmarkManagerDialog|"
@@ -3095,32 +3096,32 @@ msgstr "Grāmatzīmju importēšana"
 #: src/lib/marble/BookmarkManagerDialog.cpp:465
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "The file contains a bookmark that already exists among your Bookmarks."
-msgstr "Datnes satur grāmatzīmi, kas Grāmatzīmēs jau ir."
+msgstr "Datne satur grāmatzīmi, kas grāmatzīmēs jau ir."
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:466
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "Imported bookmark"
-msgstr "Importētās grāmatzīmes"
+msgstr "Importētā grāmatzīme"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:467
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "Existing bookmark"
-msgstr "Pastāvošās grāmatzīmes"
+msgstr "Esošā grāmatzīme"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:468
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "Do you want to replace the existing bookmark with the imported one?"
-msgstr "Vai vēlaties aizvietot pastāvošo grāmatzīmi ar importēto?"
+msgstr "Vai vēlaties aizstāt esošo grāmatzīmi ar importēto?"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:482
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:483
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "Replace All"
-msgstr "Aizvietot visas"
+msgstr "Aizstāt visas"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:484
 msgctxt "BookmarkManagerDialogPrivate|"
@@ -3212,7 +3213,7 @@ msgstr "Mākoņa maršruti"
 #: src/lib/marble/cloudsync/CloudRoutesDialog.ui:20
 msgctxt "CloudRoutesDialog|"
 msgid "No route available."
-msgstr "Maršruts nav pieejams"
+msgstr "Maršruts nav pieejams."
 
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:104
 msgctxt "Marble::ConflictDialog|"
@@ -3301,7 +3302,7 @@ msgstr "Nepareizs lietotājvārds vai parole"
 #: src/lib/marble/cloudsync/OwncloudSyncBackend.cpp:313
 msgctxt "Marble::OwncloudSyncBackend|"
 msgid "Login successful"
-msgstr "Ierakstīties izdevās"
+msgstr "Ierakstīšanās izdevās"
 
 #: src/lib/marble/cloudsync/RouteItemDelegate.cpp:183
 #: src/lib/marble/cloudsync/RouteItemDelegate.cpp:204
@@ -3335,7 +3336,7 @@ msgstr "Augšupielādēt mākonī"
 #: src/lib/marble/CurrentLocationWidget.cpp:109
 msgctxt "Marble::CurrentLocationWidget|"
 msgid "<p>No Position Tracking Plugin installed.</p>"
-msgstr "<p>Nav ieinstalēts atrašanās vietas izsekošanas spraudnis.</p>"
+msgstr "<p>Nav instalēts atrašanās vietas izsekošanas spraudnis.</p>"
 
 #: src/lib/marble/CurrentLocationWidget.cpp:183
 msgctxt "QObject|"
@@ -3486,7 +3487,7 @@ msgstr "Turēt centrā"
 #: src/lib/marble/CurrentLocationWidget.ui:175
 msgctxt "CurrentLocationWidget|Auto center when required"
 msgid "When required"
-msgstr "Kad nepieciešamas"
+msgstr "Kad nepieciešams"
 
 #: src/lib/marble/CurrentLocationWidget.ui:186
 msgctxt "CurrentLocationWidget|Auto Zoom to appropriate zoom level"
@@ -3557,7 +3558,7 @@ msgstr "%1 stāvvietas"
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "Maximum parking time %1"
-msgstr "Maksimālais stāvvietas laiks: %1"
+msgstr "Maksimālais stāvēšanas laiks: %1"
 
 #: src/lib/marble/declarative/Placemark.cpp:140
 msgctxt "Marble::Placemark|A copy shop provides computers for customer use"
@@ -3633,35 +3634,35 @@ msgctxt ""
 "Marble::Placemark|A copy shop does not provide services to print paper "
 "documents from digital files"
 msgid "No digital printing"
-msgstr "Nav digitālāš drukāšanas"
+msgstr "Nav digitālās drukāšanas"
 
 #: src/lib/marble/declarative/Placemark.cpp:188
 msgctxt ""
 "Marble::Placemark|A copy shop provides a professional service to print a "
 "large number of copies of a document"
 msgid "Press printing service"
-msgstr "Preses drukāšanas pakalpojums"
+msgstr "Tipogrāfiskās drukas pakalpojums"
 
 #: src/lib/marble/declarative/Placemark.cpp:193
 msgctxt ""
 "Marble::Placemark|A copy shop does not provide a professional service to "
 "print a large number of copies of a document"
 msgid "No press printing service"
-msgstr "Nav preses drukāšanas pakalpojuma"
+msgstr "Nav tipogrāfiskās drukas pakalpojuma"
 
 #: src/lib/marble/declarative/Placemark.cpp:197
 msgctxt ""
 "Marble::Placemark|A copy shop provides help with preparing special printing "
 "techniques"
 msgid "Press printing assistance"
-msgstr "Preses drukāšanas palīdzība"
+msgstr "Palīdzība tipogrāfiskajā drukā"
 
 #: src/lib/marble/declarative/Placemark.cpp:201
 msgctxt ""
 "Marble::Placemark|A copy shop does not provide help with preparing special "
 "printing techniques"
 msgid "No press printing assistance"
-msgstr "Nav preses drukāšanas palīdzības"
+msgstr "Nav palīdzības tipogrāfiskajā drukā"
 
 #: src/lib/marble/declarative/Placemark.cpp:205
 msgctxt ""
@@ -3705,7 +3706,7 @@ msgstr "Nepārdod bezglutēna pārtiku"
 #: src/lib/marble/declarative/Placemark.cpp:232
 msgctxt "Marble::Placemark|A deli that only sells gluten free food"
 msgid "Only sells gluten free food"
-msgstr "Pārdot tikai bezglutēna pārtiku"
+msgstr "Pārdod tikai bezglutēna pārtiku"
 
 #: src/lib/marble/declarative/Placemark.cpp:237
 msgctxt "Marble::Placemark|A deli that sells lactose free food"
@@ -3885,7 +3886,7 @@ msgstr "Atkritumi"
 #: src/lib/marble/declarative/Placemark.cpp:306
 msgctxt "Marble::Placemark|"
 msgid "White goods"
-msgstr "Virtuves ierīces"
+msgstr "Sadzīves tehnika"
 
 #: src/lib/marble/declarative/Placemark.cpp:307
 msgctxt "Marble::Placemark|"
@@ -3902,14 +3903,14 @@ msgctxt ""
 "Marble::Placemark|A dormant volcano that will erupt at some point in the "
 "future."
 msgid "Dormant"
-msgstr "Guļošs"
+msgstr "Snaudošs"
 
 #: src/lib/marble/declarative/Placemark.cpp:317
 msgctxt ""
 "Marble::Placemark|A volcano considered extinct, it has not erupted within "
 "the last 10000 years and likely never will again."
 msgid "Extinct"
-msgstr "Miris"
+msgstr "Izdzisis"
 
 #: src/lib/marble/declarative/Placemark.cpp:318
 msgctxt "Marble::Placemark|"
@@ -4248,7 +4249,7 @@ msgstr "%1 1. tipa kontaktdakšas"
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Type 1 combo plugs"
-msgstr "%1 1. tipa kombinētie kontaktdakšas"
+msgstr "%1 1. tipa kombinētās kontaktdakšas"
 
 #: src/lib/marble/declarative/Placemark.cpp:446
 #, qt-format
@@ -4266,7 +4267,7 @@ msgstr "%1 2. tipa kombinētās ligzdas"
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "%1 Type 3 sockets"
-msgstr "%1 3. tika ligzdas"
+msgstr "%1 3. tipa ligzdas"
 
 #: src/lib/marble/declarative/Placemark.cpp:449
 #, qt-format
@@ -4333,24 +4334,24 @@ msgstr "Manuāls"
 #: src/lib/marble/declarative/Placemark.cpp:463
 msgctxt "Marble::Placemark|"
 msgid "Group home"
-msgstr "Grupu mājas"
+msgstr "Grupu māja"
 
 #: src/lib/marble/declarative/Placemark.cpp:464
 msgctxt "Marble::Placemark|"
 msgid "Nursing home"
-msgstr "Dziedinātava"
+msgstr "Pansionāts"
 
 #: src/lib/marble/declarative/Placemark.cpp:468
 msgctxt ""
 "Marble::Placemark|Like group home but for more independent people, e.g. who "
 "have flats"
 msgid "Assisted living"
-msgstr "Pansija"
+msgstr "Asistētā dzīvošana"
 
 #: src/lib/marble/declarative/Placemark.cpp:469
 msgctxt "Marble::Placemark|"
 msgid "Nursing services on a daily basis"
-msgstr "Ikdienas slimnieku aprūpes pakalpojumu"
+msgstr "Ikdienas slimnieku aprūpes pakalpojumi"
 
 #: src/lib/marble/declarative/Placemark.cpp:470
 msgctxt "Marble::Placemark|"
@@ -4462,7 +4463,7 @@ msgstr "Noziegumu upuriem"
 #, qt-format
 msgctxt "Marble::Placemark|"
 msgid "Inscription: %1"
-msgstr "Ieraksts: %1"
+msgstr "Uzraksts: %1"
 
 #: src/lib/marble/declarative/Placemark.cpp:510
 #, qt-format
@@ -4510,7 +4511,7 @@ msgstr "Iespējama velosipēdu pārvadāšana"
 #: src/lib/marble/declarative/Placemark.cpp:531
 msgctxt "Marble::Placemark|Bicycles can only be transported in summer"
 msgid "Bicycle transportation only in summer"
-msgstr "Velosipēdu pārvadāšanas iespējama tikai vasarā"
+msgstr "Velosipēdu pārvadāšana iespējama tikai vasarā"
 
 #: src/lib/marble/declarative/Placemark.cpp:535
 msgctxt "Marble::Placemark|Bicyles cannot be transported"
@@ -4540,12 +4541,12 @@ msgstr "Nav patrulēts"
 #: src/lib/marble/declarative/Placemark.cpp:545
 msgctxt "Marble::Placemark|"
 msgid "Groomed for classic style nordic or downhill skiing"
-msgstr "Apstrādāta klasiska stila ziemeļvalstu vai nogāžu slēpošanai"
+msgstr "Sagatavota klasiskā stila distanču vai kalnu slēpošanai"
 
 #: src/lib/marble/declarative/Placemark.cpp:546
 msgctxt "Marble::Placemark|"
 msgid "Mogul piste"
-msgstr "Mogula slēpošana"
+msgstr "Bumbuļu trase"
 
 #: src/lib/marble/declarative/Placemark.cpp:547
 msgctxt "Marble::Placemark|"
@@ -4556,12 +4557,12 @@ msgstr "Sagatavots brīvajam stilam vai slidošanai"
 #: src/lib/marble/declarative/Placemark.cpp:555
 msgctxt "Marble::Placemark|"
 msgid "Groomed for classic and free style skiing"
-msgstr "Sagatavots klasiskajai vai brīvā stila slēpošanai"
+msgstr "Sagatavots klasiskajai un brīvā stila slēpošanai"
 
 #: src/lib/marble/declarative/Placemark.cpp:556
 msgctxt "Marble::Placemark|"
 msgid "Groomed by a smaller snowmobile"
-msgstr "Sagatavoja mazāks sniega motocikls"
+msgstr "Sagatavots ar mazāku sniega motociklu"
 
 #: src/lib/marble/declarative/Placemark.cpp:557
 msgctxt "Marble::Placemark|"
@@ -4571,12 +4572,12 @@ msgstr "Nemarķēta trase"
 #: src/lib/marble/declarative/Placemark.cpp:561
 msgctxt "Marble::Placemark|A parking space is covered"
 msgid "Is covered"
-msgstr "Iekļauta cenā"
+msgstr "Ir jumts"
 
 #: src/lib/marble/declarative/Placemark.cpp:562
 msgctxt "Marble::Placemark|A parking space is not covered"
 msgid "Not covered"
-msgstr "Nav iekļauta cenā"
+msgstr "Nav jumta"
 
 #: src/lib/marble/declarative/Placemark.cpp:566
 #, qt-format
@@ -4702,12 +4703,12 @@ msgstr "Pirmais stāvs"
 #: src/lib/marble/declarative/Placemark.cpp:630
 msgctxt "Marble::Placemark|Floor level -1, one level below ground level"
 msgid "Basement 1"
-msgstr "0. stāvs"
+msgstr "1. pagrabstāvs"
 
 #: src/lib/marble/declarative/Placemark.cpp:631
 msgctxt "Marble::Placemark|Floor level -2, two levels below ground level"
 msgid "Basement 2"
-msgstr "−1. stāvs"
+msgstr "2. pagrabstāvs"
 
 #: src/lib/marble/declarative/Placemark.cpp:722
 msgctxt "Marble::Placemark|"
@@ -4733,7 +4734,7 @@ msgstr "Atsevišķa piekļuve ar ratiņkrēslu"
 msgctxt ""
 "Marble::Placemark|This location does not provide public Internet access"
 msgid "No public Internet access"
-msgstr "Nav publiska interneta piekļuve"
+msgstr "Nav publiskas interneta piekļuves"
 
 #: src/lib/marble/declarative/Placemark.cpp:762
 msgctxt ""
@@ -4828,7 +4829,7 @@ msgstr "Lokāls velobrauciena maršruts"
 #: src/lib/marble/declarative/RouteRelationModel.cpp:27
 msgctxt "Marble::RouteRelationModel|State or county road in Texas, USA"
 msgid "Farm to Market Road"
-msgstr "Ceļš no lauksaimniecības līdz veikalam"
+msgstr "Lauku ceļš („Farm to Market Road“)"
 
 #: src/lib/marble/declarative/RouteRelationModel.cpp:28
 msgctxt "Marble::RouteRelationModel|"
@@ -4868,7 +4869,7 @@ msgstr "ASV maršruts"
 #: src/lib/marble/DownloadRegionDialog.cpp:130
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Visible region"
-msgstr "Redzams reģions"
+msgstr "Redzamais reģions"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:132
 msgctxt "Marble::DownloadRegionDialog|"
@@ -4883,7 +4884,7 @@ msgstr "Lejupielādēt maršrutu"
 #: src/lib/marble/DownloadRegionDialog.cpp:136
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Enabled when a route exists"
-msgstr "Ieslēgts, kad ir maršruts"
+msgstr "Pieejams, ja ir maršruts"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:149
 msgctxt "Marble::DownloadRegionDialog|"
@@ -4898,7 +4899,7 @@ msgstr "Atlasīšanas metode"
 #: src/lib/marble/DownloadRegionDialog.cpp:189
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Number of tiles to download:"
-msgstr "Lejupielādējamo flīžu skaits"
+msgstr "Lejupielādējamo flīžu skaits:"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:238
 msgctxt "Marble::DownloadRegionDialog|"
@@ -4913,26 +4914,26 @@ msgstr "Lejupielādējamo flīžu tips:"
 #: src/lib/marble/DownloadRegionDialog.cpp:242
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Texture tiles"
-msgstr "Tekstūras flīzes"
+msgstr "Tekstūras kartes fragmenti"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:243
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Vector tiles"
-msgstr "Vektoru flīzes"
+msgstr "Vektoru kartes fragmenti"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:244
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Allows selection between layer types that are visibly being rendered."
-msgstr "Atļauj atlasi starp slāņu tipiem, kas redzami atveidojas."
+msgstr "Ļauj izvēlēties starp redzami atveidotajiem slāņu tipiem."
 
 #: src/lib/marble/DownloadRegionDialog.cpp:491
 #, qt-format
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "There is a limit of %n tile(s) to download."
 msgid_plural "There is a limit of %n tile(s) to download."
-msgstr[0] "Pastāv lejupielādējamas %n flīzes limits."
-msgstr[1] "Pastāv lejupielādējamu %n flīžu limits."
-msgstr[2] "Pastāv lejupielādējamu %n flīžu limits."
+msgstr[0] "Lejupielādes limits ir %n kartes fragments."
+msgstr[1] "Lejupielādes limits ir %n kartes fragmenti."
+msgstr[2] "Lejupielādes limits ir %n kartes fragmentu."
 
 #: src/lib/marble/DownloadRegionDialog.cpp:497
 msgctxt "Marble::DownloadRegionDialog|"
@@ -5044,7 +5045,7 @@ msgstr "Nosaukums nav norādīts"
 #: src/lib/marble/EditPlacemarkDialog.cpp:350
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Please specify a name for this placemark."
-msgstr "Norādīt nosaukumu šai vietas atzīmei."
+msgstr "Norādiet nosaukumu šai vietas atzīmei."
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:352
 msgctxt "Marble::EditPlacemarkDialog|"
@@ -5099,7 +5100,7 @@ msgstr "Apraksts"
 #: src/lib/marble/EditPlacemarkDialog.ui:47
 msgctxt "UiEditPlacemarkDialog|"
 msgid "Show Balloon Popup"
-msgstr "Rādīt izlecošo paziņojumu"
+msgstr "Rādīt uznirstošo balonu"
 
 #: src/lib/marble/EditPlacemarkDialog.ui:55
 msgctxt "UiEditPlacemarkDialog|"
@@ -5143,7 +5144,7 @@ msgstr "Treknraksts"
 #: src/lib/marble/EditPlacemarkDialog.ui:344
 msgctxt "UiEditPlacemarkDialog|"
 msgid "Italics"
-msgstr "Kursīvs"
+msgstr "Slīpraksts"
 
 #: src/lib/marble/EditPlacemarkDialog.ui:356
 #: src/lib/marble/EditPlacemarkDialog.ui:359
@@ -5268,7 +5269,7 @@ msgstr ""
 "JOSM ir jaudīgs „OpenStreetMap“ redaktors, kuru lietot ir sarežģītāk par "
 "citiem redaktoriem. Tam pamatā ir „Java“ platforma, tāpēc tas darbojas visās "
 "sistēmās, kurās ir pieejama „Java“, tomēr tas sliktāk integrējas darba vidē. "
-"Nepieciešams ar „Java SE“ savietojams izpildlaiks („runtime“)."
+"Nepieciešams ar „Java SE“ saderīgs izpildlaiks („runtime“)."
 
 #: src/lib/marble/ExternalEditorDialog.cpp:108
 msgctxt "Marble::ExternalEditorDialog|"
@@ -5440,7 +5441,7 @@ msgstr "Treknraksts"
 #: src/lib/marble/FormattedTextWidget.ui:208
 msgctxt "FormattedTextWidget|"
 msgid "Italics"
-msgstr "Kursīvs"
+msgstr "Slīpraksts"
 
 #: src/lib/marble/FormattedTextWidget.ui:220
 #: src/lib/marble/FormattedTextWidget.ui:223
@@ -5508,12 +5509,12 @@ msgstr "Jūra"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:308
 msgctxt "GeoDataPlacemark|"
 msgid "Manned Landing Site"
-msgstr "Cilvēku nosēšanās vietas"
+msgstr "Cilvēku nosēšanās vieta"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:310
 msgctxt "GeoDataPlacemark|"
 msgid "Robotic Rover"
-msgstr "Robots"
+msgstr "Robotizēts visurgājējs"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:312
 msgctxt "GeoDataPlacemark|"
@@ -5618,7 +5619,7 @@ msgstr "Militāra bīstamā zona"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:372
 msgctxt "GeoDataPlacemark|"
 msgid "OSM Site"
-msgstr "OSM saite"
+msgstr "OSM vieta"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:374
 msgctxt "GeoDataPlacemark|"
@@ -5633,7 +5634,7 @@ msgstr "Grāmatzīme"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:378
 msgctxt "GeoDataPlacemark|"
 msgid "Satellite"
-msgstr "Satelīti"
+msgstr "Satelīts"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:384
 msgctxt "GeoDataPlacemark|"
@@ -5670,7 +5671,7 @@ msgstr "Mazpilsēta"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:396
 msgctxt "GeoDataPlacemark|"
 msgid "Town Capital"
-msgstr "Mazpilsēta galvaspilsēta"
+msgstr "Mazpilsēta (galvaspilsēta)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:400
 msgctxt "GeoDataPlacemark|"
@@ -5680,7 +5681,7 @@ msgstr "Ciemats"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:402
 msgctxt "GeoDataPlacemark|"
 msgid "Village Capital"
-msgstr "Ciemats galvaspilsēta"
+msgstr "Ciemats (galvaspilsēta)"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:406
 msgctxt "GeoDataPlacemark|"
@@ -5730,7 +5731,7 @@ msgstr "Klints"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:424
 msgctxt "GeoDataPlacemark|"
 msgid "Heath"
-msgstr "Tīrelis"
+msgstr "Virsājs"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:426
 msgctxt "GeoDataPlacemark|"
@@ -5812,7 +5813,7 @@ msgstr "Terciāls ceļš"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:458
 msgctxt "GeoDataPlacemark|"
 msgid "Secondary Link Road"
-msgstr "Sekundāra pievadceļš"
+msgstr "Sekundārs pievadceļš"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:460
 msgctxt "GeoDataPlacemark|"
@@ -5832,7 +5833,7 @@ msgstr "Pamata ceļš"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:466
 msgctxt "GeoDataPlacemark|"
 msgid "Raceway"
-msgstr "Kanāls"
+msgstr "Sacīkšu trase"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:468
 msgctxt "GeoDataPlacemark|"
@@ -5862,7 +5863,7 @@ msgstr "Koridors"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:478
 msgctxt "GeoDataPlacemark|"
 msgid "Building"
-msgstr "Būvēšana"
+msgstr "Ēka"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:480
 msgctxt "GeoDataPlacemark|"
@@ -5887,7 +5888,7 @@ msgstr "Motelis"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:488
 msgctxt "GeoDataPlacemark|"
 msgid "Youth Hostel"
-msgstr "jauniešu hostelis"
+msgstr "Jauniešu hostelis"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:490
 msgctxt "GeoDataPlacemark|"
@@ -6243,7 +6244,7 @@ msgstr "Kurpju veikals"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:632
 msgctxt "GeoDataPlacemark|"
 msgid "Variety Store"
-msgstr "Fiksētas cenas veikals"
+msgstr "Sīkpreču veikals"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:634
 msgctxt "GeoDataPlacemark|"
@@ -6253,7 +6254,7 @@ msgstr "Skaistumkopšanas pakalpojumi"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:636
 msgctxt "GeoDataPlacemark|"
 msgid "Chemist"
-msgstr "Ķīmiķis"
+msgstr "Drogērija"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:638
 msgctxt "GeoDataPlacemark|"
@@ -6329,7 +6330,7 @@ msgstr "Motociklu veikals"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:668
 msgctxt "GeoDataPlacemark|"
 msgid "Outdoor Shop"
-msgstr "Āra veikals"
+msgstr "Tūrisma preču veikals"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:670
 msgctxt "GeoDataPlacemark|"
@@ -6434,7 +6435,7 @@ msgstr "Bāka"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:710
 msgctxt "GeoDataPlacemark|"
 msgid "Pier"
-msgstr "Dambis"
+msgstr "Mols"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:712
 msgctxt "GeoDataPlacemark|"
@@ -6444,7 +6445,7 @@ msgstr "Ūdenstornis"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:714
 msgctxt "GeoDataPlacemark|"
 msgid "Wind Mill"
-msgstr "Dzirnavas"
+msgstr "Vējdzirnavas"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:716
 msgctxt "GeoDataPlacemark|"
@@ -6704,7 +6705,7 @@ msgstr "Taoisms"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:818
 msgctxt "GeoDataPlacemark|"
 msgid "Golf Course"
-msgstr "Gola laukums"
+msgstr "Golfa laukums"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:820
 msgctxt "GeoDataPlacemark|"
@@ -6744,12 +6745,12 @@ msgstr "Peldbaseins"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:836
 msgctxt "GeoDataPlacemark|"
 msgid "Miniature Golf Course"
-msgstr "Miniatūras golfa laukums"
+msgstr "Minigolfa laukums"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:838
 msgctxt "GeoDataPlacemark|"
 msgid "Allotments"
-msgstr "Cilšu zemes"
+msgstr "Mazdārziņi"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:840
 msgctxt "GeoDataPlacemark|"
@@ -6854,7 +6855,7 @@ msgstr "Sliede"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:880
 msgctxt "GeoDataPlacemark|"
 msgid "Narrow Gauge"
-msgstr "Šaursliežu"
+msgstr "Šaursliežu dzelzceļš"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:882
 msgctxt "GeoDataPlacemark|"
@@ -6940,7 +6941,7 @@ msgstr "Jaukta veida pacēlājs"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:914
 msgctxt "GeoDataPlacemark|"
 msgid "Drag Lift"
-msgstr "Vilkšana pacēlājs"
+msgstr "Vilkšanas pacēlājs"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:916
 msgctxt "GeoDataPlacemark|"
@@ -6955,7 +6956,7 @@ msgstr "J-stienis"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:920
 msgctxt "GeoDataPlacemark|"
 msgid "Platter"
-msgstr "Šķīvja"
+msgstr "Šķīvja pacēlājs"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:922
 msgctxt "GeoDataPlacemark|"
@@ -6985,7 +6986,7 @@ msgstr "Kalna trase"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:932
 msgctxt "GeoDataPlacemark|"
 msgid "Nordic Piste"
-msgstr "Skandināvu trase"
+msgstr "Distanču slēpošanas trase"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:934
 msgctxt "GeoDataPlacemark|"
@@ -7025,7 +7026,7 @@ msgstr "Slēpošanas rotaļu laukums"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:948
 msgctxt "GeoDataPlacemark|"
 msgid "Ski Jump"
-msgstr "Tramplīnlēkšana"
+msgstr "Tramplīns"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:950
 msgctxt "GeoDataPlacemark|"
@@ -7115,7 +7116,7 @@ msgstr "Kanāls"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:984
 msgctxt "GeoDataPlacemark|"
 msgid "Drain"
-msgstr "Kanalizācija"
+msgstr "Notekgrāvis"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:986
 msgctxt "GeoDataPlacemark|"
@@ -7125,7 +7126,7 @@ msgstr "Grāvis"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:988
 msgctxt "GeoDataPlacemark|"
 msgid "Stream"
-msgstr "Straume"
+msgstr "Strauts"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:990
 msgctxt "GeoDataPlacemark|"
@@ -7244,7 +7245,7 @@ msgstr "Velomaršruts"
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:235
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Mountainbike Route"
-msgstr "Kalnu velosipēdu ceļš"
+msgstr "Kalnu velosipēdu maršruts"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:238
 msgctxt "GeoLineStringGraphicsItem|"
@@ -7274,7 +7275,7 @@ msgstr "Kalna nobrauciens"
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:253
 msgctxt "GeoLineStringGraphicsItem|"
 msgid "Nordic Ski Trail"
-msgstr "Skandināvu slēpošanas taka"
+msgstr "Distanču slēpošanas trase"
 
 #: src/lib/marble/geodata/graphicsitem/GeoLineStringGraphicsItem.cpp:256
 msgctxt "GeoLineStringGraphicsItem|"
@@ -7350,7 +7351,7 @@ msgstr "Pop indekss"
 #: src/lib/marble/GeoDataTreeModel.cpp:232
 msgctxt "Marble::GeoDataTreeModel|"
 msgid "Playlist"
-msgstr "Repertuārs"
+msgstr "Atskaņošanas saraksts"
 
 #: src/lib/marble/GoToDialog.cpp:166
 #, qt-format
@@ -7510,7 +7511,7 @@ msgstr "Apzīmējumi"
 #: src/lib/marble/LegendWidget.ui:21 src/lib/marble/NullLegendWidget.ui:21
 msgctxt "LegendWidget|"
 msgid "about:blank"
-msgstr "par:tukšs"
+msgstr "about:blank"
 
 #: src/lib/marble/MapThemeDownloadDialog.cpp:251
 #: src/lib/marble/MapThemeDownloadDialog.cpp:272
@@ -7533,7 +7534,7 @@ msgstr "Atcelt"
 #: src/lib/marble/MapThemeDownloadDialog.cpp:254
 msgctxt "Marble::MapItemDelegate|"
 msgid "Upgrade"
-msgstr "Uzlabot"
+msgstr "Jaunināt"
 
 #: src/lib/marble/MapThemeDownloadDialog.cpp:277
 msgctxt "Marble::MapItemDelegate|"
@@ -7694,7 +7695,7 @@ msgstr "&Motīvs"
 #: src/lib/marble/MapViewWidget.ui:190
 msgctxt "MapViewWidget|"
 msgid "Here you can choose the preferred map view from different topics."
-msgstr "Te varat no dažādām tēmām atlasīt vēlamo kartes skatu,"
+msgstr "Te varat no dažādām tēmām atlasīt vēlamo kartes skatu."
 
 #: src/lib/marble/MapWizard.cpp:168
 msgctxt "Marble::PreviewDialog|"
@@ -7704,7 +7705,7 @@ msgstr "Kartes priekšskatījums"
 #: src/lib/marble/MapWizard.cpp:287 src/lib/marble/MapWizard.cpp:291
 msgctxt "Marble::MapWizard|"
 msgid "Error while parsing"
-msgstr "Kļūda parsējot"
+msgstr "Kļūda, parsējot"
 
 #: src/lib/marble/MapWizard.cpp:287
 msgctxt "Marble::MapWizard|"
@@ -7747,12 +7748,12 @@ msgstr "Flīžu matricas kopa:"
 #: src/lib/marble/MapWizard.cpp:453 src/lib/marble/MapWizard.cpp:928
 msgctxt "Marble::MapWizard|"
 msgid "Preview Image"
-msgstr "Priekšapskates attēls"
+msgstr "Priekšskatījuma attēls"
 
 #: src/lib/marble/MapWizard.cpp:457
 msgctxt "Marble::MapWizard|"
 msgid "Base Tile"
-msgstr "Pamata flīze"
+msgstr "Pamata kartes fragments"
 
 #: src/lib/marble/MapWizard.cpp:461
 msgctxt "Marble::MapWizard|"
@@ -7814,7 +7815,7 @@ msgstr "Avota attēls"
 #: src/lib/marble/MapWizard.cpp:862
 msgctxt "Marble::MapWizard|"
 msgid "Please specify a source image."
-msgstr "Norādiet avota laukā."
+msgstr "Norādiet avota attēlu."
 
 #: src/lib/marble/MapWizard.cpp:868
 msgctxt "Marble::MapWizard|"
@@ -7835,12 +7836,12 @@ msgstr ""
 #: src/lib/marble/MapWizard.cpp:907
 msgctxt "Marble::MapWizard|"
 msgid "Map Title"
-msgstr "Karte nosaukums"
+msgstr "Kartes virsraksts"
 
 #: src/lib/marble/MapWizard.cpp:907
 msgctxt "Marble::MapWizard|"
 msgid "Please specify a map title."
-msgstr "Norādīt kartes nosaukumu."
+msgstr "Norādiet kartes virsrakstu."
 
 #: src/lib/marble/MapWizard.cpp:914 src/lib/marble/MapWizard.cpp:921
 msgctxt "Marble::MapWizard|"
@@ -7857,12 +7858,12 @@ msgstr "Norādiet kartes nosaukumu."
 msgctxt "Marble::MapWizard|"
 msgid ""
 "Please specify another map name, since there is already a map named \"%1\"."
-msgstr "Norādiet citu kartes nosaukums, jo jau pastāv karte ar nosaukumu „%1“."
+msgstr "Norādiet citu kartes nosaukumu, jo jau pastāv karte ar nosaukumu „%1“."
 
 #: src/lib/marble/MapWizard.cpp:928
 msgctxt "Marble::MapWizard|"
 msgid "Please specify a preview image."
-msgstr "Norādiet priekšapskates attēlu."
+msgstr "Norādiet priekšskatījuma attēlu."
 
 #: src/lib/marble/MapWizard.cpp:1424
 msgctxt "Marble::MapWizard|"
@@ -8000,7 +8001,8 @@ msgstr ""
 msgctxt "MapWizard|"
 msgid "Online map providing indexed tiles (e.g. Open Street Map)"
 msgstr ""
-"Tiešsaistes karte, kas sniedz indeksētas flīzes (piemēram, „OpenStreetMap“)"
+"Tiešsaistes karte, kas sniedz indeksētus kartes fragmentus (piemēram, "
+"„OpenStreetMap“)"
 
 #: src/lib/marble/MapWizard.ui:104
 msgctxt "MapWizard|"
@@ -8120,12 +8122,12 @@ msgstr "Flīžu projekcija:"
 #: src/lib/marble/MapWizard.ui:321
 msgctxt "MapWizard|"
 msgid "Indicates the projection in which the tiles are rendered."
-msgstr "Norāda projekciju, kādā renderējamas flīzes"
+msgstr "Norāda projekciju, kādā renderējami kartes fragmenti."
 
 #: src/lib/marble/MapWizard.ui:344
 msgctxt "MapWizard|"
 msgid "Tile Format:"
-msgstr "Flīžu formāts"
+msgstr "Flīžu formāts:"
 
 #: src/lib/marble/MapWizard.ui:351
 msgctxt "MapWizard|"
@@ -8150,7 +8152,7 @@ msgstr "Pielāgot fonu"
 #: src/lib/marble/MapWizard.ui:417
 msgctxt "MapWizard|"
 msgid "Preset Layers"
-msgstr "Priekšiestatījumu slāņi"
+msgstr "Sagatavju slāņi"
 
 #: src/lib/marble/MapWizard.ui:437
 msgctxt "MapWizard|"
@@ -8165,7 +8167,7 @@ msgstr "XYZ servera URL"
 #: src/lib/marble/MapWizard.ui:462
 msgctxt "MapWizard|"
 msgid "The XYZ server needs to provide map tiles in Mercator projection."
-msgstr "XYZ serverim flīzes ir jāsniedz Merkatora projekcijā"
+msgstr "XYZ serverim kartes fragmenti ir jāsniedz Merkatora projekcijā."
 
 #: src/lib/marble/MapWizard.ui:479
 msgctxt "MapWizard|"
@@ -8277,18 +8279,18 @@ msgstr ""
 "size:9pt; font-weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
-"family:'Sans Serif'; font-weight:600;\">URL shēma indeksētām flīzēm</span></"
-"p>\n"
+"family:'Sans Serif'; font-weight:600;\">URL shēma indeksētiem kartes "
+"fragmentiem</span></p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "family:'Sans Serif';\">Ievadiet URL, ko izmantot atsevišķu flīžu "
 "lejupielādei. Izmantojiet vietturus </span><span style=\" font-family:'Sans "
 "Serif'; font-style:italic;\">{x}</span><span style=\" font-family:'Sans "
 "Serif';\">, </span><span style=\" font-family:'Sans Serif'; font-style:"
-"italic;\">{y}</span><span style=\" font-family:'Sans Serif';\">, un </"
+"italic;\">{y}</span><span style=\" font-family:'Sans Serif';\"> un </"
 "span><span style=\" font-family:'Sans Serif'; font-style:italic;"
 "\">{zoomLevel}</span><span style=\" font-family:'Sans Serif';\">, lai "
-"atsauktos uz flīzi no indeksa.</span></p></body></html>"
+"atsauktos uz kartes fragmentu no indeksa.</span></p></body></html>"
 
 #: src/lib/marble/MapWizard.ui:651
 msgctxt "MapWizard|"
@@ -8326,14 +8328,14 @@ msgstr ""
 "family:'Sans Serif'; font-weight:600;\">Pamatinformācija</span></p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
-"family:'Sans Serif';\">Norādiet flīzi, nosaukumu un ikonu jaunajai kartei. "
-"Pievienojiet aprakstu, lai lietotājiem paskaidrotu, kas šīs ir par karti. </"
-"span></p></body></html>"
+"family:'Sans Serif';\">Norādiet jaunās kartes virsrakstu, nosaukumu un "
+"ikonu. Pievienojiet aprakstu, lai lietotājiem paskaidrotu, par ko ir šī "
+"karte. </span></p></body></html>"
 
 #: src/lib/marble/MapWizard.ui:707
 msgctxt "MapWizard|"
 msgid "Map Title:"
-msgstr "Kartes nosaukums:"
+msgstr "Kartes virsraksts:"
 
 #: src/lib/marble/MapWizard.ui:720
 msgctxt "MapWizard|"
@@ -8348,7 +8350,7 @@ msgstr "Kartes nosaukums:"
 #: src/lib/marble/MapWizard.ui:737
 msgctxt "MapWizard|"
 msgid "The lowercase map theme id."
-msgstr "kartes motīva ID ar mazajiem burtiem."
+msgstr "Kartes motīva ID mazajiem burtiem."
 
 #: src/lib/marble/MapWizard.ui:740
 msgctxt "MapWizard|"
@@ -8378,12 +8380,12 @@ msgstr "Šī informācija būs redzama paskaidrē un var saturēt HTML formatēj
 #: src/lib/marble/MapWizard.ui:788 src/lib/marble/MapWizard.ui:990
 msgctxt "MapWizard|"
 msgid "Preview Image:"
-msgstr "Priekšapskates attēls:"
+msgstr "Priekšskatījuma attēls:"
 
 #: src/lib/marble/MapWizard.ui:803
 msgctxt "MapWizard|"
 msgid "preview image"
-msgstr "priekšapskates attēls"
+msgstr "priekšskatījuma attēls"
 
 #: src/lib/marble/MapWizard.ui:825
 msgctxt "MapWizard|"
@@ -8441,8 +8443,8 @@ msgstr ""
 "visus nepieciešamos datus kartes motīva izveidošanai. Apskatiet kopsavilkumu "
 "zemāk un spiediet „Pabeigt“ pogu, lai izveidotu motīvu. </p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\">Apsveriet dalīties ar "
-"kartes motīvu ar „Marble“ kopienu, ja to ļauj licence un kartes izmantošanas "
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Apsveriet iespēju nodot "
+"kartes motīvu „Marble“ kopienai, ja to ļauj licence un kartes izmantošanas "
 "noteikumi.</p>\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; "
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
@@ -8622,7 +8624,7 @@ msgid ""
 "\">mboquien@free.fr</a><br /><i>Astronomical Observatories</i></p>"
 msgstr ""
 "<p>M&eacute;d&eacute;ric Boquien <a href=\"mailto:mboquien@free.fr"
-"\">mboquien@free.fr</a><br /><i>Astranomiskās observatorijas</i></p>"
+"\">mboquien@free.fr</a><br /><i>Astronomiskās observatorijas</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:106
 msgctxt "QObject|"
@@ -8672,7 +8674,7 @@ msgid ""
 "a><br /><i>Original Co-Maintainer</i></p>"
 msgstr ""
 "<p>Inge Wallin <a href=\"mailto:inge@lysator.liu.se\">inge@lysator.liu.se</"
-"a><br /><i>Sākotnējais līdzuzturērtājs</i></p>"
+"a><br /><i>Sākotnējais līdzuzturētājs</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:117
 msgctxt "QObject|"
@@ -8696,7 +8698,7 @@ msgid ""
 "Ralf Habacker, Steffen Joeris, Marcus Czeslinski, Marcus D. Hanwell, "
 "Chitlesh Goorah, Sebastian Wiedenroth, Christophe Leske</p>"
 msgstr ""
-"<p><i>Platformas un distributīvi:</i> Tim Sutton, Christian Ehrlicher, Ralf "
+"<p><i>Platformas un distribūcijas:</i> Tim Sutton, Christian Ehrlicher, Ralf "
 "Habacker, Steffen Joeris, Marcus Czeslinski, Marcus D. Hanwell, Chitlesh "
 "Goorah, Sebastian Wiedenroth, Christophe Leske</p>"
 
@@ -8709,7 +8711,7 @@ msgstr ""
 #: src/lib/marble/MarbleAboutDialog.cpp:124
 msgctxt "QObject|"
 msgid "<b>Join us</b>"
-msgstr "<b>Pievienojies mums</b>"
+msgstr "<b>Pievienojieties mums</b>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:125
 msgctxt "QObject|"
@@ -8717,7 +8719,7 @@ msgid ""
 "<p>You can reach the developers of the Marble Project at <a href=\"mailto:"
 "marble-devel@kde.org\">marble-devel@kde.org</a></p>"
 msgstr ""
-"<p>Varat sazināties ar „Marbl“e projekta izstrādātājiem, izmantojot <a href="
+"<p>Varat sazināties ar „Marble“ projekta izstrādātājiem, izmantojot <a href="
 "\"mailto:marble-devel@kde.org\">marble-devel@kde.org</a></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:126
@@ -8748,8 +8750,8 @@ msgid ""
 "using Sentinel-2 mission data</i></p>"
 msgstr ""
 "<p>Judit Bartha, <a href=\"mailto:bartha.m.judit@gmail.com\"> bartha.m."
-"judit@gmail.com </a><br /><i>Projekts: „Marble“ satelīta karšu uzlabošana "
-"„Sentinel-2“ misiju datos</i></p>"
+"judit@gmail.com </a><br /><i>Projekts: „Marble“ satelīta karšu uzlabošana, "
+"izmantojot „Sentinel-2“ misijas datus</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:132
 #: src/lib/marble/MarbleAboutDialog.cpp:186
@@ -9013,8 +9015,8 @@ msgid ""
 "vector map</i></p>"
 msgstr ""
 "<p>Dávid Kolozsvári <a href=\"freedawson@gmail.com\">freedawson@gmail.com</"
-"a><br /><i>Projekts: Plūstoša grafika katrā flīzes „Marble“ OSM vektoru "
-"kartes flīzes līmenī</i></p>"
+"a><br /><i>Projekts: Plūstoša grafika visos „Marble“ OSM vektoru kartes "
+"flīžu līmeņos</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:184
 msgctxt "QObject|"
@@ -9093,7 +9095,7 @@ msgid ""
 "b@gmail.com</a><br /><i>Project: Marble KML Map Editor</i></p>"
 msgstr ""
 "<p>Adrian Draghici <a href=\"draghici.adrian.b@gmail.com\">draghici.adrian."
-"b@gmail.com</a><br /><i>Projekts: „Marble“ KML karšu redators</i></p>"
+"b@gmail.com</a><br /><i>Projekts: „Marble“ KML karšu redaktors</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:203
 msgctxt "QObject|"
@@ -9139,7 +9141,7 @@ msgid ""
 "><i>Project: Natural Earth Vector Map</i></p>"
 msgstr ""
 "<p>Cezar Mocan <a href=\"mocancezar@gmail.com\">mocancezar@gmail.com</a><br /"
-"><i>Projekts: Dabīga Zemes vektoru karte</i></p>"
+"><i>Projekts: „Natural Earth“ vektoru karte</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:214
 msgctxt "QObject|"
@@ -9200,7 +9202,8 @@ msgid ""
 "\">akssps011@gmail.com</a><br /><i>Project: Turn-by-turn Navigation</i></p>"
 msgstr ""
 "<p>Siddharth Srivastava <a href=\"mailto:akssps011@gmail.com"
-"\">akssps011@gmail.com</a><br /><i>Projekts: Pakāpeniska navigācija</i></p>"
+"\">akssps011@gmail.com</a><br /><i>Projekts: Navigācija pa pagriezieniem</"
+"i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:228
 msgctxt "QObject|"
@@ -9237,7 +9240,7 @@ msgid ""
 "a><br /><i>Project: Vector Tiles for Marble</i></p>"
 msgstr ""
 "<p>Patrick Spendrin <a href=\"pspendrin@gmail.com\">pspendrin@gmail.com</"
-"a><br /><i>Projekts: „Marble“ vektoru flīzes</i></p>"
+"a><br /><i>Projekts: „Marble“ vektoru kartes fragmenti</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:236
 msgctxt "QObject|"
@@ -9344,7 +9347,7 @@ msgid ""
 "Simmon, NASA GSFC.</p>"
 msgstr ""
 "<p><i>Zemes pilsētu gaismas</i><br />Dati no Marc Imhoff no NASA GSFC un "
-"Christopher Elvidge no NOAA NGDC. Attēli no Craig Mayhew and Robert Simmon, "
+"Christopher Elvidge no NOAA NGDC. Attēli no Craig Mayhew un Robert Simmon, "
 "NASA GSFC.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:267
@@ -9498,7 +9501,7 @@ msgstr ""
 "pateicamies „MapQuest“ darbam ar „OpenStreetMap“ datiem, kuri ir brīvi "
 "izmantojami saskaņā ar <a href=\"http://wiki.openstreetmap.org/index.php/"
 "OpenStreetMap_License\">Creative Commons Attribution-ShareAlike 2.0 "
-"licences</a> noteikumiem. Uz „MapQuest“ maršrutēšanas servisa lietošanu "
+"licences</a> noteikumiem. Uz „MapQuest“ maršrutēšanas pakalpojuma lietošanu "
 "attiecas <a href=\"http://info.mapquest.com/terms-of-use/\">MapQuest "
 "lietošanas nosacījumi</a>.</p>"
 
@@ -9555,7 +9558,7 @@ msgstr ""
 "<p><i>Pasaules karogi</i><br />Karogu avots ir Vikipēdija (<a href=\"http://"
 "www.wikipedia.org\">http://www.wikipedia.org</a>), kas savukārt tos ieguva "
 "no <a href=\"http://www.openclipart.org\">http://www.openclipart.org</a> un "
-"pārstrādāja. Visi karogi ir publisks īpašums (skatīt komentārus svg failos)."
+"pārstrādāja. Visi karogi ir publisks īpašums (skatīt komentārus SVG datnēs)."
 "</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:334
@@ -9589,8 +9592,8 @@ msgid ""
 "<br />(c) 2007-%1 by the authors of Marble Virtual Globe<br /><br /><a href="
 "\"https://edu.kde.org/marble\">https://edu.kde.org/marble</a>"
 msgstr ""
-"<br />(c) 2007—%1 „Marble“ virtuālā globusa autori<br /><br /><a href="
-"\"http://edu.kde.org/marble\">http://edu.kde.org/marble</a>"
+"<br />(c) 2007–%1 „Marble“ virtuālā globusa autori<br /><br /><a href="
+"\"https://edu.kde.org/marble\">https://edu.kde.org/marble</a>"
 
 #: src/lib/marble/MarbleAboutDialog.ui:14
 msgctxt "MarbleAboutDialog|"
@@ -9883,7 +9886,7 @@ msgid ""
 "Allows you to store routes in owncloud. Each route must be uploaded/"
 "downloaded manually."
 msgstr ""
-"Atļauj maršrutus saglabāt „owncloud“ pakalpojumā. Katrs maršruts  ir manuāli "
+"Ļauj maršrutus saglabāt „owncloud“ pakalpojumā. Katrs maršruts ir manuāli "
 "jāaugšupielādē un jālejupielādē."
 
 #: src/lib/marble/MarbleCloudSyncSettingsWidget.ui:51
@@ -9894,7 +9897,7 @@ msgstr "Ieslēgt maršruta sinhronizāciju"
 #: src/lib/marble/MarbleCloudSyncSettingsWidget.ui:84
 msgctxt "MarbleCloudSyncSettingsWidget|"
 msgid "Automatically sync all bookmarks to the server."
-msgstr "Automātiski sinhronizēt visa grāmatzīmes serverī."
+msgstr "Automātiski sinhronizēt visas grāmatzīmes serverī."
 
 #: src/lib/marble/MarbleCloudSyncSettingsWidget.ui:87
 msgctxt "MarbleCloudSyncSettingsWidget|"
@@ -10031,14 +10034,14 @@ msgstr ""
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Atrašanās vieta precīzi "
 "sekos zem peles kursora — rezultātā, piemēram, ziemeļpols var neatrasties "
-"augšpusē un jaukt galvu. Pēc noklusējuma „Marble“ nodrošina, ka ziemeļpols "
-"vienmēr ir augšā, līdz ar to vilkšanas uzvedības laikā kursors nedaudz "
-"„atdalās“ no peles rādītāja. </p></body></html>"
+"augšpusē , kas var radīt neskaidrības. Pēc noklusējuma „Marble“ nodrošina, "
+"ka ziemeļpols vienmēr ir augšā, līdz ar to, velkot peli, vieta zem peles "
+"rādītāja nedaudz „atdalās“ no kursora. </p></body></html>"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:58
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "Keep Planet Axis Vertically"
-msgstr "Turēt planētu asis vertikāli"
+msgstr "Turēt planētas asi vertikāli"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:63
 msgctxt "MarbleNavigationSettingsWidget|"
@@ -10121,12 +10124,12 @@ msgstr ""
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Pēc noklusējuma, ieslēdzot "
 "programmu, „Marble“ parādīs mājas vietu. Alternatīvi tā var parādīt pēdējo "
-"vietu, kuru aplūkojāt, iepriekšējā reizē. </p></body></html>"
+"vietu, kuru aplūkojāt iepriekšējā reizē. </p></body></html>"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:159
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "Show Home Location"
-msgstr "Rādīt māju vietu"
+msgstr "Rādīt mājas vietu"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:164
 msgctxt "MarbleNavigationSettingsWidget|"
@@ -10146,10 +10149,10 @@ msgid ""
 "josm or merkaartor, make sure that the respective application is installed.</"
 "p>"
 msgstr ""
-"<p>Programma, ko palaiž karšu ieslēgšanai. „Potlatch“ (noklusējums) ir "
-"nepieciešamas tīmekļa pārlūkos ar „Flash“ atbalstu. Atlasot JOSM vai "
-"„Merkaator“, pārliecinieties, ka sistēmā ir ieinstalēta attiecīgā programma."
-"</p>"
+"<p>Programma, ko palaiž karšu rediģēšanai. „Potlatch“ (noklusējums) ir "
+"nepieciešams tīmekļa pārlūks ar „Flash“ atbalstu. Atlasot JOSM vai "
+"„Merkaartor“, pārliecinieties, ka sistēmā ir instalēta attiecīgā programma.</"
+"p>"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:198
 msgctxt "MarbleNavigationSettingsWidget|"
@@ -10222,7 +10225,7 @@ msgstr "Pa labi"
 #: src/lib/marble/MarbleNavigator.ui:119
 msgctxt "MarbleNavigator|"
 msgid "Rotates the globe clockwise around its axis."
-msgstr "Pagriež globusu pulksteņrādītāja virzienā ap tā asi"
+msgstr "Pagriež globusu pulksteņrādītāja virzienā ap tā asi."
 
 #: src/lib/marble/MarbleNavigator.ui:135
 msgctxt "MarbleNavigator|"
@@ -10267,12 +10270,12 @@ msgstr "Tālināt"
 #: src/lib/marble/MarbleNavigator.ui:212
 msgctxt "MarbleNavigator|"
 msgid "Zoom out by pressing this button to see less detail."
-msgstr "Tāliniet, spiežot šo pogu."
+msgstr "Tāliniet, spiežot šo pogu, lai redzētu mazāk detaļu."
 
 #: src/lib/marble/MarbleNavigator.ui:221
 msgctxt "MarbleNavigator|"
 msgid "-"
-msgstr "—"
+msgstr "−"
 
 #: src/lib/marble/MarblePluginSettingsWidget.cpp:58
 #, qt-format
@@ -10309,7 +10312,7 @@ msgid ""
 "their configuration a bit. </span></p></body></html>"
 msgstr ""
 "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
-"REC-html40/strict.dtd\">-\n"
+"REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
 "\">\n"
 "p, li { white-space: pre-wrap; }\n"
@@ -10322,8 +10325,8 @@ msgstr ""
 "span></p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
-"family:'Sans Serif';\">Spraudņa izslēgšana no kartes noņems attiecīgu "
-"funkcionalitāti, izvēlnes vai rīkjoslas. </span></p>\n"
+"family:'Sans Serif';\">Izslēdzot spraudni, attiecīgā funkcionalitāte tiks "
+"noņemta no kartes, izvēlnēm un rīkjoslām. </span></p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "family:'Sans Serif';\">Daži spraudņi var arī atļaut nedaudz koriģēt to "
@@ -10432,7 +10435,7 @@ msgstr "Austrālijas austrumu laiks"
 #: src/lib/marble/MarbleTimeSettingsWidget.ui:143
 msgctxt "MarbleTimeSettingsWidget|"
 msgid "Solomon Standard Time"
-msgstr "Zālamanu standarta laiks"
+msgstr "Zālamana Salu standarta laiks"
 
 #: src/lib/marble/MarbleTimeSettingsWidget.ui:148
 msgctxt "MarbleTimeSettingsWidget|"
@@ -10646,7 +10649,7 @@ msgstr ""
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Nosaka kartes kvalitāti "
 "brīžiem, kad lietotājs nav licis kartei neko darīt. Parasti šādos brīžos "
-"iespējama augsta kartes kvalitāte, jo ātrum nav svarīgs.</p></body></html>"
+"iespējama augsta kartes kvalitāte, jo ātrums nav svarīgs.</p></body></html>"
 
 #: src/lib/marble/MarbleViewSettingsWidget.ui:164
 #: src/lib/marble/MarbleViewSettingsWidget.ui:219
@@ -10664,7 +10667,7 @@ msgstr "Zema kvalitāte"
 #: src/lib/marble/MarbleViewSettingsWidget.ui:229
 msgctxt "MarbleViewSettingsWidget|"
 msgid "Normal"
-msgstr "Normāla"
+msgstr "Parasta"
 
 #: src/lib/marble/MarbleViewSettingsWidget.ui:179
 #: src/lib/marble/MarbleViewSettingsWidget.ui:234
@@ -10709,9 +10712,9 @@ msgstr ""
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Nosaka kartes kvalitāti, "
 "kas redzama kartes animāciju laikā (piemēram, velkot globusu). </p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\">Ierīcēs ar mazāku jauku "
-"ļoti iesakām iestatīt zemāku kvalitāti, jo tas nodrošinās ātrāku kartes "
-"darbību.</p></body></html>"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Īpaši lēnos datoros "
+"ieteicams iestatīt „zema kvalitāte“, jo tas nodrošinās ātrāku darbību.</p></"
+"body></html>"
 
 #: src/lib/marble/MarbleViewSettingsWidget.ui:266
 msgctxt "MarbleViewSettingsWidget|"
@@ -10886,7 +10889,7 @@ msgstr "Adreses informācija"
 #: src/lib/marble/MovieCapture.cpp:35
 msgctxt "QObject|"
 msgid "Missing encoding tools"
-msgstr "Trūkt atkodēšanas rīku"
+msgstr "Trūkst kodēšanas rīku"
 
 #: src/lib/marble/MovieCapture.cpp:36
 #, qt-format
@@ -10894,8 +10897,8 @@ msgctxt "QObject|"
 msgid ""
 "Marble requires additional software in order to create movies. Please get %1 "
 msgstr ""
-"Videoklipu veidošanai „Marble“ ir nepieciešama papildu programmatūra. Lūdzu, "
-"ieinstalējiet „%1“ "
+"Videoklipu veidošanai „Marble“ ir nepieciešama papildu programmatūra. "
+"Iegūstiet „%1“ "
 
 #: src/lib/marble/MovieCapture.cpp:62
 msgctxt "Marble::MovieCapture|"
@@ -10974,18 +10977,18 @@ msgid ""
 "Destination video file is not set. I don't know where to save recorded "
 "video. Please, specify one."
 msgstr ""
-"Nav norādīts video datnes galamērķis. Programma nezina, kur datni saglabāt, "
-"tāpēc norādiet mapi"
+"Nav norādīta video datnes atrašanās vieta. Programma nezina, kur saglabāt "
+"ierakstīto video. Norādiet to."
 
 #: src/lib/marble/MovieCaptureDialog.ui:14
 msgctxt "MovieCaptureDialog|"
 msgid "Movie Recording"
-msgstr "Videoceliņa ierakstīšana"
+msgstr "Video ierakstīšana"
 
 #: src/lib/marble/MovieCaptureDialog.ui:20
 msgctxt "MovieCaptureDialog|"
 msgid "Destination video:"
-msgstr "Video galamērķis:"
+msgstr "Galamērķa video:"
 
 #: src/lib/marble/MovieCaptureDialog.ui:36
 msgctxt "MovieCaptureDialog|"
@@ -11025,7 +11028,7 @@ msgstr "Nosaukums nav norādīts"
 #: src/lib/marble/osm/OsmRelationEditorDialog.cpp:80
 msgctxt "Marble::OsmRelationEditorDialog|"
 msgid "Please specify a name for this relation."
-msgstr "Norādiet šīs attiecības nosaukumu"
+msgstr "Norādiet šīs attiecības nosaukumu."
 
 #: src/lib/marble/osm/OsmRelationEditorDialog.cpp:82
 msgctxt "Marble::OsmRelationEditorDialog|"
@@ -11124,7 +11127,7 @@ msgstr "Saistītās birkas"
 #: src/lib/marble/osm/OsmTagEditorWidget_p.cpp:30
 msgctxt "QObject|"
 msgid "Add custom tag..."
-msgstr "Pievienot pielāgotu birku..."
+msgstr "Pievienot pielāgotu birku…"
 
 #: src/lib/marble/osm/OsmTagEditorWidget_p.cpp:100
 msgctxt "QObject|"
@@ -11154,7 +11157,7 @@ msgstr "Nosaukums:"
 #: src/lib/marble/PlacemarkEditHeader.ui:81
 msgctxt "PlacemarkEditHeaderPrivate|"
 msgid "Icon link:"
-msgstr "Ikonas saite"
+msgstr "Ikonas saite:"
 
 #: src/lib/marble/PlacemarkEditHeader.ui:91
 msgctxt "PlacemarkEditHeaderPrivate|"
@@ -11174,7 +11177,7 @@ msgstr "Novietojums:"
 #: src/lib/marble/PlacemarkPositionProviderPlugin.cpp:32
 msgctxt "Marble::PlacemarkPositionProviderPlugin|"
 msgid "Placemark position provider Plugin"
-msgstr "Vieta atzīmes novietojuma nodrošināšanas spraudnis"
+msgstr "Vietas atzīmes novietojuma nodrošināšanas spraudnis"
 
 #: src/lib/marble/PlacemarkPositionProviderPlugin.cpp:42
 msgctxt "Marble::PlacemarkPositionProviderPlugin|"
@@ -11306,7 +11309,7 @@ msgstr "Redzamais globusa reģions"
 #: src/lib/marble/PrintOptions.ui:52
 msgctxt "PrintOptions|"
 msgid "Outer Space"
-msgstr "Komiskā telpa"
+msgstr "Kosmiskā telpa"
 
 #: src/lib/marble/PrintOptions.ui:72
 msgctxt "PrintOptions|"
@@ -11346,7 +11349,7 @@ msgid ""
 "planetariums.</p>"
 msgstr ""
 "<p><b>Azimutālā vienādattāluma projekcija</b> („zivs acs“)</p><p>Lietojums: "
-"parāda seismiskos un radio datus un lietošanai planetārijos.</p>"
+"seismisko un radio datu attēlošana, kā arī digitālie planetāriji.</p>"
 
 #: src/lib/marble/projections/EquirectProjection.cpp:31
 msgctxt "QObject|"
@@ -11389,8 +11392,8 @@ msgid ""
 "<p><b>Lambert Azimuthal Equal-Area Projection</b></p><p>Applications: Used "
 "in structural geology to plot directional data.</p>"
 msgstr ""
-"<p><b>Laberta azimutālo vienādlaukumu projekcija</b></p><p>Lietojums: "
-"izmanto strukturālajā ģeoloģijā un virzienu datu norādīšanai.</p>"
+"<p><b>Lamberta azimutālo vienādlaukumu projekcija</b></p><p>Lietojums: "
+"izmanto strukturālajā ģeoloģijā virzienu datu attēlošanai.</p>"
 
 #: src/lib/marble/projections/MercatorProjection.cpp:33
 msgctxt "QObject|"
@@ -11419,8 +11422,8 @@ msgid ""
 "it appears from outer space.</p>"
 msgstr ""
 "<p><b>Ortogrāfiska projekcija</b> („ortogonāla“)</p><p>Lietojums: "
-"perspektīvas projekcija, ko izmanto, lai puslodes parādītu kā globusu un tā, "
-"kā tās izskatās no kosmosa.</p>"
+"perspektīvas projekcija, ko izmanto, lai parādītu globusa puslodi tā, kā tā "
+"izskatās no kosmosa.</p>"
 
 #: src/lib/marble/projections/StereographicProjection.cpp:55
 msgctxt "QObject|"
@@ -11465,7 +11468,7 @@ msgstr "Navigācija"
 #: src/lib/marble/QtMarbleConfigDialog.cpp:116
 msgctxt "Marble::QtMarbleConfigDialog|"
 msgid "Cache and Proxy"
-msgstr "Kešatmiņa un starpniekserveri"
+msgstr "Kešatmiņa un starpniekserveris"
 
 #: src/lib/marble/QtMarbleConfigDialog.cpp:124
 msgctxt "Marble::QtMarbleConfigDialog|"
@@ -11490,7 +11493,7 @@ msgstr "Sinhronizācija"
 #: src/lib/marble/QtMarbleConfigDialog.cpp:251
 msgctxt "Marble::QtMarbleConfigDialog|"
 msgid "Never synchronized."
-msgstr "Nekad nesinhronizēt."
+msgstr "Nekad nav sinhronizēts."
 
 #: src/lib/marble/QtMarbleConfigDialog.cpp:255
 #, qt-format
@@ -11549,7 +11552,7 @@ msgstr "Dodieties uz rampu virzienā uz „%1“."
 #, qt-format
 msgctxt "QObject|"
 msgid "Follow the road for %1 %2."
-msgstr "Sekojiet ceļam „%1 %2“."
+msgstr "Turpiniet pa ceļu %1 %2."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:375
 #, qt-format
@@ -11561,7 +11564,7 @@ msgstr "Apļveida krustojumā izbrauciet pa %1. izeju."
 #, qt-format
 msgctxt "QObject|"
 msgid "Take the %1. exit in the roundabout into %2."
-msgstr "Apļveida krustojuma izbrauciet pa %1. izeju virzienā uz „%2“."
+msgstr "Apļveida krustojumā izbrauciet pa %1. izeju virzienā uz „%2“."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:385
 msgctxt "QObject|"
@@ -11586,7 +11589,7 @@ msgstr "Strauji pagriezieties pa kreisi."
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:393
 msgctxt "QObject|"
 msgid "Turn left."
-msgstr "Strauji pagriezieties pa labi."
+msgstr "Pagriezieties pa kreisi."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:395
 msgctxt "QObject|"
@@ -11606,7 +11609,7 @@ msgstr "Turieties nedaudz pa labi."
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:401
 msgctxt "QObject|"
 msgid "Turn right."
-msgstr "Griezieties pa labi."
+msgstr "Pagriezieties pa labi."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:403
 msgctxt "QObject|"
@@ -11680,7 +11683,7 @@ msgstr "Turieties nedaudz pa labi uz „%1“."
 #, qt-format
 msgctxt "QObject|"
 msgid "Turn right into %1."
-msgstr "Griezieties pa labi uz „%1“."
+msgstr "Pagriezieties pa labi uz „%1“."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:438
 #, qt-format
@@ -11692,19 +11695,19 @@ msgstr "Strauji pagriezieties pa labi uz „%1“."
 #, qt-format
 msgctxt "QObject|"
 msgid "Exit the roundabout into %2."
-msgstr "Apļveida krustojuma izbrauciet virzienā uz „%2“."
+msgstr "No apļveida krustojuma izbrauciet virzienā uz „%2“."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:448
 #, qt-format
 msgctxt "QObject|"
 msgid "Take the exit to the left onto %1."
-msgstr "Izbrauciet pa kreisi uz „%1“"
+msgstr "Izbrauciet pa kreisi uz „%1“."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:450
 #, qt-format
 msgctxt "QObject|"
 msgid "Take the exit to the right onto %1."
-msgstr "Izbrauciet pa labi uz „%1“"
+msgstr "Izbrauciet pa labi uz „%1“."
 
 #: src/lib/marble/routing/RoutingInputWidget.cpp:114
 #, qt-format
@@ -11721,12 +11724,12 @@ msgstr "%2, %3"
 #: src/lib/marble/routing/RoutingInputWidget.cpp:135
 msgctxt "QObject|"
 msgid "Address or search term..."
-msgstr "Adrese vai meklējamais teksts..."
+msgstr "Adrese vai meklējamais teksts…"
 
 #: src/lib/marble/routing/RoutingInputWidget.cpp:166
 msgctxt "QObject|"
 msgid "Remove via point"
-msgstr "Noņemt caur punktu"
+msgstr "Noņemt starppunktu"
 
 #: src/lib/marble/routing/RoutingInputWidget.cpp:183
 msgctxt "QObject|"
@@ -11741,7 +11744,7 @@ msgstr "Paš&reizējā atrašanās vieta"
 #: src/lib/marble/routing/RoutingInputWidget.cpp:189
 msgctxt "QObject|"
 msgid "From &Map..."
-msgstr "No &kartes..."
+msgstr "No &kartes…"
 
 #: src/lib/marble/routing/RoutingInputWidget.cpp:193
 msgctxt "QObject|"
@@ -11771,7 +11774,7 @@ msgstr "Noņemt šo galamē&rķi"
 #: src/lib/marble/routing/RoutingLayer.cpp:190
 msgctxt "QObject|"
 msgid "&Export Route..."
-msgstr "&Eksportēt maršrutu..."
+msgstr "&Eksportēt maršrutu…"
 
 #: src/lib/marble/routing/RoutingLayer.cpp:754
 msgctxt "Marble::RoutingLayer|"
@@ -11822,7 +11825,7 @@ msgstr "Rādīt vēlreiz"
 #: src/lib/marble/routing/RoutingProfileSettingsDialog.ui:14
 msgctxt "RoutingProfileSettingsDialog|"
 msgid "Configure Routing Profile"
-msgstr "Konfigurē maršruta profilu"
+msgstr "Konfigurēt maršruta profilu"
 
 #: src/lib/marble/routing/RoutingProfileSettingsDialog.ui:25
 msgctxt "RoutingProfileSettingsDialog|"
@@ -11832,12 +11835,12 @@ msgstr "Nosaukums:"
 #: src/lib/marble/routing/RoutingProfileSettingsDialog.ui:41
 msgctxt "RoutingProfileSettingsDialog|"
 msgid "Active Route Services"
-msgstr "Aktīvais maršruta meklēšanas pakalpojums"
+msgstr "Aktīvie maršrutēšanas pakalpojumi"
 
 #: src/lib/marble/routing/RoutingProfileSettingsDialog.ui:65
 msgctxt "RoutingProfileSettingsDialog|"
 msgid "Service Settings"
-msgstr "Servisa iestatījumi"
+msgstr "Pakalpojuma iestatījumi"
 
 #: src/lib/marble/routing/RoutingProfileSettingsDialog.ui:117
 msgctxt "RoutingProfileSettingsDialog|"
@@ -11922,7 +11925,7 @@ msgstr "Iegūt norādes"
 #: src/lib/marble/routing/RoutingWidget.cpp:190
 msgctxt "QObject|"
 msgid "Retrieve routing instructions for the selected destinations."
-msgstr "Izgūt maršruta norādes atlasītajiem galamērķiem"
+msgstr "Izgūt maršruta norādes atlasītajiem galamērķiem."
 
 #: src/lib/marble/routing/RoutingWidget.cpp:200
 msgctxt "QObject|"
@@ -11964,7 +11967,7 @@ msgstr "Pārvaldīt mākonī esošos maršrutus"
 #: src/lib/marble/routing/RoutingWidget.cpp:249
 msgctxt "QObject|"
 msgid "Add Via"
-msgstr "Pievienot caur"
+msgstr "Pievienot starppunktu"
 
 #: src/lib/marble/routing/RoutingWidget.cpp:254
 msgctxt "QObject|"
@@ -11985,7 +11988,7 @@ msgstr "Iestatījumi"
 #, qt-format
 msgctxt "Marble::RoutingWidget|"
 msgid "placemarks found: %1"
-msgstr "vietas atzīme ir atrasta: %1"
+msgstr "atrastās vietas atzīmes: %1"
 
 #: src/lib/marble/routing/RoutingWidget.cpp:446
 msgctxt "Marble::RoutingWidget|"
@@ -12026,7 +12029,7 @@ msgstr "KML datnes (*.kml)"
 #: src/lib/marble/routing/RoutingWidget.cpp:712
 msgctxt "Marble::RoutingWidget|"
 msgid "Uploading route..."
-msgstr "Eksportēt maršrutu..."
+msgstr "Augšupielādē maršrutu…"
 
 #: src/lib/marble/routing/RoutingWidget.ui:46
 msgctxt "RoutingWidget|"
@@ -12130,7 +12133,7 @@ msgstr "Audio atrašanās vieta"
 #: src/lib/marble/SoundCueEditWidget.cpp:67
 msgctxt "Marble::SoundCueEditWidget|"
 msgid "Select sound files..."
-msgstr "Atlasīt skaņas datnes..."
+msgstr "Atlasīt skaņas datnes…"
 
 #: src/lib/marble/SoundCueEditWidget.cpp:67
 msgctxt "Marble::SoundCueEditWidget|"
@@ -12140,7 +12143,7 @@ msgstr "Atbalstītās skaņas datnes (*.mp3 *.ogg *.wav)"
 #: src/lib/marble/SunControlWidget.ui:20
 msgctxt "SunControlWidget|"
 msgid "Sun Control"
-msgstr "Saules kontrole"
+msgstr "Saules vadība"
 
 #: src/lib/marble/SunControlWidget.ui:26
 msgctxt "SunControlWidget|"
@@ -12177,7 +12180,7 @@ msgid ""
 "<b>Lock</b> map view to <a href=\"https://en.wikipedia.org/wiki/"
 "Subsolar_point\">Subsolar Point</a>."
 msgstr ""
-"<b>Slēgt</b> kartes skatu uz <a href=\"https://en.wikipedia.org/wiki/"
+"<b>Piesaistīt</b> kartes skatu uz <a href=\"https://en.wikipedia.org/wiki/"
 "Subsolar_point\">zemsaules punktu</a>."
 
 #: src/lib/marble/SunControlWidget.ui:205
@@ -12207,11 +12210,11 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
-"weight:600;\">Uzmanību: kartes plānošana šobrīd ir izslēgta! </span></p>\n"
+"weight:600;\">Uzmanību: kartes pārbīdīšana šobrīd ir izslēgta! </span></p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\">Noņemiet opciju „Slēgt "
-"kartes skatu uz zemsaules punktu“, lai varētu atkal aplūkot dažāds vietas "
-"globusā.</p></body></html>"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Noņemiet opciju "
+"„Piesaistīt kartes skatu zemsaules punktam“, lai atkal varētu aplūkot citas "
+"vietas globusā.</p></body></html>"
 
 #: src/lib/marble/TileCreatorDialog.ui:20
 msgctxt "TileCreatorDialog|"
@@ -12238,8 +12241,8 @@ msgstr ""
 "indent:0; text-indent:0px;\"><span style=\" font-weight:600;\">Satelīta "
 "skats</span></p><p style=\" margin-top:0px; margin-bottom:0px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Zeme no "
-"Kosmosa. Kartes pamatā ir skaistās NASA fotogrāfijas „Nākamās paaudzes Zilā "
-"marmora bumbiņa“. Pateicība: NASA Zemes observatorija</p></body></html>"
+"Kosmosa. Kartes pamatā ir skaistās NASA fotogrāfijas „Blue Marble Next "
+"Generation“. Pateicība: NASA Zemes observatorija</p></body></html>"
 
 #: src/lib/marble/TileCreatorDialog.ui:517
 msgctxt "TileCreatorDialog|"
@@ -12253,7 +12256,7 @@ msgstr ""
 #: src/lib/marble/TileLevelRangeWidget.ui:29
 msgctxt "TileLevelRangeWidget|"
 msgid "Zoom"
-msgstr "Tuvināt"
+msgstr "Tālummaiņa"
 
 #: src/lib/marble/TileLevelRangeWidget.ui:37
 msgctxt "TileLevelRangeWidget|"
@@ -12278,7 +12281,7 @@ msgstr "Maksimālais flīžu līmenis"
 #: src/lib/marble/TimeControlWidget.ui:14
 msgctxt "TimeControlWidget|"
 msgid "Time Control"
-msgstr "Laika kontrole"
+msgstr "Laika vadība"
 
 #: src/lib/marble/TimeControlWidget.ui:20
 msgctxt "TimeControlWidget|"
@@ -12293,7 +12296,7 @@ msgstr "&Jauns datums un laiks:"
 #: src/lib/marble/TimeControlWidget.ui:36
 msgctxt "TimeControlWidget|"
 msgid "Refresh &interval:"
-msgstr "Pārlādes &intervāls:"
+msgstr "Atsvaidzināšanas &intervāls:"
 
 #: src/lib/marble/TimeControlWidget.ui:46
 msgctxt "TimeControlWidget|"
@@ -12325,7 +12328,9 @@ msgctxt "Marble::TourCaptureDialog|"
 msgid ""
 "Supported codecs are not found. (ffmpeg/avconv needs to be installed and in "
 "PATH.)"
-msgstr "Atbalstīti kodeki nav atrasti. (ceļā PATH jāinstalē „ffmpeg/avconv“.)"
+msgstr ""
+"Atbalstīti kodeki nav atrasti. („ffmpeg/avconv“ jābūt instalētam un "
+"pieejamam ceļā PATH.)"
 
 #: src/lib/marble/TourCaptureDialog.cpp:67
 msgctxt "Marble::TourCaptureDialog|"
@@ -12366,8 +12371,8 @@ msgid ""
 "Destination video file is not set. I don't know where to save recorded "
 "video. Please, specify one."
 msgstr ""
-"Nav norādīts video datnes galamērķis. Programma nezina, kur datni saglabāt, "
-"tāpēc norādiet mapi."
+"Nav norādīta video datnes atrašanās vieta. Programma nezina, kur saglabāt "
+"ierakstīto video. Norādiet to."
 
 #: src/lib/marble/TourCaptureDialog.cpp:138
 msgctxt "Marble::TourCaptureDialog|"
@@ -12382,12 +12387,12 @@ msgstr "Video eksports ir pabeigts."
 #: src/lib/marble/TourCaptureDialog.ui:20
 msgctxt "TourCaptureDialog|"
 msgid "Movie Recording"
-msgstr "Videoceliņa ierakstīšana"
+msgstr "Video ierakstīšana"
 
 #: src/lib/marble/TourCaptureDialog.ui:65
 msgctxt "TourCaptureDialog|"
 msgid "Destination video"
-msgstr "Mērķa video"
+msgstr "Galamērķa video"
 
 #: src/lib/marble/TourCaptureDialog.ui:81
 msgctxt "TourCaptureDialog|"
@@ -12422,7 +12427,7 @@ msgstr "Pauzēt"
 #: src/lib/marble/TourItemDelegate.cpp:93
 msgctxt "Marble::TourItemDelegate|"
 msgid "Play the tour"
-msgstr "Iet tūrē"
+msgstr "Atskaņot tūri"
 
 #: src/lib/marble/TourItemDelegate.cpp:95
 msgctxt "Marble::TourItemDelegate|"
@@ -12541,14 +12546,15 @@ msgstr "Saglabāt tūri kā"
 #: src/lib/marble/TourWidget.cpp:880
 msgctxt "QObject|"
 msgid "Discard Changes"
-msgstr "Izmest izmaiņas"
+msgstr "Atmest izmaiņas"
 
 #: src/lib/marble/TourWidget.cpp:881
 msgctxt "QObject|"
 msgid ""
 "Are you sure want to discard all unsaved changes and close current document?"
 msgstr ""
-"Vai tiešām vēlaties izmest nesaglabātās izmaiņas un aizvērt šo dokumentu?"
+"Vai tiešām vēlaties atmest visas nesaglabātās izmaiņas un aizvērt šo "
+"dokumentu?"
 
 #: src/lib/marble/TourWidget.ui:14
 msgctxt "TourWidget|"
@@ -12608,7 +12614,7 @@ msgstr "Atskaņot"
 #: src/lib/marble/TourWidget.ui:171
 msgctxt "TourWidget|"
 msgid "Begins touring"
-msgstr "Sākt tūri"
+msgstr "Sāk tūri"
 
 #: src/lib/marble/TourWidget.ui:180
 msgctxt "TourWidget|"
@@ -12618,7 +12624,7 @@ msgstr "Apturēt"
 #: src/lib/marble/TourWidget.ui:183
 msgctxt "TourWidget|"
 msgid "Stops touring (playing again will start tour from the start)"
-msgstr "Aptur tūri (atskaņošana no sākuma sāks tūri no sākuma)"
+msgstr "Aptur tūri (atkārtota atskaņošana sāks tūri no sākuma)"
 
 #: src/lib/marble/TourWidget.ui:192
 msgctxt "TourWidget|"
@@ -12628,7 +12634,7 @@ msgstr "Ierakstīt tūri"
 #: src/lib/marble/TourWidget.ui:195
 msgctxt "TourWidget|"
 msgid "Converts the loaded tour into a movie"
-msgstr "Pārveido ielādēto tūri par videoceliņu"
+msgstr "Pārveido ielādēto tūri par video"
 
 #: src/lib/marble/WaitEditWidget.cpp:36
 msgctxt "Marble::WaitEditWidget|"
@@ -12653,7 +12659,7 @@ msgstr "FlightGear"
 #: src/plugins/positionprovider/flightgear/FlightGearPositionProviderPlugin.cpp:47
 msgctxt "Marble::FlightGearPositionProviderPlugin|"
 msgid "Reports the position of running flightgear application."
-msgstr "Ziņo par palaišanas vietu „FlightGear“ simulatoram."
+msgstr "Ziņo par palaistā „FlightGear“ simulatora novietojumu."
 
 #: src/plugins/positionprovider/geoclue/GeoCluePositionProviderPlugin.cpp:14
 msgctxt "Marble::GeoCluePositionProviderPlugin|"
@@ -12673,7 +12679,7 @@ msgstr "Ziņo par atrašanās vietu, izmantojot „GeoClue Location Framework“
 #: src/plugins/positionprovider/gpsd/GpsdConnection.cpp:66
 msgctxt "Marble::GpsdConnection|"
 msgid "Internal gpsd error (cannot get service entry)"
-msgstr "Iekšēja GPSD kļūda (neizdevās saņemt servisa ierakstu)"
+msgstr "Iekšēja GPSD kļūda (neizdevās saņemt pakalpojuma ierakstu)"
 
 #: src/plugins/positionprovider/gpsd/GpsdConnection.cpp:69
 msgctxt "Marble::GpsdConnection|"
@@ -12718,7 +12724,7 @@ msgstr "GPSD"
 #: src/plugins/positionprovider/gpsd/GpsdPositionProviderPlugin.cpp:40
 msgctxt "Marble::GpsdPositionProviderPlugin|"
 msgid "Reports the position of a GPS device."
-msgstr "Ziņo par GPS ierīces atrašanās vietu"
+msgstr "Ziņo par GPS ierīces atrašanās vietu."
 
 #: src/plugins/positionprovider/qtpositioning/QtPositioningPositionProviderPlugin.cpp:48
 msgctxt "Marble::QtPositioningPositionProviderPlugin|"
@@ -12850,7 +12856,7 @@ msgid ""
 "Cannot merge the selected nodes. Most probably this would make the polygon's "
 "outer boundary not contain all its inner boundary nodes."
 msgstr ""
-"Nevar apvienot atlasītos mezglus. Tas vizdrīzāk liktu poligona ārējai "
+"Nevar apvienot atlasītos mezglus. Visdrīzāk tas liktu poligona ārējai "
 "robežai nesaturēt visas tā iekšējo robežu mezglus."
 
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:862
@@ -12912,7 +12918,7 @@ msgstr "Lejupielādēt „OpenStreetMap“ datus"
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:901
 msgctxt "Marble::AnnotatePlugin|"
 msgid "Download OpenStreetMap data of the visible region"
-msgstr "Lejupielādēt „OpenStreetMap“ datus ar redzamo reģionu"
+msgstr "Lejupielādēt redzamā reģiona „OpenStreetMap“ datus"
 
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:980
 msgctxt "Marble::AnnotatePlugin|"
@@ -13037,7 +13043,7 @@ msgstr ""
 #: src/plugins/render/annotate/DownloadOsmDialog.ui:14
 msgctxt "DownloadOsmDialog|"
 msgid "Dialog"
-msgstr "Lodziņš"
+msgstr "Dialoglodziņš"
 
 #: src/plugins/render/annotate/EditGroundOverlayDialog.cpp:99
 msgctxt "Marble::EditGroundOverlayDialog|"
@@ -13057,7 +13063,7 @@ msgstr "Attēls nav norādīts"
 #: src/plugins/render/annotate/EditGroundOverlayDialog.cpp:101
 msgctxt "Marble::EditGroundOverlayDialog|"
 msgid "Please specify an image file."
-msgstr "Norādiet attēla datni"
+msgstr "Norādiet attēla datni."
 
 #: src/plugins/render/annotate/EditGroundOverlayDialog.cpp:103
 msgctxt "Marble::EditGroundOverlayDialog|"
@@ -13067,7 +13073,7 @@ msgstr "Nederīgs attēla ceļš"
 #: src/plugins/render/annotate/EditGroundOverlayDialog.cpp:103
 msgctxt "Marble::EditGroundOverlayDialog|"
 msgid "Please specify a valid path for the image file."
-msgstr "Norādiet specifisku derīgu ceļu attēla datnei."
+msgstr "Norādiet derīgu attēla datnes ceļu."
 
 #: src/plugins/render/annotate/EditGroundOverlayDialog.ui:14
 msgctxt "UiEditGroundOverlayDialog|"
@@ -13132,7 +13138,7 @@ msgstr "Nav norādīts nosaukums"
 #: src/plugins/render/annotate/EditPolygonDialog.cpp:271
 msgctxt "Marble::EditPolygonDialog|"
 msgid "Please specify a name for this polygon."
-msgstr "Norādiet nosaukumu šim poligonam"
+msgstr "Norādiet nosaukumu šim poligonam."
 
 #: src/plugins/render/annotate/EditPolygonDialog.cpp:276
 msgctxt "Marble::EditPolygonDialog|"
@@ -13167,7 +13173,7 @@ msgstr "Stils, krāsa"
 #: src/plugins/render/annotate/EditPolygonDialog.ui:61
 msgctxt "UiEditPolygonDialog|"
 msgid "Lines"
-msgstr "Rindas"
+msgstr "Līnijas"
 
 #: src/plugins/render/annotate/EditPolygonDialog.ui:67
 #: src/plugins/render/annotate/EditPolygonDialog.ui:163
@@ -13233,7 +13239,7 @@ msgstr "Nav norādīts pietiekams mezglu skaits."
 #: src/plugins/render/annotate/EditPolylineDialog.cpp:267
 msgctxt "Marble::EditPolylineDialog|"
 msgid "Please specify at least 2 nodes for the path by clicking on the map."
-msgstr "Norādiet vismaz divus mezglus, klikšķinot kartē."
+msgstr "Norādiet ceļam vismaz divus mezglus, klikšķinot kartē."
 
 #: src/plugins/render/annotate/EditPolylineDialog.ui:14
 msgctxt "UiEditPolylineDialog|"
@@ -13258,7 +13264,7 @@ msgstr "Stils, krāsa"
 #: src/plugins/render/annotate/EditPolylineDialog.ui:61
 msgctxt "UiEditPolylineDialog|"
 msgid "Lines"
-msgstr "Rindas"
+msgstr "Līnijas"
 
 #: src/plugins/render/annotate/EditPolylineDialog.ui:67
 msgctxt "UiEditPolylineDialog|"
@@ -13303,12 +13309,12 @@ msgstr "APRS spraudnis"
 #: src/plugins/render/aprs/AprsConfigWidget.ui:24
 msgctxt "AprsConfigWidget|"
 msgid "Display"
-msgstr "Rādīt"
+msgstr "Attēlojums"
 
 #: src/plugins/render/aprs/AprsConfigWidget.ui:38
 msgctxt "AprsConfigWidget|"
 msgid "Fade data older than (minutes)"
-msgstr "Likt izgaist datiem, kas ir vecāki par (minūtēs)"
+msgstr "Likt izgaist datiem, kas ir vecāki par (minūtes)"
 
 #: src/plugins/render/aprs/AprsConfigWidget.ui:45
 #: src/plugins/render/aprs/AprsConfigWidget.ui:69
@@ -13319,7 +13325,7 @@ msgstr "10"
 #: src/plugins/render/aprs/AprsConfigWidget.ui:62
 msgctxt "AprsConfigWidget|"
 msgid "Do not show data older than (minutes)"
-msgstr "Nerādīt datus, kas ir vecāki par (minūtēm)"
+msgstr "Nerādīt datus, kas ir vecāki par (minūtes)"
 
 #: src/plugins/render/aprs/AprsConfigWidget.ui:79
 msgctxt "AprsConfigWidget|"
@@ -13364,7 +13370,7 @@ msgstr "10253"
 #: src/plugins/render/aprs/AprsConfigWidget.ui:155
 msgctxt "AprsConfigWidget|"
 msgid "Dump TCP/IP records to the debug stream"
-msgstr "Izmest TCP/IP ierakstus atkļūdošanas plūsmā"
+msgstr "Izvadīt TCP/IP ierakstus atkļūdošanas plūsmā"
 
 #: src/plugins/render/aprs/AprsConfigWidget.ui:166
 msgctxt "AprsConfigWidget|"
@@ -13399,7 +13405,7 @@ msgstr "/dev/ttyUSB0"
 #: src/plugins/render/aprs/AprsConfigWidget.ui:218
 msgctxt "AprsConfigWidget|"
 msgid "Dump TTY records to the debug stream"
-msgstr "Izmest TTY ierakstus atkļūdošanas plūsmā"
+msgstr "Izvadīt TTY ierakstus atkļūdošanas plūsmā"
 
 #: src/plugins/render/aprs/AprsConfigWidget.ui:229
 #: src/plugins/render/aprs/AprsConfigWidget.ui:235
@@ -13411,17 +13417,17 @@ msgstr "Datne"
 #: src/plugins/render/aprs/AprsConfigWidget.ui:241
 msgctxt "AprsConfigWidget|"
 msgid "Should information be gathered from a file?"
-msgstr "Vai informācija ir saglabājama datnē?"
+msgstr "Vai informāciju iegūt no datnes?"
 
 #: src/plugins/render/aprs/AprsConfigWidget.ui:244
 msgctxt "AprsConfigWidget|"
 msgid "Collect data from a file"
-msgstr "Saglabāt datus no datnes"
+msgstr "Iegūt datus no datnes"
 
 #: src/plugins/render/aprs/AprsConfigWidget.ui:275
 msgctxt "AprsConfigWidget|"
 msgid "Dump file records to the debug stream"
-msgstr "Izmest datnes ierakstus atkļūdošanas plūsmā"
+msgstr "Izvadīt datnes ierakstus atkļūdošanas plūsmā"
 
 #: src/plugins/render/aprs/AprsPlugin.cpp:116
 msgctxt "Marble::AprsPlugin|"
@@ -13500,7 +13506,7 @@ msgstr "&Kompass"
 #: src/plugins/render/compass/CompassFloatItem.cpp:77
 msgctxt "Marble::CompassFloatItem|"
 msgid "This is a float item that provides a compass."
-msgstr "Šis ir peldošs elements, kas parāda kompasu."
+msgstr "Šis ir peldošs vienums, kas parāda kompasu."
 
 #: src/plugins/render/compass/CompassFloatItem.cpp:137
 msgctxt "Marble::CompassFloatItem|"
@@ -13525,7 +13531,7 @@ msgstr "Motīvs"
 #: src/plugins/render/crosshairs/CrosshairsConfigWidget.ui:43
 msgctxt "CrosshairsConfigWidget|"
 msgid "Default"
-msgstr "Noklusējums"
+msgstr "Noklusējuma"
 
 #: src/plugins/render/crosshairs/CrosshairsConfigWidget.ui:52
 msgctxt "CrosshairsConfigWidget|"
@@ -13550,12 +13556,12 @@ msgstr "Vācu"
 #: src/plugins/render/crosshairs/CrosshairsPlugin.cpp:71
 msgctxt "Marble::CrosshairsPlugin|"
 msgid "Crosshairs"
-msgstr "Krusti"
+msgstr "Krustiņš"
 
 #: src/plugins/render/crosshairs/CrosshairsPlugin.cpp:76
 msgctxt "Marble::CrosshairsPlugin|"
 msgid "Cross&hairs"
-msgstr "Krus&ti"
+msgstr "Krus&tiņš"
 
 #: src/plugins/render/crosshairs/CrosshairsPlugin.cpp:91
 msgctxt "Marble::CrosshairsPlugin|"
@@ -13570,7 +13576,7 @@ msgstr "Konfigurēt zemestrīču spraudni"
 #: src/plugins/render/earthquake/EarthquakeConfigWidget.ui:20
 msgctxt "EarthquakeConfigWidget|"
 msgid "Filter"
-msgstr "Filtrēt"
+msgstr "Filtrs"
 
 #: src/plugins/render/earthquake/EarthquakeConfigWidget.ui:29
 msgctxt "EarthquakeConfigWidget|"
@@ -13635,7 +13641,7 @@ msgstr "&Zemestrīces"
 #: src/plugins/render/earthquake/EarthquakePlugin.cpp:75
 msgctxt "Marble::EarthquakePlugin|"
 msgid "Shows earthquakes on the map."
-msgstr "Kartē parāda zemestrīces"
+msgstr "Kartē parāda zemestrīces."
 
 #: src/plugins/render/eclipses/EclipsesBrowserDialog.ui:14
 msgctxt "EclipsesBrowserDialog|"
@@ -13685,7 +13691,7 @@ msgstr "Ieslēgt &Mēness aptumsumus"
 #: src/plugins/render/eclipses/EclipsesConfigDialog.ui:55
 msgctxt "EclipsesConfigDialog|"
 msgid "Show Eclipse Control &Widget"
-msgstr "Rādīt aptumsumu kontroles &logdaļu"
+msgstr "Rādīt aptumsumu vadības &logrīku"
 
 #: src/plugins/render/eclipses/EclipsesConfigDialog.ui:65
 msgctxt "EclipsesConfigDialog|"
@@ -13700,7 +13706,7 @@ msgstr "&Ziemeļu pusēna"
 #: src/plugins/render/eclipses/EclipsesConfigDialog.ui:84
 msgctxt "EclipsesConfigDialog|"
 msgid "&Umbra"
-msgstr "Ē&na"
+msgstr "Pilnē&na"
 
 #: src/plugins/render/eclipses/EclipsesConfigDialog.ui:94
 msgctxt "EclipsesConfigDialog|"
@@ -13740,7 +13746,7 @@ msgstr "&Atgādinājums"
 #: src/plugins/render/eclipses/EclipsesConfigDialog.ui:177
 msgctxt "EclipsesConfigDialog|"
 msgid "Remind about eclipse events"
-msgstr "Atgādinājums par aptumsumiem"
+msgstr "Atgādināt par aptumsumiem"
 
 #: src/plugins/render/eclipses/EclipsesItem.cpp:78
 msgctxt "Marble::EclipsesItem|"
@@ -13765,12 +13771,12 @@ msgstr "Saules, daļējs"
 #: src/plugins/render/eclipses/EclipsesItem.cpp:86
 msgctxt "Marble::EclipsesItem|"
 msgid "Sun, non-central, Annular"
-msgstr "Saules, ne centrāls un gredzenveida"
+msgstr "Saules, necentrāls, gredzenveida"
 
 #: src/plugins/render/eclipses/EclipsesItem.cpp:88
 msgctxt "Marble::EclipsesItem|"
 msgid "Sun, non-central, Total"
-msgstr "Saules, ne centrāls un pilns"
+msgstr "Saules, necentrāls, pilns"
 
 #: src/plugins/render/eclipses/EclipsesItem.cpp:90
 msgctxt "Marble::EclipsesItem|"
@@ -13825,7 +13831,7 @@ msgstr "Šis spraudnis vizualizē saules aptumsumus."
 #: src/plugins/render/eclipses/EclipsesPlugin.cpp:215
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Browse Ecli&pses..."
-msgstr "Pār&lūkot aptumsumus..."
+msgstr "Pār&lūkot aptumsumus…"
 
 #: src/plugins/render/eclipses/EclipsesPlugin.cpp:363
 msgctxt "Marble::EclipsesPlugin|"
@@ -13836,7 +13842,7 @@ msgstr "Aptumsuma maksimums"
 #, qt-format
 msgctxt "Marble::EclipsesPlugin|"
 msgid "Eclipses in %1"
-msgstr "Aptumsumi pēc %1"
+msgstr "Aptumsumi %1. gadā"
 
 #: src/plugins/render/eclipses/EclipsesReminderDialog.ui:14
 msgctxt "EclipsesReminderDialog|"
@@ -13853,8 +13859,8 @@ msgid ""
 msgstr ""
 "<html><head/><body><p>„Marble“ konstatēja, ka tuvākajā laikā notiks šie "
 "<span style=\" font-weight:600;\">aptumsumi</span>. Ja vēlaties iegūt vairāk "
-"informācijas par noteiktu notikumu, atlasi to un spied „Labi“.</p></body></"
-"html>"
+"informācijas par noteiktu notikumu, atlasiet to un spiediet „Labi“.</p></"
+"body></html>"
 
 #: src/plugins/render/eclipses/EclipsesReminderDialog.ui:33
 msgctxt "EclipsesReminderDialog|"
@@ -13864,7 +13870,7 @@ msgstr "Vairāk man neatgādināt par aptumsumiem"
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileConfigWidget.ui:14
 msgctxt "ElevationProfileConfigWidget|"
 msgid "Configure Elevation Profile Plugin"
-msgstr "Konfigurēt paaugstinājuma profila spraudni"
+msgstr "Konfigurēt augstuma profila spraudni"
 
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileConfigWidget.ui:20
 msgctxt "ElevationProfileConfigWidget|"
@@ -13874,7 +13880,7 @@ msgstr "Tuvināt līdz skatlaukam"
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileContextMenu.cpp:29
 msgctxt "Marble::ElevationProfileContextMenu|"
 msgid "&Configure..."
-msgstr "&Konfigurēt..."
+msgstr "&Konfigurēt…"
 
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileContextMenu.cpp:35
 msgctxt "Marble::ElevationProfileContextMenu|"
@@ -13911,7 +13917,7 @@ msgstr "A&ugstuma profils"
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileFloatItem.cpp:115
 msgctxt "Marble::ElevationProfileFloatItem|"
 msgid "A float item that shows the elevation profile of the current route."
-msgstr "Šis peldošs elements, kas parāda pašreizējā maršruta augstuma profilu."
+msgstr "Peldošs vienums, kas parāda pašreizējā maršruta augstuma profilu."
 
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileFloatItem.cpp:191
 msgctxt "Marble::ElevationProfileFloatItem|"
@@ -13926,8 +13932,8 @@ msgid ""
 "Not enough points in the current viewport.\n"
 "Try to disable 'Zoom to viewport'."
 msgstr ""
-"Pašreizējā skatlaukumā nav pietiekams daudzums punktu.\n"
-"Mēģiniet izslēgt „Tuvināt līdz skatlaukumam“."
+"Pašreizējā skatlaukā nav pietiekami daudz punktu.\n"
+"Mēģiniet izslēgt „Tuvināt līdz skatlaukam“."
 
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileFloatItem.cpp:281
 #, qt-format
@@ -14004,7 +14010,7 @@ msgstr "Saraksts ar atvērtajām datnēm"
 #: src/plugins/render/fileview/FileViewFloatItem.cpp:201
 msgctxt "Marble::FileViewFloatItem|"
 msgid "Open file..."
-msgstr "Atvērt datni..."
+msgstr "Atvērt datni…"
 
 #: src/plugins/render/fileview/FileViewFloatItem.cpp:202
 msgctxt "Marble::FileViewFloatItem|"
@@ -14053,7 +14059,7 @@ msgstr "&GpsInfo"
 #: src/plugins/render/gpsinfo/GpsInfo.cpp:61
 msgctxt "Marble::GpsInfo|"
 msgid "This is a float item that provides Gps Information."
-msgstr "Šis ir peldošs elements, kas parāda GPS informāciju."
+msgstr "Šis ir peldošs vienums, kas parāda GPS informāciju."
 
 #: src/plugins/render/gpsinfo/GpsInfo.cpp:115
 msgctxt "Marble::GpsInfo|"
@@ -14118,12 +14124,12 @@ msgstr "&Krāsas"
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:444
 msgctxt "GraticuleConfigWidget|"
 msgid "&Grid:"
-msgstr "&Režģis"
+msgstr "&Režģis:"
 
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:497
 msgctxt "GraticuleConfigWidget|"
 msgid "Color of the coordinate grid."
-msgstr "Koordinātu tīkla krāsa"
+msgstr "Koordinātu tīkla krāsa."
 
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:922
 msgctxt "GraticuleConfigWidget|"
@@ -14158,7 +14164,7 @@ msgstr "&Nosauktās etiķetes"
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:1408
 msgctxt "GraticuleConfigWidget|"
 msgid "Show Labels for Prime meridian, Equator, Tropics."
-msgstr "Rādīt etiķetes nulles meridiānam, ekvatora un tropu joslai."
+msgstr "Rādīt etiķetes nulles meridiānam, ekvatoram un tropu joslai."
 
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:1415
 msgctxt "GraticuleConfigWidget|"
@@ -14193,7 +14199,7 @@ msgstr "Izvēlieties koordinātu tīkla krāsu."
 #: src/plugins/render/graticule/GraticulePlugin.cpp:211
 msgctxt "Marble::GraticulePlugin|"
 msgid "Please choose the color for the tropic circles."
-msgstr "Izvēlieties tropu apļu krāsu"
+msgstr "Izvēlieties tropu apļu krāsu."
 
 #: src/plugins/render/graticule/GraticulePlugin.cpp:222
 msgctxt "Marble::GraticulePlugin|"
@@ -14248,7 +14254,7 @@ msgstr "&Licence"
 #: src/plugins/render/license/License.cpp:112
 msgctxt "Marble::License|"
 msgid "This is a float item that provides copyright information."
-msgstr "Šis ir peldošs elements, kas parāda autortiesību informāciju."
+msgstr "Šis ir peldošs vienums, kas parāda autortiesību informāciju."
 
 #: src/plugins/render/license/License.cpp:229
 msgctxt "Marble::License|"
@@ -14263,12 +14269,12 @@ msgstr "&Rādīt informāciju"
 #: src/plugins/render/mapscale/MapScaleConfigWidget.ui:14
 msgctxt "MapScaleConfigWidget|"
 msgid "Configure Scale Bar Plugin"
-msgstr "Konfigurēt mērogošanas joslas spraudni"
+msgstr "Konfigurēt mēroga joslas spraudni"
 
 #: src/plugins/render/mapscale/MapScaleConfigWidget.ui:20
 msgctxt "MapScaleConfigWidget|"
 msgid "Show Ratio Scale"
-msgstr "Rādīt attiecību mērogošanu"
+msgstr "Rādīt skaitlisko mērogu"
 
 #: src/plugins/render/mapscale/MapScaleConfigWidget.ui:30
 msgctxt "MapScaleConfigWidget|"
@@ -14283,17 +14289,17 @@ msgstr "Minimizēt"
 #: src/plugins/render/mapscale/MapScaleFloatItem.cpp:65
 msgctxt "Marble::MapScaleFloatItem|"
 msgid "Scale Bar"
-msgstr "Mērogošanas josla"
+msgstr "Mēroga josla"
 
 #: src/plugins/render/mapscale/MapScaleFloatItem.cpp:70
 msgctxt "Marble::MapScaleFloatItem|"
 msgid "&Scale Bar"
-msgstr "&Mērogošanas josla"
+msgstr "&Mēroga josla"
 
 #: src/plugins/render/mapscale/MapScaleFloatItem.cpp:85
 msgctxt "Marble::MapScaleFloatItem|"
 msgid "This is a float item that provides a map scale."
-msgstr "Šis ir peldošs elements, kas parāda kartes mērogu."
+msgstr "Šis ir peldošs vienums, kas parāda kartes mērogu."
 
 #: src/plugins/render/mapscale/MapScaleFloatItem.cpp:95
 msgctxt "Marble::MapScaleFloatItem|"
@@ -14324,12 +14330,12 @@ msgstr "nm"
 #: src/plugins/render/mapscale/MapScaleFloatItem.cpp:349
 msgctxt "Marble::MapScaleFloatItem|"
 msgid "&Configure..."
-msgstr "&Konfigurēt..."
+msgstr "&Konfigurēt…"
 
 #: src/plugins/render/mapscale/MapScaleFloatItem.cpp:355
 msgctxt "Marble::MapScaleFloatItem|"
 msgid "&Ratio Scale"
-msgstr "&Attiecības mērogošana"
+msgstr "&Skaitliskais mērogs"
 
 #: src/plugins/render/measure/MeasureConfigDialog.ui:14
 msgctxt "MeasureConfigDialog|"
@@ -14397,7 +14403,7 @@ msgstr "Rādiuss"
 #: src/plugins/render/measure/MeasureConfigDialog.ui:152
 msgctxt "MeasureConfigDialog|"
 msgid "Circumference"
-msgstr "Riņķa līnija"
+msgstr "Apkārtmērs"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:86
 msgctxt "Marble::MeasureToolPlugin|"
@@ -14432,7 +14438,7 @@ msgid ""
 "Circumference:\n"
 "%1"
 msgstr ""
-"Riņķa līnija:\n"
+"Apkārtmērs:\n"
 "%1"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:497
@@ -14448,12 +14454,12 @@ msgstr ""
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:554
 msgctxt "Marble::MeasureToolPlugin|"
 msgid "Polygon Ruler"
-msgstr "Poligona lineārs"
+msgstr "Poligona lineāls"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:556
 msgctxt "Marble::MeasureToolPlugin|"
 msgid "Circle Ruler"
-msgstr "Riņķa lineāls"
+msgstr "Apļa lineāls"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:559
 #, qt-format
@@ -14484,7 +14490,7 @@ msgstr "Rādiuss: %1<br/>\n"
 #, qt-format
 msgctxt "Marble::MeasureToolPlugin|"
 msgid "Circumference: %1<br/>\n"
-msgstr "Riņķa līnija: %1<br/>\n"
+msgstr "Apkārtmērs: %1<br/>\n"
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:617
 msgctxt "Marble::MeasureToolPlugin|"
@@ -14499,7 +14505,7 @@ msgstr "Noņemt &pēdējā mērījuma punktu"
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:620
 msgctxt "Marble::MeasureToolPlugin|"
 msgid "&Remove Measure Points"
-msgstr "&Noņemt mērījuma punktu"
+msgstr "&Noņemt mērījuma punktus"
 
 #: src/plugins/render/navigation/navigation.ui:14
 msgctxt "Navigation|"
@@ -14519,7 +14525,7 @@ msgstr "&Navigācija"
 #: src/plugins/render/navigation/NavigationFloatItem.cpp:80
 msgctxt "Marble::NavigationFloatItem|"
 msgid "A mouse control to zoom and move the map"
-msgstr "Peles kontrole kartes tuvināšanai un kustināšanai"
+msgstr "Peles vadīkla kartes tuvināšanai un pārvietošanai"
 
 #: src/plugins/render/navigation/NavigationFloatItem.cpp:233
 msgctxt "Marble::NavigationFloatItem|"
@@ -14549,17 +14555,17 @@ msgstr "Parādīt „OpenStreetMap“ kartētāja piezīmes."
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:14
 msgctxt "OpenCachingCacheDialog|"
 msgid "Dialog"
-msgstr "Lodziņš"
+msgstr "Dialoglodziņš"
 
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:24
 msgctxt "OpenCachingCacheDialog|"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:36
 msgctxt "OpenCachingCacheDialog|"
 msgid "Cache name:"
-msgstr "Kešatmiņas nosaukums:"
+msgstr "Slēpņa nosaukums:"
 
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:56
 msgctxt "OpenCachingCacheDialog|"
@@ -14644,12 +14650,12 @@ msgstr "Nākamais"
 #: src/plugins/render/opencaching/OpenCachingConfigWidget.ui:14
 msgctxt "OpenCachingConfigWidget|"
 msgid "Dialog"
-msgstr "Lodziņš"
+msgstr "Dialoglodziņš"
 
 #: src/plugins/render/opencaching/OpenCachingConfigWidget.ui:20
 msgctxt "OpenCachingConfigWidget|"
 msgid "Filter"
-msgstr "Filtrēt"
+msgstr "Filtrs"
 
 #: src/plugins/render/opencaching/OpenCachingConfigWidget.ui:26
 msgctxt "OpenCachingConfigWidget|"
@@ -14689,7 +14695,7 @@ msgstr "Beigas:"
 #: src/plugins/render/opencaching/OpenCachingItem.cpp:173
 msgctxt "Marble::OpenCachingItem|"
 msgid "<tr><td align=\"right\">Cache name</td>"
-msgstr "<tr><td align=\"right\">Kešatmiņas nosaukums</td>"
+msgstr "<tr><td align=\"right\">Slēpņa nosaukums</td>"
 
 #: src/plugins/render/opencaching/OpenCachingItem.cpp:174
 msgctxt "Marble::OpenCachingItem|"
@@ -14699,7 +14705,7 @@ msgstr "<tr><td align=\"right\">Lietotājvārds</td><td>"
 #: src/plugins/render/opencaching/OpenCachingItem.cpp:177
 msgctxt "Marble::OpenCachingItem|"
 msgid "<tr><td align=\"right\">Date hidden</td><td>"
-msgstr "<tr><td align=\"right\">Datums ir paslēpts</td><td>"
+msgstr "<tr><td align=\"right\">Paslēpšanas datums</td><td>"
 
 #: src/plugins/render/opencaching/OpenCachingItem.cpp:179
 msgctxt "Marble::OpenCachingItem|"
@@ -14714,7 +14720,7 @@ msgstr "<tr><td align=\"right\">Izmērs</td><td>"
 #: src/plugins/render/opencaching/OpenCachingPlugin.cpp:23
 msgctxt "Marble::OpenCachingPlugin|"
 msgid "Cache positions by opencaching.de."
-msgstr "„opencaching.de“ kešatmiņas novietojumi."
+msgstr "„opencaching.de“ slēpņu atrašanās vietas."
 
 #: src/plugins/render/opencaching/OpenCachingPlugin.cpp:46
 msgctxt "Marble::OpenCachingPlugin|"
@@ -14729,7 +14735,7 @@ msgstr "&OpenCaching"
 #: src/plugins/render/opencaching/OpenCachingPlugin.cpp:56
 msgctxt "Marble::OpenCachingPlugin|"
 msgid "Shows caches from OpenCaching.de on the screen."
-msgstr "Ekrānā parāda kešatmiņu no „OpenCaching.de“."
+msgstr "Ekrānā parāda „OpenCaching.de“ slēpņus."
 
 #: src/plugins/render/opendesktop/OpenDesktopConfigWidget.ui:14
 msgctxt "OpenDesktopConfigWidget|"
@@ -14739,12 +14745,12 @@ msgstr "„OpenDesktop“ spraudņa konfigurācija"
 #: src/plugins/render/opendesktop/OpenDesktopConfigWidget.ui:22
 msgctxt "OpenDesktopConfigWidget|"
 msgid "Number of displayed items on the screen:"
-msgstr "Parādāmo elementu skaits ekrānā:"
+msgstr "Ekrānā parādāmo vienumu skaits:"
 
 #: src/plugins/render/opendesktop/OpenDesktopPlugin.cpp:46
 msgctxt "Marble::OpenDesktopPlugin|"
 msgid "OpenDesktop Items"
-msgstr "„OpenDesktop“ vienības"
+msgstr "„OpenDesktop“ vienumi"
 
 #: src/plugins/render/opendesktop/OpenDesktopPlugin.cpp:51
 msgctxt "Marble::OpenDesktopPlugin|"
@@ -14772,7 +14778,7 @@ msgstr "&Pārskata karte"
 #: src/plugins/render/overviewmap/OverviewMap.cpp:91
 msgctxt "Marble::OverviewMap|"
 msgid "This is a float item that provides an overview map."
-msgstr "Šis ir peldošs elements, kas parāda pārskata karti."
+msgstr "Šis ir peldošs vienums, kas parāda pārskata karti."
 
 #: src/plugins/render/overviewmap/OverviewMap.cpp:453
 msgctxt "Marble::OverviewMap|"
@@ -14782,7 +14788,7 @@ msgstr "Izvēlēties pārskata karti"
 #: src/plugins/render/overviewmap/OverviewMap.cpp:482
 msgctxt "Marble::OverviewMap|"
 msgid "Please choose the color for the position indicator"
-msgstr "Izvēlieties krāsu atrašanās vietas indikatoram"
+msgstr "Izvēlieties atrašanās vietas indikatora krāsu."
 
 #: src/plugins/render/overviewmap/OverviewMapConfigWidget.ui:14
 msgctxt "OverviewMapConfigWidget|"
@@ -14797,12 +14803,12 @@ msgstr "&Kartes attēls"
 #: src/plugins/render/overviewmap/OverviewMapConfigWidget.ui:28
 msgctxt "OverviewMapConfigWidget|"
 msgid "&Planet:"
-msgstr "&Planēta"
+msgstr "&Planēta:"
 
 #: src/plugins/render/overviewmap/OverviewMapConfigWidget.ui:71
 msgctxt "OverviewMapConfigWidget|"
 msgid "&Size:"
-msgstr "&Izmērs"
+msgstr "&Izmērs:"
 
 #: src/plugins/render/overviewmap/OverviewMapConfigWidget.ui:97
 msgctxt "OverviewMapConfigWidget|"
@@ -15006,7 +15012,7 @@ msgstr "K&rāsas"
 #: src/plugins/render/positionmarker/PositionMarkerConfigWidget.ui:169
 msgctxt "PositionMarkerConfigWidget|"
 msgid "&Accuracy:"
-msgstr "&Precizitāte"
+msgstr "&Precizitāte:"
 
 #: src/plugins/render/positionmarker/PositionMarkerConfigWidget.ui:191
 msgctxt "PositionMarkerConfigWidget|"
@@ -15021,7 +15027,7 @@ msgstr "Ceļš:"
 #: src/plugins/render/positionmarker/PositionMarkerConfigWidget.ui:220
 msgctxt "PositionMarkerConfigWidget|"
 msgid "Color of the position marker's trail."
-msgstr "Atrašanās vietas marķiera ceļa krāsa"
+msgstr "Atrašanās vietas marķiera ceļa krāsa."
 
 #: src/plugins/render/postalcode/PostalCodePlugin.cpp:33
 #: src/plugins/render/postalcode/PostalCodePlugin.cpp:38
@@ -15081,17 +15087,17 @@ msgstr ""
 #: src/plugins/render/routing/RoutingPlugin.cpp:235
 msgctxt "QObject|"
 msgid "Starting guidance mode, please wait..."
-msgstr "Sāk vadības režīmu, uzgaidiet..."
+msgstr "Sāk vadības režīmu, uzgaidiet…"
 
 #: src/plugins/render/routing/RoutingPlugin.cpp:289
 msgctxt "QObject|"
 msgid "Calculate a route to get directions."
-msgstr "Aprēķina maršrutu norāžu iegūšanai."
+msgstr "Aprēķiniet maršrutu, lai saņemtu norādes."
 
 #: src/plugins/render/routing/RoutingPlugin.cpp:292
 msgctxt "QObject|"
 msgid "Route left."
-msgstr "Maršruts atlicis."
+msgstr "Atlikušais maršruts."
 
 #: src/plugins/render/routing/RoutingPlugin.cpp:295
 msgctxt "QObject|"
@@ -15167,7 +15173,7 @@ msgstr "Komētas"
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:32
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Moons"
-msgstr "Mēneši"
+msgstr "Pavadoņi"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:33
 msgctxt "Marble::SatellitesConfigDialog|"
@@ -15292,7 +15298,7 @@ msgstr "Visas datnes (*.*)"
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:262
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Open Satellite Data File"
-msgstr "„Open Satellite Data“ datne"
+msgstr "Atvērt pavadoņu datu datni"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:289
 msgctxt "Marble::SatellitesConfigDialog|"
@@ -15452,11 +15458,10 @@ msgid ""
 "orbital elements from <ul><li><a href=\"https://ssd.jpl.nasa.gov/?horizons"
 "\">JPL Horizons</a></li></ul>"
 msgstr ""
-"Zemes pavadoņu orbitālie elementi no <ul><li><a href=\"http://www.celestrak."
-"com\">http://www.celestrak.com</a></li></ul>Planetāro pavadoņu orbitālie "
-"elementi no <ul><li><a href=\"http://tasc.esa.int/\">ESA TASC serviss</a></"
-"li><li><a href=\"http://ssd.jpl.nasa.gov/?horizons\">JPL Horizons</a></li></"
-"ul>"
+"Zemes pavadoņu orbitālie elementi no <ul><li><a href=\"https://www.celestrak."
+"com\">https://www.celestrak.com</a></li></ul>Planetāro pavadoņu orbitālie "
+"elementi no <ul><li><a href=\"https://ssd.jpl.nasa.gov/?horizons\">JPL "
+"Horizons</a></li></ul>"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:417
 msgctxt "Marble::SatellitesPlugin|"
@@ -15526,7 +15531,7 @@ msgstr "Meklēšana un glābšana (SARSAT)"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:454
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Disaster Monitoring"
-msgstr "Nelaimju monitorings"
+msgstr "Katastrofu uzraudzība"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:457
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15602,12 +15607,12 @@ msgstr "Navigācijas satelīti"
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:497
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "GPS Operational"
-msgstr "GPS darbības"
+msgstr "Darbojošies GPS"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:500
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
 msgid "Glonass Operational"
-msgstr "„Glonass“ darbības"
+msgstr "Darbojošies „Glonass“"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:503
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -15802,12 +15807,12 @@ msgstr "Cits"
 #: src/plugins/render/stars/StarsConfigWidget.ui:196
 msgctxt "StarsConfigWidget|"
 msgid "Deep Sky Objects"
-msgstr "Rādīt &debess dzīļu objektus"
+msgstr "Debess dzīļu objekti"
 
 #: src/plugins/render/stars/StarsConfigWidget.ui:219
 msgctxt "StarsConfigWidget|"
 msgid "Deep Sky Object Labels"
-msgstr "Rādīt debess dzīļu objektu etiķetes"
+msgstr "Debess dzīļu objektu etiķetes"
 
 #: src/plugins/render/stars/StarsConfigWidget.ui:278
 msgctxt "StarsConfigWidget|"
@@ -15817,7 +15822,7 @@ msgstr "Līnijas un orientācija"
 #: src/plugins/render/stars/StarsConfigWidget.ui:284
 msgctxt "StarsConfigWidget|"
 msgid "Constellations"
-msgstr "Zvaigznājs"
+msgstr "Zvaigznāji"
 
 #: src/plugins/render/stars/StarsConfigWidget.ui:290
 msgctxt "StarsConfigWidget|"
@@ -15908,7 +15913,7 @@ msgstr "Izvēlieties ekliptikas krāsu."
 #: src/plugins/render/stars/StarsPlugin.cpp:502
 msgctxt "Marble::StarsPlugin|"
 msgid "Please choose the color for the celestial equator."
-msgstr "Izvēlieties debesu ekvatora krāsu."
+msgstr "Izvēlieties debess ekvatora krāsu."
 
 #: src/plugins/render/stars/StarsPlugin.cpp:1108
 msgctxt "Marble::StarsPlugin|"
@@ -15933,12 +15938,12 @@ msgstr "Rādīt &planētas"
 #: src/plugins/render/stars/StarsPlugin.cpp:1397
 msgctxt "Marble::StarsPlugin|"
 msgid "Show &Deep Sky Objects"
-msgstr "Rādīt &debesu dzīļu objektus"
+msgstr "Rādīt &debess dzīļu objektus"
 
 #: src/plugins/render/stars/StarsPlugin.cpp:1401
 msgctxt "Marble::StarsPlugin|"
 msgid "&Configure..."
-msgstr "&Konfigurēt..."
+msgstr "&Konfigurēt…"
 
 #: src/plugins/render/sun/SunPlugin.cpp:48
 #: src/plugins/render/sun/SunPlugin.cpp:53
@@ -15964,7 +15969,7 @@ msgstr "&twitter"
 #: src/plugins/render/twitter/twitterPlugin.cpp:56
 msgctxt "Marble::twitterPlugin|"
 msgid "show public twitts in their places"
-msgstr "rādīt publiskos tvītus un to vietas"
+msgstr "rādīt publiskos tvītus to atrašanās vietās"
 
 #: src/plugins/render/weather/BBCParser.cpp:238
 msgctxt "QObject|"
@@ -15977,8 +15982,8 @@ msgid ""
 "Supported by <a href=\"https://www.bbc.co.uk/blogs/bbcbackstage\" target="
 "\"_BLANK\">backstage.bbc.co.uk</a>.<br>Weather data from UK MET Office"
 msgstr ""
-"Atbalsta <a href=\"http://backstage.bbc.co.uk\" target=\"_BLANK\">backstage."
-"bbc.co.uk</a>.<br>Laikapstākļu dati no UK MET Office"
+"Atbalsta <a href=\"https://www.bbc.co.uk/blogs/bbcbackstage\" target=\"_BLANK"
+"\">backstage.bbc.co.uk</a>.<br>Laikapstākļu dati no UK MET Office"
 
 #: src/plugins/render/weather/GeoNamesWeatherItem.cpp:30
 msgctxt "Marble::GeoNamesWeatherItem|"
@@ -15992,12 +15997,12 @@ msgstr ""
 #: src/plugins/render/weather/StationListParser.cpp:42
 msgctxt "QObject|"
 msgid "The file is not a valid file."
-msgstr "Šī datne nav derīga datne."
+msgstr "Datne nav derīga."
 
 #: src/plugins/render/weather/WeatherConfigWidget.ui:14
 msgctxt "WeatherConfigWidget|"
 msgid "Configure Weather Plugin"
-msgstr "Konfigurēt lakapstākļu spraudni"
+msgstr "Konfigurēt laikapstākļu spraudni"
 
 #: src/plugins/render/weather/WeatherConfigWidget.ui:23
 msgctxt "WeatherConfigWidget|"
@@ -16021,7 +16026,7 @@ msgstr ""
 "family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;\"><p "
 "style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Te varat izvēlēties, vai "
-"vēlaties redzēt laikapstākļus (piemēram, mākoņains vai skaidrs debesis.) "
+"vēlaties redzēt laikapstākļus (piemēram, mākoņains vai skaidras debesis). "
 "„Marble“ laikapstākļu informāciju rādīs tikai tad, ja tā ir pieejama.</p></"
 "body></html>\n"
 
@@ -16046,7 +16051,7 @@ msgstr ""
 "family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;\"><p "
 "style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Norāda, vai vēlaties "
-"redzēt temperatūru. Temperatūra būs redzama tikai stacijām, no kuras tā ir "
+"redzēt temperatūru. Temperatūra būs redzama tikai stacijām, no kurām tā ir "
 "pieejama.</p></body></html>\n"
 
 #: src/plugins/render/weather/WeatherConfigWidget.ui:44
@@ -16095,8 +16100,8 @@ msgstr ""
 "family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;\"><p "
 "style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Norādiet, vai vēlaties "
-"redzēt vēja virzienu. Vēja virziens būs redzam tikai tad, ja šādu "
-"informāciju sniegs attiecīgā stacija.</p></body></html>\n"
+"redzēt vēja ātrumu. Vēja ātrums būs redzams tikai tad, ja šādu informāciju "
+"sniegs attiecīgā stacija.</p></body></html>\n"
 
 #: src/plugins/render/weather/WeatherConfigWidget.ui:66
 #: src/plugins/render/weather/WeatherConfigWidget.ui:113
@@ -16197,8 +16202,8 @@ msgstr ""
 "\">\\np, li { white-space: pre-wrap; }\\n</style></head><body style=\" font-"
 "family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;\"><p "
 "style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\">Gaisa spiediena "
-"mērvienības.</p></body></html>\n"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Gaisa spiediena mērvienība."
+"</p></body></html>\n"
 
 #: src/plugins/render/weather/WeatherConfigWidget.ui:169
 msgctxt "WeatherConfigWidget|"
@@ -16458,7 +16463,7 @@ msgstr "mmHg"
 #: src/plugins/render/weather/WeatherData.cpp:682
 msgctxt "WeatherData|"
 msgid "inch Hg"
-msgstr "Hg collas"
+msgstr "collas Hg"
 
 #: src/plugins/render/weather/WeatherData.cpp:708
 msgctxt "WeatherData|air pressure is rising"
@@ -16613,7 +16618,7 @@ msgctxt "Marble::WeatherPlugin|"
 msgid ""
 "Download weather information from many weather stations all around the world"
 msgstr ""
-"Lejupielādēt laikapstākļu informāciju no meteostacijām visapkārt pasaulei"
+"Lejupielādē laikapstākļu informāciju no daudzām meteostacijām visā pasaulē"
 
 #: src/plugins/render/weather/WeatherPlugin.cpp:109
 msgctxt "Marble::WeatherPlugin|"
@@ -16622,7 +16627,7 @@ msgid ""
 "Weather data from UK MET Office"
 msgstr ""
 "Atbalsta backstage.bbc.co.uk.\n"
-"Laikapstākļu dati no UK MET Offic"
+"Laikapstākļu dati no UK MET Office"
 
 #: src/plugins/render/wikipedia/GeonamesParser.cpp:36
 msgctxt "QObject|"
@@ -16668,7 +16673,7 @@ msgid ""
 "Automatically downloads Wikipedia articles and shows them on the right "
 "position on the map"
 msgstr ""
-"Automātiski ielādē „Vikipēdijas“ rakstus un tos parāda atbilstošajā vietā "
+"Automātiski lejupielādē Vikipēdijas rakstus un parāda tos atbilstošajā vietā "
 "kartē"
 
 #: src/plugins/render/wikipedia/WikipediaPlugin.cpp:96
@@ -16683,7 +16688,7 @@ msgstr ""
 #: src/plugins/runner/cache/CachePlugin.cpp:18
 msgctxt "Marble::CachePlugin|"
 msgid "Cache File Parser"
-msgstr "Kešatmiņās datnes parsētājs"
+msgstr "Kešatmiņas datņu parsētājs"
 
 #: src/plugins/runner/cache/CachePlugin.cpp:33
 msgctxt "Marble::CachePlugin|"
@@ -16698,12 +16703,12 @@ msgstr "„Marble“ kešatmiņas datnes"
 #: src/plugins/runner/cyclestreets/CycleStreetsConfigWidget.ui:20
 msgctxt "CycleStreetsConfigWidget|"
 msgid "Route type:"
-msgstr "Maršruts tips:"
+msgstr "Maršruta tips:"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsConfigWidget.ui:30
 msgctxt "CycleStreetsConfigWidget|"
 msgid "Speed:"
-msgstr "Ātrums"
+msgstr "Ātrums:"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:36
 msgctxt "Marble::CycleStreetsConfigWidget|"
@@ -16728,7 +16733,7 @@ msgstr "lēns (16 km/h)"
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:42
 msgctxt "Marble::CycleStreetsConfigWidget|"
 msgid "normal (20 km/h)"
-msgstr "normāls (20 km/h)"
+msgstr "parasts (20 km/h)"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:43
 msgctxt "Marble::CycleStreetsConfigWidget|"
@@ -16743,7 +16748,7 @@ msgstr "lēns (10 mph)"
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:46
 msgctxt "Marble::CycleStreetsConfigWidget|"
 msgid "normal (12 mph)"
-msgstr "normāls (12 mph)"
+msgstr "parasts (12 mph)"
 
 #: src/plugins/runner/cyclestreets/CycleStreetsPlugin.cpp:47
 msgctxt "Marble::CycleStreetsConfigWidget|"
@@ -16789,7 +16794,7 @@ msgstr "Ģeogrāfisko koordinātu ievadīšana pēc ģeo URI shēmas"
 #: src/plugins/runner/gosmore-reversegeocoding/GosmoreReverseGeocodingPlugin.cpp:26
 msgctxt "Marble::GosmorePlugin|"
 msgid "Gosmore Reverse Geocoding"
-msgstr "Gosmore apgrieztā ģeokodēšana"
+msgstr "„Gosmore“ apgrieztā ģeokodēšana"
 
 #: src/plugins/runner/gosmore-reversegeocoding/GosmoreReverseGeocodingPlugin.cpp:31
 #: src/plugins/runner/gosmore-routing/GosmoreRoutingPlugin.cpp:31
@@ -16800,7 +16805,7 @@ msgstr "Gosmore"
 #: src/plugins/runner/gosmore-reversegeocoding/GosmoreReverseGeocodingPlugin.cpp:46
 msgctxt "Marble::GosmorePlugin|"
 msgid "Offline reverse geocoding using Gosmore."
-msgstr "Nesaistes apgrieztā ģeokodēšana, izmantojot „Gosmore“."
+msgstr "Bezsaistes apgrieztā ģeokodēšana, izmantojot „Gosmore“."
 
 #: src/plugins/runner/gosmore-routing/GosmoreRoutingPlugin.cpp:26
 msgctxt "Marble::GosmorePlugin|"
@@ -16810,7 +16815,7 @@ msgstr "„Gosmore“ maršrutēšana"
 #: src/plugins/runner/gosmore-routing/GosmoreRoutingPlugin.cpp:46
 msgctxt "Marble::GosmorePlugin|"
 msgid "Offline route retrieval using Gosmore"
-msgstr "Maršrutēšana nesaistē, izmantojot „Gosmore“"
+msgstr "Maršrutēšana bezsaistē, izmantojot „Gosmore“"
 
 #: src/plugins/runner/gpsbabel/GpsbabelPlugin.cpp:18
 msgctxt "Marble::GpsbabelPlugin|"
@@ -16820,7 +16825,7 @@ msgstr "„GPSBabel NMEA“ datņu parsētājs"
 #: src/plugins/runner/gpsbabel/GpsbabelPlugin.cpp:33
 msgctxt "Marble::GpsbabelPlugin|"
 msgid "Allows loading of NMEA files through GPSBabel."
-msgstr "Ļauj ielādēt NEMA datnes caur „GPSBabel“."
+msgstr "Ļauj ielādēt NMEA datnes, izmantojot „GPSBabel“."
 
 #: src/plugins/runner/gpsbabel/GpsbabelPlugin.cpp:48
 msgctxt "Marble::GpsbabelPlugin|"
@@ -16856,8 +16861,8 @@ msgstr "Hostip.info"
 msgctxt "Marble::HostipPlugin|"
 msgid "Host name and IP geolocation search using the hostip.info service"
 msgstr ""
-"Datoru nosaukumu un IP ģeolokācijas noteikšana, izmantojot „hostip.info“ "
-"pakalpojumu"
+"Resursdatoru nosaukumu un IP ģeolokācijas meklēšana, izmantojot „hostip."
+"info“ pakalpojumu"
 
 #: src/plugins/runner/json/JsonPlugin.cpp:21
 msgctxt "Marble::JsonPlugin|"
@@ -17162,12 +17167,12 @@ msgstr "Lokālā OSM meklēšana"
 #: src/plugins/runner/local-osm-search/LocalOsmSearchPlugin.cpp:45
 msgctxt "Marble::LocalOsmSearchPlugin|"
 msgid "Offline OpenStreetMap Search"
-msgstr "„OpenStreetMap“ meklēšana nesaistē"
+msgstr "„OpenStreetMap“ meklēšana bezsaistē"
 
 #: src/plugins/runner/local-osm-search/LocalOsmSearchPlugin.cpp:60
 msgctxt "Marble::LocalOsmSearchPlugin|"
 msgid "Searches for addresses and points of interest in offline maps."
-msgstr "Adrešu un interesantu vietu meklēšana kartēs nesaistē."
+msgstr "Adrešu un interesantu vietu meklēšana kartēs bezsaistē."
 
 #: src/plugins/runner/local-osm-search/OsmDatabase.cpp:265
 #: src/plugins/runner/local-osm-search/OsmDatabase.cpp:267
@@ -17223,7 +17228,7 @@ msgstr "Lokālā datubāze"
 #: src/plugins/runner/localdatabase/LocalDatabasePlugin.cpp:39
 msgctxt "Marble::LocalDatabasePlugin|"
 msgid "Searches the internal Marble database for placemarks"
-msgstr "Meklē vietas iekšējā „Marble“ datubāzē"
+msgstr "Meklē vietas atzīmes iekšējā „Marble“ datubāzē"
 
 #: src/plugins/runner/log/LogPlugin.cpp:18
 msgctxt "Marble::LogfilePlugin|"
@@ -17395,7 +17400,7 @@ msgstr "Nav nekā, ko darīt."
 #: src/plugins/runner/monav/MonavConfigWidget.ui:20
 msgctxt "MonavConfigWidget|"
 msgid "Monav Configuration"
-msgstr "„Monav“ maršrutēšana"
+msgstr "„Monav“ konfigurācija"
 
 #: src/plugins/runner/monav/MonavConfigWidget.ui:43
 msgctxt "MonavConfigWidget|"
@@ -17496,7 +17501,7 @@ msgstr "%1 MB"
 #: src/plugins/runner/monav/MonavPlugin.cpp:217
 msgctxt "Marble::MonavPlugin|"
 msgid "No offline maps installed yet."
-msgstr "Nav instalētas nevienas nesaistes kartes."
+msgstr "Nav instalētas nevienas bezsaistes kartes."
 
 #: src/plugins/runner/monav/MonavPlugin.cpp:220
 msgctxt "Marble::MonavPlugin|"
@@ -17516,7 +17521,7 @@ msgstr "Monav"
 #: src/plugins/runner/monav/MonavPlugin.cpp:253
 msgctxt "Marble::MonavPlugin|"
 msgid "Offline routing using the monav daemon"
-msgstr "Maršrutēšana nesaistē, izmantojot „monav“ dēmonu"
+msgstr "Maršrutēšana bezsaistē, izmantojot „monav“ dēmonu"
 
 #: src/plugins/runner/nominatim-reversegeocoding/NominatimReverseGeocodingPlugin.cpp:22
 msgctxt "Marble::NominatimPlugin|"
@@ -17749,7 +17754,7 @@ msgstr "Routino"
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:44
 msgctxt "Marble::RoutinoPlugin|"
 msgid "Retrieves routes from routino"
-msgstr "Iegūt maršrutus no „routino“"
+msgstr "Iegūst maršrutus no „routino“"
 
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:73
 msgctxt "Marble::RoutinoConfigWidget|"
@@ -17789,12 +17794,12 @@ msgstr "Automobilis"
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:80
 msgctxt "Marble::RoutinoConfigWidget|"
 msgid "Small lorry"
-msgstr "Mazs furgons"
+msgstr "Maza kravas automašīna"
 
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:81
 msgctxt "Marble::RoutinoConfigWidget|"
 msgid "Large lorry"
-msgstr "Liels furgons"
+msgstr "Liela kravas automašīna"
 
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:82
 msgctxt "Marble::RoutinoConfigWidget|"
@@ -17894,12 +17899,12 @@ msgstr "FITemplate"
 #: src/plugins/templates/floatitem/FITemplateFloatItem.cpp:49
 msgctxt "Marble::FITemplateFloatItem|"
 msgid "Float Item &Template"
-msgstr "Peldoša elementa &veidne"
+msgstr "Peldoša vienuma &veidne"
 
 #: src/plugins/templates/floatitem/FITemplateFloatItem.cpp:59
 msgctxt "Marble::FITemplateFloatItem|"
 msgid "This is a template class for float items."
-msgstr "Šī ir veidnes klase peldošiem elementiem."
+msgstr "Šī ir veidnes klase peldošiem vienumiem."
 
 #~| msgid "Export Bookmarks"
 #~ msgctxt "UiBookmarkManagerDialog|"

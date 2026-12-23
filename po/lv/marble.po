@@ -9,13 +9,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2010, 2011, 2012, 2013.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: marble\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2025-03-04 16:58+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -50,7 +51,7 @@ msgstr "Pasaules atlants."
 #: kdemain.cpp:89
 #, kde-format
 msgid "(c) 2007-%1"
-msgstr "(c) 2007—%1"
+msgstr "(c) 2007–%1"
 
 #: kdemain.cpp:94 kdemain.cpp:209
 #, kde-format
@@ -120,7 +121,7 @@ msgstr "Bastian Holst"
 #: kdemain.cpp:100
 #, kde-format
 msgid "Online Services support"
-msgstr "Tiešsaistes servisu atbalsts"
+msgstr "Tiešsaistes pakalpojumu atbalsts"
 
 #: kdemain.cpp:101 kdemain.cpp:124
 #, kde-format
@@ -200,7 +201,7 @@ msgstr "Inge Wallin"
 #: kdemain.cpp:111
 #, kde-format
 msgid "Core Developer and Co-Maintainer"
-msgstr "Galvenais izstrādātājs un uzturēšanas palīgs"
+msgstr "Galvenais izstrādātājs un līdzuzturētājs"
 
 #: kdemain.cpp:112
 #, kde-format
@@ -221,7 +222,7 @@ msgstr "Pino Toscano"
 #: kdemain.cpp:113
 #, kde-format
 msgid "Network plugins"
-msgstr "Tikla spraudņi"
+msgstr "Tīkla spraudņi"
 
 #: kdemain.cpp:114
 #, kde-format
@@ -327,7 +328,7 @@ msgstr "Siddharth Srivastava"
 #: kdemain.cpp:147
 #, kde-format
 msgid "Google Summer of Code 2010 Project: Turn-by-turn Navigation"
-msgstr "„Google Summer of Code 2010“ projekts: Pakāpeniska navigācija"
+msgstr "„Google Summer of Code 2010“ projekts: Navigācija pa pagriezieniem"
 
 #: kdemain.cpp:150 kdemain.cpp:170
 #, kde-format
@@ -347,7 +348,8 @@ msgstr "„Google Summer of Code 2009“ projekts: Tiešsaistes pakalpojumi"
 #: kdemain.cpp:159
 #, kde-format
 msgid "Google Summer of Code 2008 Project: Vector Tiles for Marble"
-msgstr "„Google Summer of Code 2008“ projekts: „Marble“ vektoru flīzes"
+msgstr ""
+"„Google Summer of Code 2008“ projekts: „Marble“ vektoru kartes fragmenti"
 
 #: kdemain.cpp:162
 #, kde-format
@@ -707,7 +709,7 @@ msgstr ""
 #: kdemain.cpp:270
 #, kde-format
 msgid "One or more placemark files to be opened"
-msgstr "Atverams viena vai vairākas vietu datnes"
+msgstr "Viena vai vairākas atveramās vietu datnes"
 
 #. i18n: ectx: label, entry, group (Time)
 #: marble.kcfg:58
@@ -761,7 +763,7 @@ msgstr "Kartē izmantotais fonts."
 #: marble.kcfg:159
 #, kde-format
 msgid "The last directory that was opened by File->Open."
-msgstr "Pēdējā mape, kas ir atvērta ar Datne—>Atvērt."
+msgstr "Pēdējā mape, kas ir atvērta ar „Datne → Atvērt“."
 
 #. i18n: ectx: label, entry, group (Navigation)
 #: marble.kcfg:179
@@ -847,7 +849,7 @@ msgstr "Starpniekserveris pieprasa autentificēšanos"
 msgid "The position tracking plugin used to determine the current location"
 msgstr ""
 "Atrašanās vietas izsekošanas spraudnis, lai noteiktu pašreizējo atrašanās "
-"vietu."
+"vietu"
 
 #: marble_part.cpp:101
 #, kde-format
@@ -881,7 +883,7 @@ msgstr ""
 #: marble_part.cpp:163
 #, kde-format
 msgid "File not readable"
-msgstr "Datnes nav lasāma"
+msgstr "Datne nav lasāma"
 
 #: marble_part.cpp:211
 #, kde-format
@@ -929,7 +931,7 @@ msgstr "Marble"
 #: marble_part.cpp:279
 #, kde-format
 msgid "An error occurred while trying to save the file.\n"
-msgstr "Gadījās kļūda, mēģinot saglabāt datnē.\n"
+msgstr "Radās kļūda, mēģinot saglabāt datni.\n"
 
 #: marble_part.cpp:461
 #, kde-format
@@ -952,7 +954,7 @@ msgstr "&Eksportēt karti..."
 #, kde-format
 msgctxt "Action for toggling offline mode"
 msgid "&Work Offline"
-msgstr "Strādāt &nesaistē"
+msgstr "Strādāt &bezsaistē"
 
 #: marble_part.cpp:709
 #, kde-format
@@ -982,7 +984,7 @@ msgstr "Lejupielādēt kartes..."
 #, kde-format
 msgctxt "Status tip"
 msgid "Download new maps"
-msgstr "Ielādēt jaunas kartes"
+msgstr "Lejupielādēt jaunas kartes"
 
 #: marble_part.cpp:734
 #, kde-format
@@ -1102,12 +1104,12 @@ msgstr "&Rediģēt karti..."
 #: marble_part.cpp:859
 #, kde-format
 msgid "&Record Movie"
-msgstr "&Ierakstīt videoceliņu"
+msgstr "&Ierakstīt video"
 
 #: marble_part.cpp:861
 #, kde-format
 msgid "Records a movie of the globe"
-msgstr "Ieraksta videoceliņu ar globusu"
+msgstr "Ieraksta globusa video"
 
 #: marble_part.cpp:866
 #, kde-format
@@ -1117,7 +1119,7 @@ msgstr "&Pārtraukt ierakstīšanu"
 #: marble_part.cpp:868
 #, kde-format
 msgid "Stop recording a movie of the globe"
-msgstr "Pārtraukt globusa videoceliņa ierakstīšanu"
+msgstr "Pārtraukt globusa video ierakstīšanu"
 
 #: marble_part.cpp:1203
 #, kde-format

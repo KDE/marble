@@ -9,13 +9,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2011, 2012, 2013.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: marble_qt\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2024-10-19 11:06+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -35,7 +36,7 @@ msgstr "Grāmatzīmes"
 #: Bookmarks.qml:69
 #, kde-format
 msgid "Your bookmarks will appear here."
-msgstr "Te būs redzamas pievienotās grāmatzīmes"
+msgstr "Te būs redzamas pievienotās grāmatzīmes."
 
 #. i18n: ectx: label, entry (MapThemeId), group (General)
 #: config.kcfg:14
@@ -253,7 +254,7 @@ msgstr "Kalnu velosipēdu maršruti"
 #, kde-format
 msgctxt "@option:check"
 msgid "Inline Skating Routes"
-msgstr "Skrituļošanas maršruts"
+msgstr "Skrituļošanas maršruti"
 
 #: Options.qml:104
 #, kde-format
@@ -300,7 +301,7 @@ msgstr "Ierašanās:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Waypoint:"
-msgstr "Maršruta punkts"
+msgstr "Maršruta punkts:"
 
 #: RouteEditorPage.qml:194
 #, kde-format
