@@ -15,16 +15,16 @@ msgstr ""
 "Project-Id-Version: marble\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.12.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.12.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -775,7 +775,7 @@ msgstr "Planētas ass uzvedība, velkot ar peli."
 #: marble.kcfg:187
 #, kde-format
 msgid "The location shown on application startup."
-msgstr "Vieta, ko rādīt, palaižot programmu."
+msgstr "Vieta, ko rādīt, palaižot lietotni."
 
 #. i18n: ectx: label, entry, group (Navigation)
 #: marble.kcfg:201
@@ -787,7 +787,7 @@ msgstr "Animēt ceļojumu uz mērķi."
 #: marble.kcfg:205
 #, kde-format
 msgid "The external OpenStreetMap editor application"
-msgstr "Ārējā „OpenStreetMap“ rediģēšanas programma"
+msgstr "Ārējā „OpenStreetMap“ rediģēšanas lietotne"
 
 #. i18n: ectx: label, entry, group (Cache)
 #: marble.kcfg:211
@@ -1366,7 +1366,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ "utt., tiek izmantotas vektoru līnijas.</p>"
 
 #, fuzzy
-#~| msgid "Areas"
 #~ msgid "Urban Areas"
 #~ msgstr "Laukumi"
 
@@ -1389,7 +1388,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Ezers"
 
 #, fuzzy
-#~| msgid "Historic"
 #~ msgid "Historic Lake"
 #~ msgstr "Vēsture"
 
@@ -1397,7 +1395,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Upe"
 
 #, fuzzy
-#~| msgid "Ice and Glaciers"
 #~ msgid "Glaciers"
 #~ msgstr "Ledus un ledāji"
 
@@ -1465,10 +1462,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Atlants"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>A <i>classic topographic map</i>.<p>It uses vector lines to mark "
-#~| "coastlines, country borders etc. and bitmap graphics to create the "
-#~| "height relief."
 #~ msgid ""
 #~ "<p>A <i>classic topographic map</i>.</p><p>It uses vector lines to mark "
 #~ "coastlines, country borders etc. and bitmap graphics to create the height "
@@ -1548,12 +1541,10 @@ msgstr "Rediģēšanas rīkjosla"
 #~ "dati tika renderēti, izmantojot Mapnik.</p>"
 
 #, fuzzy
-#~| msgid "Map Title:"
 #~ msgid "OSM Bitmap Tiles"
 #~ msgstr "Kartes nosaukums:"
 
 #, fuzzy
-#~| msgid "The Earth"
 #~ msgid "Explore the Earth"
 #~ msgstr "Zeme"
 
@@ -1917,12 +1908,10 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Tuksnesis"
 
 #, fuzzy
-#~| msgid "Historical Maps"
 #~ msgid "Political Map"
 #~ msgstr "Vēsturiskās kartes"
 
 #, fuzzy
-#~| msgid "River"
 #~ msgid "Rivers"
 #~ msgstr "Upe"
 
@@ -1936,12 +1925,10 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "SRTM dati"
 
 #, fuzzy
-#~| msgid "Lines and Orientation"
 #~ msgid "Texts and illustrations"
 #~ msgstr "Līnijas un orientācija"
 
 #, fuzzy
-#~| msgid "Preference:"
 #~ msgid "Reference lines"
 #~ msgstr "Iestatījums:"
 
@@ -2014,7 +2001,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "<!-- ##customLegendEntries:all## -->"
 
 #, fuzzy
-#~| msgid "Marble"
 #~ msgid "Marble - Game"
 #~ msgstr "Marble"
 
@@ -2094,12 +2080,10 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Rediģēt"
 
 #, fuzzy
-#~| msgid "Clouds"
 #~ msgid "Cloud Routes"
 #~ msgstr "Mākoņi"
 
 #, fuzzy
-#~| msgid "No position available."
 #~ msgid "No route available."
 #~ msgstr "Pozīcija nav pieejama."
 
@@ -2168,24 +2152,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "&Apraksts"
 
 #, fuzzy
-#~| msgid ""
-#~| "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/"
-#~| "TR/REC-html40/strict.dtd\">\n"
-#~| "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
-#~| "css\">\n"
-#~| "p, li { white-space: pre-wrap; }\n"
-#~| "</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
-#~| "weight:400; font-style:normal;\">\n"
-#~| "<table border=\"0\" style=\"-qt-table-type: root; margin-top:4px; margin-"
-#~| "bottom:4px; margin-left:4px; margin-right:4px;\">\n"
-#~| "<tr>\n"
-#~| "<td style=\"border: none;\">\n"
-#~| "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
-#~| "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"
-#~| "\"></p>\n"
-#~| "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
-#~| "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"
-#~| "\"></p></td></tr></table></body></html>"
 #~ msgid ""
 #~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
 #~ "REC-html40/strict.dtd\">\n"
@@ -2233,7 +2199,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "&Pievienot mapi"
 
 #, fuzzy
-#~| msgid "Edit Toolbar"
 #~ msgid "Edit placemark"
 #~ msgstr "Rediģēšanas rīkjosla"
 
@@ -2241,27 +2206,22 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Apraksts"
 
 #, fuzzy
-#~| msgid "&Text Labels"
 #~ msgid "Label"
 #~ msgstr "&Teksta etiķetes"
 
 #, fuzzy
-#~| msgid "C&olors"
 #~ msgid "Color:"
 #~ msgstr "Krā&sas"
 
 #, fuzzy
-#~| msgid "Show places"
 #~ msgid "Show placemark"
 #~ msgstr "Rādīt vietas"
 
 #, fuzzy
-#~| msgid "Elevation"
 #~ msgid "Elevation:"
 #~ msgstr "Augstums"
 
 #, fuzzy
-#~| msgid "0 m"
 #~ msgid " m"
 #~ msgstr "0 m"
 
@@ -2272,7 +2232,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Ārējais karšu redaktors"
 
 #, fuzzy
-#~| msgid "Web browser (Potlatch)"
 #~ msgid "Web browser (iD)"
 #~ msgstr "Tīmekļa pārlūks (Potlatch)"
 
@@ -2303,9 +2262,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Redaktora priekšskatījums"
 
 #, fuzzy
-#~| msgid ""
-#~| "Potlatch is an OpenStreetMap editor for quick editing tasks and "
-#~| "beginners. It requires a web browser with flash support."
 #~ msgid ""
 #~ "iD is an OpenStreetMap editor for quick editing tasks and beginners. It "
 #~ "requires a web browser."
@@ -2326,7 +2282,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "10"
 
 #, fuzzy
-#~| msgid "C&olors"
 #~ msgid "Color"
 #~ msgstr "Krā&sas"
 
@@ -2404,7 +2359,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Merkatora"
 
 #, fuzzy
-#~| msgid "Selenographic Pole"
 #~ msgid "Stereographic"
 #~ msgstr "Selenogrāfiskais pols"
 
@@ -2955,7 +2909,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "&Fiziskā atmiņa:"
 
 #, fuzzy
-#~| msgid "MB"
 #~ msgid " MB"
 #~ msgstr "MB"
 
@@ -3019,22 +2972,18 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "&Parole:"
 
 #, fuzzy
-#~| msgid "Celestial Poles"
 #~ msgid "Credentials"
 #~ msgstr "Debesu poli"
 
 #, fuzzy
-#~| msgid "Server"
 #~ msgid "Server:"
 #~ msgstr "Serveris"
 
 #, fuzzy
-#~| msgid "U&sername:"
 #~ msgid "Username:"
 #~ msgstr "&Lietotājs:"
 
 #, fuzzy
-#~| msgid "&Password:"
 #~ msgid "Password:"
 #~ msgstr "&Parole:"
 
@@ -3605,13 +3554,10 @@ msgstr "Rediģēšanas rīkjosla"
 #~ "izmantotais fonts.</p></body></html>"
 
 #, fuzzy
-#~| msgctxt "Action for opening a file"
-#~| msgid "&Open..."
 #~ msgid "Open..."
 #~ msgstr "&Atvērt..."
 
 #, fuzzy
-#~| msgid "Meters per second"
 #~ msgid "FPS (frames per second)"
 #~ msgstr "Metri sekundē"
 
@@ -3619,7 +3565,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Atcelt"
 
 #, fuzzy
-#~| msgid "Start:"
 #~ msgid "Start"
 #~ msgstr "Sākums:"
 
@@ -3630,37 +3575,30 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "&Mapes nosaukums"
 
 #, fuzzy
-#~| msgid "Current Location"
 #~ msgid "Current Relations"
 #~ msgstr "Pašreizējā atrašanās vieta"
 
 #, fuzzy
-#~| msgid "&Name"
 #~ msgid "Name"
 #~ msgstr "&Nosaukums"
 
 #, fuzzy
-#~| msgid "Type:"
 #~ msgid "Type"
 #~ msgstr "Tips:"
 
 #, fuzzy
-#~| msgid "&Add Folder"
 #~ msgid "Add Relation"
 #~ msgstr "&Pievienot mapi"
 
 #, fuzzy
-#~| msgid "Current Location"
 #~ msgid "Current Tags"
 #~ msgstr "Pašreizējā atrašanās vieta"
 
 #, fuzzy
-#~| msgid "Browse"
 #~ msgid "Browse..."
 #~ msgstr "Pārlūkot"
 
 #, fuzzy
-#~| msgid "&Position"
 #~ msgid "Position:"
 #~ msgstr "&Novietojums"
 
@@ -3885,22 +3823,18 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Laika ātrums"
 
 #, fuzzy
-#~| msgid "&Close"
 #~ msgid "Close"
 #~ msgstr "&Aizvērt"
 
 #, fuzzy
-#~| msgid "Move &Up"
 #~ msgid "Move up"
 #~ msgstr "Pārvietot augš&up"
 
 #, fuzzy
-#~| msgid "Move &Down"
 #~ msgid "Move down"
 #~ msgstr "Pārvietot &lejup"
 
 #, fuzzy
-#~| msgid "OpenGL"
 #~ msgid "Open Tour"
 #~ msgstr "OpenGL"
 
@@ -3932,42 +3866,34 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Lietot pielāgotu laika zonu izvēli"
 
 #, fuzzy
-#~| msgid "Coordinates: "
 #~ msgid "Coordinates"
 #~ msgstr "Koordinātas: "
 
 #, fuzzy
-#~| msgid "&N"
 #~ msgid "N"
 #~ msgstr "&Z"
 
 #, fuzzy
-#~| msgid "&W"
 #~ msgid "W"
 #~ msgstr "&R"
 
 #, fuzzy
-#~| msgid "&E"
 #~ msgid "E"
 #~ msgstr "&A"
 
 #, fuzzy
-#~| msgid "&S"
 #~ msgid "S"
 #~ msgstr "&D"
 
 #, fuzzy
-#~| msgid "Vegetation"
 #~ msgid "Rotation"
 #~ msgstr "Augu valsts"
 
 #, fuzzy
-#~| msgid "&Add Folder"
 #~ msgid "Add polygon"
 #~ msgstr "&Pievienot mapi"
 
 #, fuzzy
-#~| msgid "Areas"
 #~ msgid "Area"
 #~ msgstr "Laukumi"
 
@@ -4089,32 +4015,26 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Laika diapozons"
 
 #, fuzzy
-#~| msgid "Location Browser"
 #~ msgid "Eclipse Browser"
 #~ msgstr "Vietu pārlūks"
 
 #, fuzzy
-#~| msgid "&Settings"
 #~ msgid "&Settings..."
 #~ msgstr "&Iestatījumi"
 
 #, fuzzy
-#~| msgid "Satellites, Eclipses"
 #~ msgid "&Go To Selected Eclipse"
 #~ msgstr "Satelīti, aptumsumi"
 
 #, fuzzy
-#~| msgid "Monav Configuration"
 #~ msgid "Eclipses Configuration"
 #~ msgstr "Monav konfigurācija"
 
 #, fuzzy
-#~| msgid "Central African Time"
 #~ msgid "Central &Line"
 #~ msgstr "Centrālāfrikas laiks"
 
 #, fuzzy
-#~| msgid "&Remove"
 #~ msgid "&Reminder"
 #~ msgstr "&Izņemt"
 
@@ -4161,22 +4081,18 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Ekvatora krāsa."
 
 #, fuzzy
-#~| msgid "&Text Labels"
 #~ msgid "Labels"
 #~ msgstr "&Teksta etiķetes"
 
 #, fuzzy
-#~| msgid "&Text Labels"
 #~ msgid "&Named Labels"
 #~ msgstr "&Teksta etiķetes"
 
 #, fuzzy
-#~| msgid "&Text Labels"
 #~ msgid "&Numerical Labels"
 #~ msgstr "&Teksta etiķetes"
 
 #, fuzzy
-#~| msgid "Show thumbnail images"
 #~ msgid "Show numerical Labels."
 #~ msgstr "Rādīt sīktēlus"
 
@@ -4193,32 +4109,26 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Marble — mērīšanas rīka konfigurācija"
 
 #, fuzzy
-#~| msgid "Circled"
 #~ msgid "Circle"
 #~ msgstr "Apļveida"
 
 #, fuzzy
-#~| msgid "&Text Labels"
 #~ msgid "Segment labels"
 #~ msgstr "&Teksta etiķetes"
 
 #, fuzzy
-#~| msgid "&Distance:"
 #~ msgid "Distance "
 #~ msgstr "&Attālums:"
 
 #, fuzzy
-#~| msgid "Bureau de change"
 #~ msgid "Bearing Change"
 #~ msgstr "Valūtas maiņa"
 
 #, fuzzy
-#~| msgid "Cemetery"
 #~ msgid "Perimeter"
 #~ msgstr "Kapsēta"
 
 #, fuzzy
-#~| msgid "Preference:"
 #~ msgid "Circumference"
 #~ msgstr "Iestatījums:"
 
@@ -4470,7 +4380,6 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Konfigurēt zvaigžņu spraudni"
 
 #, fuzzy
-#~| msgid "Celestial objects"
 #~ msgid "Celestial Objects"
 #~ msgstr "Debesu objekti"
 
@@ -4487,17 +4396,14 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Mēness"
 
 #, fuzzy
-#~| msgid "Mercator"
 #~ msgid "Mercury"
 #~ msgstr "Merkatora"
 
 #, fuzzy
-#~| msgid "The Earth"
 #~ msgid "Earth"
 #~ msgstr "Zeme"
 
 #, fuzzy
-#~| msgid "&Text Labels"
 #~ msgid "Use name labels"
 #~ msgstr "&Teksta etiķetes"
 
@@ -4514,12 +4420,10 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Līnijas un orientācija"
 
 #, fuzzy
-#~| msgid "Constellation Lines"
 #~ msgid "Constellations"
 #~ msgstr "Zvaigznāju līnijas"
 
 #, fuzzy
-#~| msgid "&Name"
 #~ msgid "Names"
 #~ msgstr "&Nosaukums"
 
@@ -4735,12 +4639,10 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Rādīt sīktēlus"
 
 #, fuzzy
-#~| msgid "Proxy type:"
 #~ msgid "Route type:"
 #~ msgstr "Starpniekservera tips:"
 
 #, fuzzy
-#~| msgid "Speed"
 #~ msgid "Speed:"
 #~ msgstr "Ātrums"
 
@@ -4817,12 +4719,10 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Doties uz 'Mājas vietu'"
 
 #, fuzzy
-#~| msgid "&Add Folder"
 #~ msgid "Add SoundCue"
 #~ msgstr "&Pievienot mapi"
 
 #, fuzzy
-#~| msgid "Circled"
 #~ msgid "Circular"
 #~ msgstr "Apļveida"
 
@@ -4833,37 +4733,30 @@ msgstr "Rediģēšanas rīkjosla"
 #~ msgstr "Sauszeme"
 
 #, fuzzy
-#~| msgid "Areas"
 #~ msgid "Ara"
 #~ msgstr "Laukumi"
 
 #, fuzzy
-#~| msgid "Cancel"
 #~ msgid "Cancer"
 #~ msgstr "Atcelt"
 
 #, fuzzy
-#~| msgid "Craters"
 #~ msgid "Crater"
 #~ msgstr "Krāteri"
 
 #, fuzzy
-#~| msgid "Log"
 #~ msgid "Leo"
 #~ msgstr "Žurnāls"
 
 #, fuzzy
-#~| msgid "Library"
 #~ msgid "Libra"
 #~ msgstr "Bibliotēka"
 
 #, fuzzy
-#~| msgid "Normal"
 #~ msgid "Norma"
 #~ msgstr "Normāla"
 
 #, fuzzy
-#~| msgid "Doctors"
 #~ msgid "Pictor"
 #~ msgstr "Ārsti"
 

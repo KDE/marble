@@ -15,16 +15,16 @@ msgstr ""
 "Project-Id-Version: marble_qt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-05-14 08:01+0000\n"
-"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.08.2\n"
 "X-Qt-Contexts: true\n"
 
 #. file data/maps/moon/clementine/clementine.dgml:5
@@ -2424,7 +2424,7 @@ msgstr "Ctrl+Q"
 #: src/apps/marble-qt/QtMainWindow.cpp:294
 msgctxt "Marble::MainWindow|"
 msgid "Quit the Application"
-msgstr "Iziet no programmas"
+msgstr "Iziet no lietotnes"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:297
 msgctxt "Marble::MainWindow|"
@@ -2599,7 +2599,7 @@ msgstr "P&ar „Marble“ virtuālo globusu"
 #: src/apps/marble-qt/QtMainWindow.cpp:381
 msgctxt "Marble::MainWindow|"
 msgid "Show the application's About Box"
-msgstr "Parādīt programmas „Par“ logu"
+msgstr "Parādīt lietotnes „Par“ logu"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:384
 msgctxt "Marble::MainWindow|"
@@ -3287,7 +3287,7 @@ msgstr "Neizdodas sazināties ar serveri „%1“"
 #: src/lib/marble/cloudsync/OwncloudSyncBackend.cpp:304
 msgctxt "Marble::OwncloudSyncBackend|"
 msgid "The Marble app is not installed on the ownCloud server"
-msgstr "Programma „Marble“ nav instalēta „ownCloud“ serverī"
+msgstr "Lietotne „Marble“ nav instalēta „ownCloud“ serverī"
 
 #: src/lib/marble/cloudsync/OwncloudSyncBackend.cpp:306
 msgctxt "Marble::OwncloudSyncBackend|"
@@ -3302,7 +3302,7 @@ msgstr "Nepareizs lietotājvārds vai parole"
 #: src/lib/marble/cloudsync/OwncloudSyncBackend.cpp:313
 msgctxt "Marble::OwncloudSyncBackend|"
 msgid "Login successful"
-msgstr "Ierakstīšanās izdevās"
+msgstr "Pierakstīšanās izdevās"
 
 #: src/lib/marble/cloudsync/RouteItemDelegate.cpp:183
 #: src/lib/marble/cloudsync/RouteItemDelegate.cpp:204
@@ -5020,7 +5020,7 @@ msgstr "&Pievienot mapi…"
 #: src/lib/marble/EditPlacemarkDialog.cpp:106
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Untitled Placemark"
-msgstr "Nenosaukta vietas atzīme"
+msgstr "Vietas atzīme bez nosaukuma"
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:144
 msgctxt "Marble::EditPlacemarkDialog|"
@@ -7944,7 +7944,7 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
-"weight:600;\">Laipni lūgti kartes izveidošanas vednī!</span></p>\n"
+"weight:600;\">Laipni lūdzam kartes izveidošanas vednī!</span></p>\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
 "p>\n"
@@ -9765,8 +9765,8 @@ msgstr ""
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">„Marble“ izmanto divu "
 "veidu kešatmiņu. Viena ir fiziskā atmiņa, kurā glabājas karšu dati. Šīs "
-"atmiņas palielināšana programmu padarīs ātrāk reaģējošu uz darbībām. Cietā "
-"diska kešatmiņu programma izmanto, lai lejupielādētu saturu no interneta "
+"atmiņas palielināšana lietotni padarīs ātrāk reaģējošu uz darbībām. Cietā "
+"diska kešatmiņu lietotne izmanto, lai lejupielādētu saturu no interneta "
 "(piemēram, Vikipēdijas dati vai karšu informācija). Samaziniet šo vērtību, "
 "ja vēlaties taupīt vietu diskā un ja lielāks interneta lietojums jums "
 "neradīs problēmas. </p></body></html>"
@@ -9937,7 +9937,7 @@ msgstr "Parole:"
 #: src/lib/marble/MarbleCloudSyncSettingsWidget.ui:197
 msgctxt "MarbleCloudSyncSettingsWidget|"
 msgid "Test Login"
-msgstr "Testa ierakstīšanās"
+msgstr "Testa pierakstīšanās"
 
 #: src/lib/marble/MarbleGlobal.h:243
 msgctxt "Marble|"
@@ -10123,7 +10123,7 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Pēc noklusējuma, ieslēdzot "
-"programmu, „Marble“ parādīs mājas vietu. Alternatīvi tā var parādīt pēdējo "
+"lietotni, „Marble“ parādīs mājas vietu. Alternatīvi tā var parādīt pēdējo "
 "vietu, kuru aplūkojāt iepriekšējā reizē. </p></body></html>"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:159
@@ -10149,9 +10149,9 @@ msgid ""
 "josm or merkaartor, make sure that the respective application is installed.</"
 "p>"
 msgstr ""
-"<p>Programma, ko palaiž karšu rediģēšanai. „Potlatch“ (noklusējums) ir "
+"<p>Lietotne, ko palaiž karšu rediģēšanai. „Potlatch“ (noklusējums) ir "
 "nepieciešams tīmekļa pārlūks ar „Flash“ atbalstu. Atlasot JOSM vai "
-"„Merkaartor“, pārliecinieties, ka sistēmā ir instalēta attiecīgā programma.</"
+"„Merkaartor“, pārliecinieties, ka sistēmā ir instalēta attiecīgā lietotne.</"
 "p>"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:198
@@ -12958,7 +12958,7 @@ msgstr "Īpašības"
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:1138
 msgctxt "Marble::AnnotatePlugin|"
 msgid "Untitled Ground Overlay"
-msgstr "Nenosaukts zemes pārklājums"
+msgstr "Zemes pārklājums bez nosaukuma"
 
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:1228
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:1470
@@ -13128,7 +13128,7 @@ msgstr "Attiecības"
 #: src/plugins/render/annotate/EditPolygonDialog.cpp:107
 msgctxt "Marble::EditPolygonDialog|"
 msgid "Untitled Polygon"
-msgstr "Nenosaukts poligons"
+msgstr "Poligons bez nosaukuma"
 
 #: src/plugins/render/annotate/EditPolygonDialog.cpp:271
 msgctxt "Marble::EditPolygonDialog|"
@@ -13219,7 +13219,7 @@ msgstr "Attiecības"
 #: src/plugins/render/annotate/EditPolylineDialog.cpp:100
 msgctxt "Marble::EditPolylineDialog|"
 msgid "Untitled Path"
-msgstr "Nenosaukts ceļš"
+msgstr "Ceļš bez nosaukuma"
 
 #: src/plugins/render/annotate/EditPolylineDialog.cpp:262
 msgctxt "Marble::EditPolylineDialog|"
@@ -16596,7 +16596,7 @@ msgstr "%1: %2, no %3 līdz %4"
 #: src/plugins/render/weather/WeatherItem.cpp:192
 msgctxt "WeatherItemPrivate|"
 msgid "Remove from Favorites"
-msgstr "Izņemt no iecienītajiem"
+msgstr "Noņemt no iecienītajiem"
 
 #: src/plugins/render/weather/WeatherItem.cpp:192
 msgctxt "WeatherItemPrivate|"
@@ -17906,12 +17906,10 @@ msgctxt "Marble::FITemplateFloatItem|"
 msgid "This is a template class for float items."
 msgstr "Šī ir veidnes klase peldošiem vienumiem."
 
-#~| msgid "Export Bookmarks"
 #~ msgctxt "UiBookmarkManagerDialog|"
 #~ msgid "Import Bookmarks..."
 #~ msgstr "Importēt grāmatzīmes..."
 
-#~| msgid "Export Bookmarks"
 #~ msgctxt "UiBookmarkManagerDialog|"
 #~ msgid "Export Bookmarks..."
 #~ msgstr "Eksportēt grāmatzīmes..."
@@ -17928,7 +17926,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgid "..."
 #~ msgstr "..."
 
-#~| msgid "&Configure..."
 #~ msgctxt "MapWizard|"
 #~ msgid "Change..."
 #~ msgstr "Mainīt..."
@@ -17937,7 +17934,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgid "..."
 #~ msgstr "..."
 
-#~| msgid "&Open..."
 #~ msgctxt "MovieCaptureDialog|"
 #~ msgid "Open..."
 #~ msgstr "Atvērt..."
@@ -17950,17 +17946,14 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgid "&Add..."
 #~ msgstr "&Pievienot..."
 
-#~| msgid "&Configure..."
 #~ msgctxt "RoutingSettingsWidget|"
 #~ msgid "&Configure..."
 #~ msgstr "&Konfigurēt..."
 
-#~| msgid "&Open..."
 #~ msgctxt "TourCaptureDialog|"
 #~ msgid "Open..."
 #~ msgstr "Atvērt..."
 
-#~| msgid "&Settings"
 #~ msgctxt "EclipsesBrowserDialog|"
 #~ msgid "&Settings..."
 #~ msgstr "&Iestatījumi..."
@@ -17970,298 +17963,246 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "..."
 
 #, fuzzy
-#~| msgid "Remove"
 #~ msgctxt "Bookmarks|"
 #~ msgid "Removed"
 #~ msgstr "Noņemt"
 
 #, fuzzy
-#~| msgid "Current Location"
 #~ msgctxt "CurrentPosition|"
 #~ msgid "Follow Current Position"
 #~ msgstr "Pašreizējā atrašanās vieta"
 
 #, fuzzy
-#~| msgid "Manage Bookmarks"
 #~ msgctxt "MainScreen|"
 #~ msgid "Marble Maps"
 #~ msgstr "Pārvaldīt grāmatzīmes"
 
 #, fuzzy
-#~| msgid "Settings"
 #~ msgctxt "MainScreen|"
 #~ msgid "Settings"
 #~ msgstr "Iestatījumi"
 
 #, fuzzy
-#~| msgid "Transit (Public Transport)"
 #~ msgctxt "MainScreen|"
 #~ msgid "Public Transport"
 #~ msgstr "Pilsētas (publiskais) transports"
 
 #, fuzzy
-#~| msgid "About"
 #~ msgctxt "MainScreen|"
 #~ msgid "About"
 #~ msgstr "Par"
 
 #, fuzzy
-#~| msgid "Bookmarks"
 #~ msgctxt "MainScreen|"
 #~ msgid "Bookmarks"
 #~ msgstr "Grāmatzīmes"
 
 #, fuzzy
-#~| msgid "New Profile"
 #~ msgctxt "MainScreen|"
 #~ msgid "Layer Options"
 #~ msgstr "Jauns profils"
 
 #, fuzzy
-#~| msgid "Routing"
 #~ msgctxt "MainScreen|"
 #~ msgid "Routing"
 #~ msgstr "Maršrutēšana"
 
 #, fuzzy
-#~| msgid "%1 km"
 #~ msgctxt "MainScreen|"
 #~ msgid "%1 km"
 #~ msgstr "%1 km"
 
 #, fuzzy
-#~| msgid "%1 km"
 #~ msgctxt "NavigationInfoBar|"
 #~ msgid "%1 km"
 #~ msgstr "%1 km"
 
 #, fuzzy
-#~| msgid "%1 m"
 #~ msgctxt "NavigationInfoBar|"
 #~ msgid "%1 m"
 #~ msgstr "%1 m"
 
 #, fuzzy
-#~| msgid "Transit (Public Transport)"
 #~ msgctxt "Options|"
 #~ msgid "<h4>Public Transport Layers</h4>"
 #~ msgstr "Pilsētas (publiskais) transports"
 
 #, fuzzy
-#~| msgid "Open Route"
 #~ msgctxt "OutdoorActivities|"
 #~ msgid "Hiking Routes"
 #~ msgstr "Atvērt maršrutu"
 
 #, fuzzy
-#~| msgid "bicycle rental"
 #~ msgctxt "OutdoorActivities|"
 #~ msgid "Bicycle Routes"
 #~ msgstr "velosipēdu īre"
 
 #, fuzzy
-#~| msgid "Mountain"
 #~ msgctxt "OutdoorActivities|"
 #~ msgid "Mountainbike Routes"
 #~ msgstr "Kalns"
 
 #, fuzzy
-#~| msgid "Save Route"
 #~ msgctxt "OutdoorActivities|"
 #~ msgid "Inline Skating Routes"
 #~ msgstr "Saglabāt maršrutu"
 
 #, fuzzy
-#~| msgid "Car (fastest)"
 #~ msgctxt "ProfileSelectorMenu|"
 #~ msgid "Car (fastest)"
 #~ msgstr "Automašīna (visātrāk)"
 
 #, fuzzy
-#~| msgid "Bicycle"
 #~ msgctxt "ProfileSelectorMenu|"
 #~ msgid "Bicycle"
 #~ msgstr "Velosipēds"
 
 #, fuzzy
-#~| msgid "Pedestrian"
 #~ msgctxt "ProfileSelectorMenu|"
 #~ msgid "Pedestrian"
 #~ msgstr "Kājām"
 
 #, fuzzy
-#~| msgid "rain"
 #~ msgctxt "PublicTransport|"
 #~ msgid "Train"
 #~ msgstr "lietus"
 
 #, fuzzy
-#~| msgid "tram stop"
 #~ msgctxt "PublicTransport|"
 #~ msgid "Tram"
 #~ msgstr "tramvaja pietura"
 
 #, fuzzy
-#~| msgid "Search"
 #~ msgctxt "SearchField|"
 #~ msgid "Search"
 #~ msgstr "Meklēt"
 
 #, fuzzy
-#~| msgid "Settings"
 #~ msgctxt "SettingsDialog|"
 #~ msgid "Network Settings"
 #~ msgstr "Iestatījumi"
 
 #, fuzzy
-#~| msgid "Download Region"
 #~ msgctxt "SettingsDialog|"
 #~ msgid "Download Maps via WLAN only"
 #~ msgstr "Lejupielādēt reģionu"
 
 #, fuzzy
-#~| msgid "Transit (Public Transport)"
 #~ msgctxt "SidePanel|"
 #~ msgid "Public Transport"
 #~ msgstr "Pilsētas (publiskais) transports"
 
 #, fuzzy
-#~| msgid "Routing - Marble"
 #~ msgctxt "SidePanel|"
 #~ msgid "About Marble Maps…"
 #~ msgstr "Maršrutēšana – Marble"
 
 #, fuzzy
-#~| msgid "Ctrl+O"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "Ctrl+O"
 #~ msgstr "Ctrl+O"
 
 #, fuzzy
-#~| msgid "Ctrl+S"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "Ctrl+S"
 #~ msgstr "Ctrl+S"
 
 #, fuzzy
-#~| msgid "Ctrl+C"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "Ctrl+C"
 #~ msgstr "Ctrl+C"
 
 #, fuzzy
-#~| msgid "Ctrl+E"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "Ctrl+E"
 #~ msgstr "Ctrl+E"
 
 #, fuzzy
-#~| msgid "Ctrl+Shift+F"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "Ctrl+Shift+F"
 #~ msgstr "Ctrl+Shift+F"
 
 #, fuzzy
-#~| msgid "F5"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "F5"
 #~ msgstr "F5"
 
 #, fuzzy
-#~| msgid "F1"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "F1"
 #~ msgstr "F1"
 
 #, fuzzy
-#~| msgid "Shift+F1"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "Shift+F1"
 #~ msgstr "Shift+F1"
 
 #, fuzzy
-#~| msgid "Ctrl+B"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "Ctrl+B"
 #~ msgstr "Ctrl+B"
 
 #, fuzzy
-#~| msgid "Geographic Pole"
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid "Geographic Pole"
 #~ msgstr "Ģeogrāfiskais pols"
 
 #, fuzzy
-#~| msgid "Magnetic Pole"
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid "Magnetic Pole"
 #~ msgstr "Magnētiskais pols"
 
 #, fuzzy
-#~| msgid "Airport"
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid "Airport"
 #~ msgstr "Lidosta"
 
 #, fuzzy
-#~| msgid "Shipwreck"
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid "Shipwreck"
 #~ msgstr "Kuģa vraks"
 
 #, fuzzy
-#~| msgid "Observatory"
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid "Observatory"
 #~ msgstr "Observatorija"
 
 #, fuzzy
-#~| msgid "Mountain"
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid "Mountain"
 #~ msgstr "Kalns"
 
 #, fuzzy
-#~| msgid "Volcano"
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid "Volcano"
 #~ msgstr "Vulkāns"
 
 #, fuzzy
-#~| msgid "International"
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid "International"
 #~ msgstr "Internacionāls"
 
 #, fuzzy
-#~| msgid "State"
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid "State"
 #~ msgstr "Valsts"
 
 #, fuzzy
-#~| msgid "Terrain"
 #~ msgctxt "MapWizard|"
 #~ msgid "Terrain"
 #~ msgstr "Reljefs"
 
 #, fuzzy
-#~| msgid "Coordinate Grid"
 #~ msgctxt "MapWizard|"
 #~ msgid "Coordinate Grid"
 #~ msgstr "Koordinātu tīkls"
 
 #, fuzzy
-#~| msgid "The base tile could not be downloaded."
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid "The preview image could not be downloaded."
 #~ msgstr "Neizdevās lejupielādēt pamata gabalu."
 
 #, fuzzy
-#~| msgid ""
-#~| "The base tile could not be downloaded successfully. The server replied:\n"
-#~| "\n"
-#~| "%1"
 #~ msgctxt "Marble::MapWizard|"
 #~ msgid ""
 #~ "The preview image could not be downloaded successfully. The server "
@@ -18274,466 +18215,386 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ "%1"
 
 #, fuzzy
-#~| msgid "&Add Bookmark"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "&Add Bookmark"
 #~ msgstr "Pievienot &grāmatzīmi"
 
 #, fuzzy
-#~| msgid "&Upload Map..."
 #~ msgctxt "Marble::MapViewWidget|"
 #~ msgid "&Upload Map..."
 #~ msgstr "A&ugšupielādēt karti..."
 
 #, fuzzy
-#~| msgid "File Parsing Error"
 #~ msgctxt "QObject|"
 #~ msgid "File Parsing Error"
 #~ msgstr "Faila parsēšanas kļūda"
 
 #, fuzzy
-#~| msgid "Open Route"
 #~ msgctxt "PlacemarkDialog|"
 #~ msgid "Routes"
 #~ msgstr "Atvērt maršrutu"
 
 #, fuzzy
-#~| msgid "Current Location"
 #~ msgctxt "TimeControlWidget|"
 #~ msgid "&New Date Time      :"
 #~ msgstr "Pašreizējā atrašanās vieta"
 
 #, fuzzy
-#~| msgid "Cancel"
 #~ msgctxt "MovieCaptureDialog|"
 #~ msgid "Cancel"
 #~ msgstr "Atcelt"
 
 #, fuzzy
-#~| msgid "Cancel"
 #~ msgctxt "SunControlWidget|"
 #~ msgid "Cancel"
 #~ msgstr "Atcelt"
 
 #, fuzzy
-#~| msgid "Cancel"
 #~ msgctxt "TileCreatorDialog|"
 #~ msgid "&Cancel"
 #~ msgstr "Atcelt"
 
 #, fuzzy
-#~| msgid "Cancel"
 #~ msgctxt "TimeControlWidget|"
 #~ msgid "Cancel"
 #~ msgstr "Atcelt"
 
 #, fuzzy
-#~| msgid "Cancel"
 #~ msgctxt "Marble::DownloadOsmDialog|"
 #~ msgid "Cancel"
 #~ msgstr "Atcelt"
 
 #, fuzzy
-#~| msgid "Description"
 #~ msgctxt "CacheDetailsDialog|"
 #~ msgid "Description"
 #~ msgstr "Apraksts"
 
 #, fuzzy
-#~| msgid "&Clouds"
 #~ msgctxt "CacheDetailsDialog|"
 #~ msgid "&Close"
 #~ msgstr "&Mākoņi"
 
 #, fuzzy
-#~| msgid "Cache Details for %1"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Cache Details for %1"
 #~ msgstr "Keša detaļas priekš %1"
 
 #, fuzzy
-#~| msgid "Click to open this cache's page in a browser"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Click to open this cache's page in a browser"
 #~ msgstr "Noklikšķiniet, lai atvērtu šī keša vietni pārlūkā"
 
 #, fuzzy
-#~| msgid "Size:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Size:"
 #~ msgstr "Izmērs:"
 
 #, fuzzy
-#~| msgid "Difficulty:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Difficulty:"
 #~ msgstr "Grūtība:"
 
 #, fuzzy
-#~| msgid "Terrain:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Terrain:"
 #~ msgstr "Reljefs:"
 
 #, fuzzy
-#~| msgid "Awsomeness:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Awsomeness:"
 #~ msgstr "Burvīgums:"
 
 #, fuzzy
-#~| msgid "Hidden by:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Hidden by:"
 #~ msgstr "Paslēpa:"
 
 #, fuzzy
-#~| msgid "Hidden:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Hidden:"
 #~ msgstr "Paslēpts:"
 
 #, fuzzy
-#~| msgid "Last found:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Last found:"
 #~ msgstr "Pēdējo reizi atrasts:"
 
 #, fuzzy
-#~| msgid "Tags:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Tags:"
 #~ msgstr "Tagi:"
 
 #, fuzzy
-#~| msgid "Series:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Series:"
 #~ msgstr "Sērija:"
 
 #, fuzzy
-#~| msgid "number"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "number"
 #~ msgstr "skaitlis"
 
 #, fuzzy
-#~| msgid "chirp"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "chirp"
 #~ msgstr "ziņotājs"
 
 #, fuzzy
-#~| msgid "qr code"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "qr code"
 #~ msgstr "qr kods"
 
 #, fuzzy
-#~| msgid "code phrase"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "code phrase"
 #~ msgstr "kodētā frāze"
 
 #, fuzzy
-#~| msgid "Verification:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Verification:"
 #~ msgstr "Pārbaude:"
 
 #, fuzzy
-#~| msgid "Distance:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Distance:"
 #~ msgstr "Attālums:"
 
 #, fuzzy
-#~| msgid "Distance from home:"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Distance from home:"
 #~ msgstr "Attālums no mājām:"
 
 #, fuzzy
-#~| msgid "by <em>"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "by <em>"
 #~ msgstr "autors <em>"
 
 #, fuzzy
-#~| msgid "Difficulty"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Difficulty"
 #~ msgstr "Grūtības pakāpe"
 
 #, fuzzy
-#~| msgid "Terrain"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Terrain"
 #~ msgstr "Reljefs"
 
 #, fuzzy
-#~| msgid "Awsomeness"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Awsomeness"
 #~ msgstr "Burvīgums"
 
 #, fuzzy
-#~| msgid "Size"
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Size"
 #~ msgstr "Izmērs"
 
 #, fuzzy
-#~| msgid "Last found: "
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Last found: "
 #~ msgstr "Pēdējo reizi atrasts: "
 
 #, fuzzy
-#~| msgid "User: "
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "User: "
 #~ msgstr "Lietotājs: "
 
 #, fuzzy
-#~| msgid "Type: "
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Type: "
 #~ msgstr "Tips: "
 
 #, fuzzy
-#~| msgid "Date: "
 #~ msgctxt "Marble::OpenCachingComItem|"
 #~ msgid "Date: "
 #~ msgstr "Datums: "
 
 #, fuzzy
-#~| msgid "Boat required"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Boat required"
 #~ msgstr "Nepieciešama laiva"
 
 #, fuzzy
-#~| msgid "Chirp"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Chirp"
 #~ msgstr "Ziņotājs"
 
 #, fuzzy
-#~| msgid "Diving"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Diving"
 #~ msgstr "Niršana"
 
 #, fuzzy
-#~| msgid "Exclusive"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Exclusive"
 #~ msgstr "Ekskluzīvs"
 
 #, fuzzy
-#~| msgid "Historic site"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Historic site"
 #~ msgstr "Vēsturiska vieta"
 
 #, fuzzy
-#~| msgid "Night"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Night"
 #~ msgstr "Nakts"
 
 #, fuzzy
-#~| msgid "Tree climbing"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Tree climbing"
 #~ msgstr "Kāpšana kokā"
 
 #, fuzzy
-#~| msgid "UV light"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "UV light"
 #~ msgstr "UV gaisma"
 
 #, fuzzy
-#~| msgid "Traditional Cache"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Traditional Cache"
 #~ msgstr "Tradicionālais kešs"
 
 #, fuzzy
-#~| msgid "Multi-cache"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Multi-cache"
 #~ msgstr "Multikešs"
 
 #, fuzzy
-#~| msgid "Virtual Cache"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Virtual Cache"
 #~ msgstr "Virtuālais kešs"
 
 #, fuzzy
-#~| msgid "Puzzle Cache"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Puzzle Cache"
 #~ msgstr "Mīklas kešs"
 
 #, fuzzy
-#~| msgid "Unknown Cache"
 #~ msgctxt "Marble::OpenCachingComModel|"
 #~ msgid "Unknown Cache"
 #~ msgstr "Nezināms kešs"
 
 #, fuzzy
-#~| msgid "OpenCaching.Com"
 #~ msgctxt "Marble::OpenCachingComPlugin|"
 #~ msgid "OpenCaching.Com"
 #~ msgstr "OpenCaching.Com"
 
 #, fuzzy
-#~| msgid "&OpenCaching.Com"
 #~ msgctxt "Marble::OpenCachingComPlugin|"
 #~ msgid "&OpenCaching.Com"
 #~ msgstr "&OpenCaching.Com"
 
 #, fuzzy
-#~| msgid "Shows caches from OpenCaching.com on the map."
 #~ msgctxt "Marble::OpenCachingComPlugin|"
 #~ msgid "Shows caches from OpenCaching.com on the map."
 #~ msgstr "Uz kartes parāda kešus no OpenCaching.com."
 
 #, fuzzy
-#~| msgid "Cancel"
 #~ msgctxt "BookmarkManagerDialogPrivate|"
 #~ msgid "Cancel"
 #~ msgstr "Atcelt"
 
 #, fuzzy
-#~| msgid "&Activate Plugin"
 #~ msgctxt "Marble::NotesPlugin|"
 #~ msgid "Notes Plugin"
 #~ msgstr "&Aktivizēt spraudni"
 
 #, fuzzy
-#~| msgid "%1 m"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "%1 m"
 #~ msgstr "%1 m"
 
 #, fuzzy
-#~| msgid "Car (shortest)"
 #~ msgctxt "Marble::CycleStreetsConfigWidget|"
 #~ msgid "shortest"
 #~ msgstr "Automašīna (visīsāk)"
 
 #, fuzzy
-#~| msgid "National Capital"
 #~ msgctxt "GeoDataPlacemark|"
 #~ msgid "City National Capital"
 #~ msgstr "Nacionālā galvaspilsēta"
 
 #, fuzzy
-#~| msgid "National Capital"
 #~ msgctxt "GeoDataPlacemark|"
 #~ msgid "Town National Capital"
 #~ msgstr "Nacionālā galvaspilsēta"
 
 #, fuzzy
-#~| msgid "National Capital"
 #~ msgctxt "GeoDataPlacemark|"
 #~ msgid "Village National Capital"
 #~ msgstr "Nacionālā galvaspilsēta"
 
 #, fuzzy
-#~| msgid "Inhibit Screensaver"
 #~ msgctxt "Marble::InhibitScreensaverPlugin|"
 #~ msgid "Inhibit Screensaver"
 #~ msgstr "Apstādināt ekrānsaudzētāju"
 
 #, fuzzy
-#~| msgid "&Inhibit Screensaver"
 #~ msgctxt "Marble::InhibitScreensaverPlugin|"
 #~ msgid "&Inhibit Screensaver"
 #~ msgstr "Apstād&ināt ekrānsaudzētāju"
 
 #, fuzzy
-#~| msgid "Inhibits the screensaver during turn-by-turn navigation"
 #~ msgctxt "Marble::InhibitScreensaverPlugin|"
 #~ msgid "Inhibits the screensaver during turn-by-turn navigation"
 #~ msgstr "Apstādina ekrānsaudzētāju pakāpeniskās navigācijas laikā"
 
 #, fuzzy
-#~| msgid "Current Observation"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "There is no reservation"
 #~ msgstr "Pašreizējie novērojumi"
 
 #, fuzzy
-#~| msgid "Bar"
 #~ msgctxt "GeoDataPlacemark|"
 #~ msgid "Bag"
 #~ msgstr "Bāri"
 
 #, fuzzy
-#~| msgid "Beaufort"
 #~ msgctxt "GeoDataPlacemark|"
 #~ msgid "Beauty"
 #~ msgstr "Boforta"
 
 #, fuzzy
-#~| msgid "Clear"
 #~ msgctxt "GeoDataPlacemark|"
 #~ msgid "Car"
 #~ msgstr "Notīrīt"
 
 #, fuzzy
-#~| msgid "Copy"
 #~ msgctxt "GeoDataPlacemark|"
 #~ msgid "Copy"
 #~ msgstr "Kopēt"
 
 #, fuzzy
-#~| msgid "Bookmarks"
 #~ msgctxt "GeoDataPlacemark|"
 #~ msgid "Book"
 #~ msgstr "Grāmatzīmes"
 
 #, fuzzy
-#~| msgid "Routing Profile - Marble"
 #~ msgctxt "Marble::RoutingProfileSettingsDialog|"
 #~ msgid "Routing Profile - Marble"
 #~ msgstr "Maršrutēšanas profils – Marble"
 
 #, fuzzy
-#~| msgid "Directions - Marble"
 #~ msgctxt "Marble::RoutingWidget|"
 #~ msgid "Directions - Marble"
 #~ msgstr "Virzieni – Marble"
 
 #, fuzzy
-#~| msgid "Zoom &Out"
 #~ msgctxt "RoutingPlugin|"
 #~ msgid "zoom out"
 #~ msgstr "Sa&mazināt"
 
 #, fuzzy
-#~| msgid "Zoom &In"
 #~ msgctxt "RoutingPlugin|"
 #~ msgid "zoom in"
 #~ msgstr "Pa&lielināt"
 
 #, fuzzy
-#~| msgid "New Profile"
 #~ msgctxt "RoutinoConfigWidget|"
 #~ msgid "Profile:"
 #~ msgstr "Jauns profils"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "North direction terms, see http://techbase.kde.org/Projects/Marble/"
-#~| "GeoDataCoordinatesTranslation"
-#~| msgid "*"
 #~ msgctxt ""
 #~ "GeoDataCoordinates|East direction terms, see http://techbase.kde.org/"
 #~ "Projects/Marble/GeoDataCoordinatesTranslation"
@@ -18741,10 +18602,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Z|Ziemeļi"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "North direction terms, see http://techbase.kde.org/Projects/Marble/"
-#~| "GeoDataCoordinatesTranslation"
-#~| msgid "*"
 #~ msgctxt ""
 #~ "GeoDataCoordinates|South direction terms, see http://techbase.kde.org/"
 #~ "Projects/Marble/GeoDataCoordinatesTranslation"
@@ -18752,10 +18609,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Z|Ziemeļi"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "North direction terms, see http://techbase.kde.org/Projects/Marble/"
-#~| "GeoDataCoordinatesTranslation"
-#~| msgid "*"
 #~ msgctxt ""
 #~ "GeoDataCoordinates|West direction terms, see http://techbase.kde.org/"
 #~ "Projects/Marble/GeoDataCoordinatesTranslation"
@@ -18763,10 +18616,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Z|Ziemeļi"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "North direction terms, see http://techbase.kde.org/Projects/Marble/"
-#~| "GeoDataCoordinatesTranslation"
-#~| msgid "*"
 #~ msgctxt ""
 #~ "GeoDataCoordinates|Degree symbol terms, see http://techbase.kde.org/"
 #~ "Projects/Marble/GeoDataCoordinatesTranslation"
@@ -18774,10 +18623,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Z|Ziemeļi"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "North direction terms, see http://techbase.kde.org/Projects/Marble/"
-#~| "GeoDataCoordinatesTranslation"
-#~| msgid "*"
 #~ msgctxt ""
 #~ "GeoDataCoordinates|Minutes symbol terms, see http://techbase.kde.org/"
 #~ "Projects/Marble/GeoDataCoordinatesTranslation"
@@ -18785,10 +18630,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Z|Ziemeļi"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "North direction terms, see http://techbase.kde.org/Projects/Marble/"
-#~| "GeoDataCoordinatesTranslation"
-#~| msgid "*"
 #~ msgctxt ""
 #~ "GeoDataCoordinates|Seconds symbol terms, see http://techbase.kde.org/"
 #~ "Projects/Marble/GeoDataCoordinatesTranslation"
@@ -18796,490 +18637,406 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Z|Ziemeļi"
 
 #, fuzzy
-#~| msgid "Terrain"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Terrain"
 #~ msgstr "Reljefs"
 
 #, fuzzy
-#~| msgid "Crater"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Crater"
 #~ msgstr "Krāteris"
 
 #, fuzzy
-#~| msgid "Mountain"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Mountain"
 #~ msgstr "Kalns"
 
 #, fuzzy
-#~| msgid "Volcano"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Volcano"
 #~ msgstr "Vulkāns"
 
 #, fuzzy
-#~| msgid "Geographic Pole"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Geographic Pole"
 #~ msgstr "Ģeogrāfiskais pols"
 
 #, fuzzy
-#~| msgid "Magnetic Pole"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Magnetic Pole"
 #~ msgstr "Magnētiskais pols"
 
 #, fuzzy
-#~| msgid "Crater"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Water"
 #~ msgstr "Krāteris"
 
 #, fuzzy
-#~| msgid "Tracking"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Track"
 #~ msgstr "Sekošana"
 
 #, fuzzy
-#~| msgid "hotel"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Hotel"
 #~ msgstr "viesnīca"
 
 #, fuzzy
-#~| msgid "hotel"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Motel"
 #~ msgstr "viesnīca"
 
 #, fuzzy
-#~| msgid "library"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Library"
 #~ msgstr "bibliotēka"
 
 #, fuzzy
-#~| msgid "biergarten"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Kindergarten"
 #~ msgstr "alus dārzs"
 
 #, fuzzy
-#~| msgid "college"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "College"
 #~ msgstr "koledža"
 
 #, fuzzy
-#~| msgid "school"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "School"
 #~ msgstr "skola"
 
 #, fuzzy
-#~| msgid "university"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "University"
 #~ msgstr "universitāte"
 
 #, fuzzy
-#~| msgid "Bar"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Bar"
 #~ msgstr "Bāri"
 
 #, fuzzy
-#~| msgid "biergarten"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Biergarten"
 #~ msgstr "alus dārzs"
 
 #, fuzzy
-#~| msgid "fast food"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Fast Food"
 #~ msgstr "ātrā ēdināšana"
 
 #, fuzzy
-#~| msgid "pub"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Pub"
 #~ msgstr "krogs"
 
 #, fuzzy
-#~| msgid "restaurant"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Restaurant"
 #~ msgstr "restorāns"
 
 #, fuzzy
-#~| msgid "doctor"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Doctors"
 #~ msgstr "ārsts"
 
 #, fuzzy
-#~| msgid "hospital"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Hospital"
 #~ msgstr "slimnīca"
 
 #, fuzzy
-#~| msgid "pharmacy"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Pharmacy"
 #~ msgstr "aptieka"
 
 #, fuzzy
-#~| msgid "Geostationary"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Veterinary"
 #~ msgstr "Ģeostacionārie"
 
 #, fuzzy
-#~| msgid "Clear"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Car"
 #~ msgstr "Notīrīt"
 
 #, fuzzy
-#~| msgid "cinema"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Cinema"
 #~ msgstr "kinoteātris"
 
 #, fuzzy
-#~| msgid "monument"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Monument"
 #~ msgstr "piemineklis"
 
 #, fuzzy
-#~| msgid "theatre"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Theatre"
 #~ msgstr "teātris"
 
 #, fuzzy
-#~| msgid "Speedometer"
 #~ msgctxt "GeoDataFeature|"
 #~ msgid "Cemetery"
 #~ msgstr "Ātruma mērītājs"
 
 #, fuzzy
-#~| msgid "Marble - Virtual Globe"
 #~ msgctxt "MapThemeDownloadDialog|"
 #~ msgid "Marble - Install Maps"
 #~ msgstr "Marble — virtuālais globuss"
 
 #, fuzzy
-#~| msgid "Marble Cache Files"
 #~ msgctxt "MarbleNavigationSettingsWidget|"
 #~ msgid "Marble Cache Settings"
 #~ msgstr "Marble keša faili"
 
 #, fuzzy
-#~| msgid "Import Bookmarks - Marble"
 #~ msgctxt "Marble::BookmarkManagerDialog|"
 #~ msgid "Import Bookmarks - Marble"
 #~ msgstr "Importēt grāmatzīmes – Marble"
 
 #, fuzzy
-#~| msgid "Import Bookmarks - Marble"
 #~ msgctxt "UiEditBookmarkDialog|"
 #~ msgid "Edit Bookmark - Marble"
 #~ msgstr "Importēt grāmatzīmes – Marble"
 
 #, fuzzy
-#~| msgid "Guidance Mode - Marble"
 #~ msgctxt "Marble::RoutingManager|"
 #~ msgid "Guidance Mode - Marble"
 #~ msgstr "Vadības režīms – Marble"
 
 #, fuzzy
-#~| msgid "City"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "City"
 #~ msgstr "Pilsēta"
 
 #, fuzzy
-#~| msgid "County Capital"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "County Capital"
 #~ msgstr "Grāfistes galvaspilsēta"
 
 #, fuzzy
-#~| msgid "State Capital"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "State Capital"
 #~ msgstr "Valsts galvaspilsēta"
 
 #, fuzzy
-#~| msgid "Village"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Village"
 #~ msgstr "Ciems"
 
 #, fuzzy
-#~| msgid "Mountain"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Mountain"
 #~ msgstr "Kalns"
 
 #, fuzzy
-#~| msgid "Continent"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Continent"
 #~ msgstr "Kontinents"
 
 #, fuzzy
-#~| msgid "Geographic Pole"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Geographic Pole"
 #~ msgstr "Ģeogrāfiskais pols"
 
 #, fuzzy
-#~| msgid "Magnetic Pole"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Magnetic Pole"
 #~ msgstr "Magnētiskais pols"
 
 #, fuzzy
-#~| msgid "Observatory"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Observatory"
 #~ msgstr "Observatorija"
 
 #, fuzzy
-#~| msgid "Crater"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Water"
 #~ msgstr "Krāteris"
 
 #, fuzzy
-#~| msgid "Tracking"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Track"
 #~ msgstr "Sekošana"
 
 #, fuzzy
-#~| msgid "hotel"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Hotel"
 #~ msgstr "viesnīca"
 
 #, fuzzy
-#~| msgid "hotel"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Motel"
 #~ msgstr "viesnīca"
 
 #, fuzzy
-#~| msgid "library"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Library"
 #~ msgstr "bibliotēka"
 
 #, fuzzy
-#~| msgid "biergarten"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Kindergarten"
 #~ msgstr "alus dārzs"
 
 #, fuzzy
-#~| msgid "college"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "College"
 #~ msgstr "koledža"
 
 #, fuzzy
-#~| msgid "school"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "School"
 #~ msgstr "skola"
 
 #, fuzzy
-#~| msgid "university"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "University"
 #~ msgstr "universitāte"
 
 #, fuzzy
-#~| msgid "Bar"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Bar"
 #~ msgstr "Bāri"
 
 #, fuzzy
-#~| msgid "biergarten"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Biergarten"
 #~ msgstr "alus dārzs"
 
 #, fuzzy
-#~| msgid "fast food"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Fast Food"
 #~ msgstr "ātrā ēdināšana"
 
 #, fuzzy
-#~| msgid "pub"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Pub"
 #~ msgstr "krogs"
 
 #, fuzzy
-#~| msgid "restaurant"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Restaurant"
 #~ msgstr "restorāns"
 
 #, fuzzy
-#~| msgid "doctor"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Doctors"
 #~ msgstr "ārsts"
 
 #, fuzzy
-#~| msgid "pharmacy"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Pharmacy"
 #~ msgstr "aptieka"
 
 #, fuzzy
-#~| msgid "Geostationary"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Veterinary"
 #~ msgstr "Ģeostacionārie"
 
 #, fuzzy
-#~| msgid "Bicycle"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Bicycle"
 #~ msgstr "Velosipēds"
 
 #, fuzzy
-#~| msgid "Clear"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Car"
 #~ msgstr "Notīrīt"
 
 #, fuzzy
-#~| msgid "cinema"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Cinema"
 #~ msgstr "kinoteātris"
 
 #, fuzzy
-#~| msgid "International"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Information"
 #~ msgstr "Internacionāls"
 
 #, fuzzy
-#~| msgid "monument"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Monument"
 #~ msgstr "piemineklis"
 
 #, fuzzy
-#~| msgid "theatre"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Theatre"
 #~ msgstr "teātris"
 
 #, fuzzy
-#~| msgid "Speedometer"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Cemetery"
 #~ msgstr "Ātruma mērītājs"
 
 #, fuzzy
-#~| msgid "Terrain"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Terrain"
 #~ msgstr "Reljefs"
 
 #, fuzzy
-#~| msgid "Crater"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Crater"
 #~ msgstr "Krāteris"
 
 #, fuzzy
-#~| msgid "Marble Virtual Globe"
 #~ msgctxt "Marble::MainWindow|"
 #~ msgid "Marble Virtual Globe"
 #~ msgstr "Marble virtuālais globuss"
 
 #, fuzzy
-#~| msgid "&Wikipedia"
 #~ msgctxt "Marble::Placemark|"
 #~ msgid "Wikipedia"
 #~ msgstr "&Wikipēdija"
 
 #, fuzzy
-#~| msgid "Maemo Position Provider Plugin"
 #~ msgctxt "Marble::MaemoPositionProviderPlugin|"
 #~ msgid "Maemo Position Provider Plugin"
 #~ msgstr "Maemo pozīcijas nodrošināšanas spraudnis"
 
 #, fuzzy
-#~| msgid "Maemo"
 #~ msgctxt "Marble::MaemoPositionProviderPlugin|"
 #~ msgid "Maemo"
 #~ msgstr "Maemo"
 
 #, fuzzy
-#~| msgid "Reports the GPS position of a Maemo device (e.g. Nokia N900)."
 #~ msgctxt "Marble::MaemoPositionProviderPlugin|"
 #~ msgid "Reports the GPS position of a Maemo device (e.g. Nokia N900)."
 #~ msgstr "Ziņo Maemo ierīces GPS pozīciju (piem., Nokia N900)."
 
 #, fuzzy
-#~| msgid "Graphics System Change"
 #~ msgctxt "MarbleViewSettingsWidget|"
 #~ msgid "G&raphics system:"
 #~ msgstr "Grafiskās sistēmas maiņa"
 
 #, fuzzy
-#~| msgid "Open"
 #~ msgctxt "MarbleViewSettingsWidget|"
 #~ msgid "OpenGL"
 #~ msgstr "Atvērt"
 
 #, fuzzy
-#~| msgid "Native"
 #~ msgctxt "Marble::QtMarbleConfigDialog|"
 #~ msgid "Native"
 #~ msgstr "Sistēmas"
 
 #, fuzzy
-#~| msgid "Native (X11)"
 #~ msgctxt "Marble::QtMarbleConfigDialog|"
 #~ msgid "Native (X11)"
 #~ msgstr "Sistēmas (X11)"
 
 #, fuzzy
-#~| msgid "Native (Mac OS X Core Graphics)"
 #~ msgctxt "Marble::QtMarbleConfigDialog|"
 #~ msgid "Native (Mac OS X Core Graphics)"
 #~ msgstr "Sistēmas (Mac OS X Core Graphics)"
 
 #, fuzzy
-#~| msgid "Graphics System Change"
 #~ msgctxt "Marble::QtMarbleConfigDialog|"
 #~ msgid "Graphics System Change"
 #~ msgstr "Grafiskās sistēmas maiņa"
 
 #, fuzzy
-#~| msgid ""
-#~| "You have decided to run Marble with a different graphics system.\n"
-#~| "For this change to become effective, Marble has to be restarted.\n"
-#~| "Please close the application and start Marble again."
 #~ msgctxt "Marble::QtMarbleConfigDialog|"
 #~ msgid ""
 #~ "You have decided to run Marble with a different graphics system.\n"
@@ -19343,31 +19100,26 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "D"
 
 #, fuzzy
-#~| msgid "m"
 #~ msgctxt "means meter"
 #~ msgid "m"
 #~ msgstr "m"
 
 #, fuzzy
-#~| msgid "km"
 #~ msgctxt "means kilometers"
 #~ msgid "km"
 #~ msgstr "km"
 
 #, fuzzy
-#~| msgid "ft"
 #~ msgctxt "means feet"
 #~ msgid "ft"
 #~ msgstr "ft"
 
 #, fuzzy
-#~| msgid "mi"
 #~ msgctxt "means miles"
 #~ msgid "mi"
 #~ msgstr "mi"
 
 #, fuzzy
-#~| msgid "m"
 #~ msgctxt "means nautical miles"
 #~ msgid "nm"
 #~ msgstr "m"
@@ -19416,13 +19168,11 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "tips"
 
 #, fuzzy
-#~| msgid "Weather"
 #~ msgctxt "Name of a satellite group"
 #~ msgid "Weather"
 #~ msgstr "Laikapstākļi"
 
 #, fuzzy
-#~| msgid "Other"
 #~ msgctxt "Name of a satellite group"
 #~ msgid "Other"
 #~ msgstr "Cits"
@@ -19432,17 +19182,14 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Vēja virziens: %4\n"
 
 #, fuzzy
-#~| msgid "Please specify a map title."
 #~ msgid "Please specify a name url this link."
 #~ msgstr "Lūdzu, norādiet kartes nosaukumu."
 
 #, fuzzy
-#~| msgid "Remove Item"
 #~ msgid "Remove item"
 #~ msgstr "Izņemt ierakstu"
 
 #, fuzzy
-#~| msgid "All Supported Files (*.txt *.msc)"
 #~ msgid "Supported video (*.mp4 *.webm *.ogg)"
 #~ msgstr "Visi atbalstītie faili (*.txt *.msc)"
 
@@ -19453,7 +19200,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Inicializē pašreizējās vietas servisu..."
 
 #, fuzzy
-#~| msgid "Delete"
 #~ msgid "Merge Nodes"
 #~ msgstr "Dzēst"
 
@@ -19461,7 +19207,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Visi atbalstītie faili (*.kml);;KML fails (*.kml)"
 
 #, fuzzy
-#~| msgid "Add Polygon"
 #~ msgid "Remove Polygon"
 #~ msgstr "Pievienot daudzstūri"
 
@@ -19618,10 +19363,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ "\">http://www.celestrak.com</a>"
 
 #, fuzzy
-#~| msgid ""
-#~| "All Supported Files (*.gpx *.kml *.pnt *.osm);;GPS Data (*.gpx);;Google "
-#~| "Earth KML (*.kml);;Micro World Database II (*.pnt);;OpenStreetMap Data "
-#~| "(*.osm)"
 #~ msgid ""
 #~ "All Supported Files (*.gpx *.kml *.log *.osm *.pnt *.shp);;GPS Data (*."
 #~ "gpx);;Google Earth KML (*.kml);;TangoGPS Log File (*.log);;OpenStreetmap "
@@ -19644,7 +19385,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Kml parsētājs"
 
 #, fuzzy
-#~| msgid "Gpx Parser"
 #~ msgid "Shp Parser"
 #~ msgstr "Gpx parsētājs"
 
@@ -19652,7 +19392,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "Saņem maršrutus no gosmore"
 
 #, fuzzy
-#~| msgid "Version %1"
 #~ msgid "Head on %1"
 #~ msgstr "Versija %1"
 
@@ -19672,7 +19411,6 @@ msgstr "Šī ir veidnes klase peldošiem vienumiem."
 #~ msgstr "OSM Nominatim"
 
 #, fuzzy
-#~| msgid "Create GeoDataDocument from Gpx Files"
 #~ msgid "Create GeoDataDocument from TangoGPS .log Files"
 #~ msgstr "Izveidot GeoDataDocument no Gpx failiem"
 
