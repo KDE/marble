@@ -62,7 +62,7 @@
         "Description[sv]": "Slå upp platser i OpenStreetMap med Marble",
         "Description[tr]": "Bilye ile yerlere OpenStreetMap kullanarak bakın",
         "Description[uk]": "Пошук місць на картах OpenStreetMap за допомогою Marble",
-        "Description[uz]": "Marble yordamida OpenStreetMap'dan joylarni qidiriş",
+        "Description[uz]": "Marble yordamida OpenStreetMapdan joylarni qidiriş",
         "Description[zh_CN]": "用 Marble 查找 OpenStreetMap 中的位置",
         "EnabledByDefault": true,
         "Icon": "marble",
