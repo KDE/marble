@@ -121,7 +121,7 @@ msgstr "Guillaume Martres"
 #: kdemain.cpp:101
 #, kde-format
 msgid "Satellites"
-msgstr "Sunʼiy yoldoşlar"
+msgstr "Sunʼiy yöldoşlar"
 
 #: kdemain.cpp:102 kdemain.cpp:120
 #, kde-format
@@ -131,7 +131,7 @@ msgstr "Rene Kuettner"
 #: kdemain.cpp:102
 #, kde-format
 msgid "Satellites, Eclipses"
-msgstr "Sunʼiy yoldoşlar, Tutilişlar"
+msgstr "Sunʼiy yöldoşlar, Tutilişlar"
 
 #: kdemain.cpp:103
 #, kde-format
@@ -259,7 +259,7 @@ msgid ""
 "ESA Summer of Code in Space 2012 Project: Visualization of planetary "
 "satellites"
 msgstr ""
-"ESA Summer of Code in Space 2012 loyihasi: Sayyora sunʼiy yoldoşlarini "
+"ESA Summer of Code in Space 2012 loyihasi: Sayyora sunʼiy yöldoşlarini "
 "vizuallaştiriş"
 
 #: kdemain.cpp:125
@@ -267,7 +267,7 @@ msgstr ""
 msgid ""
 "ESA Summer of Code in Space 2011 Project: Visualization of Satellite Orbits"
 msgstr ""
-"ESA Summer of Code in Space 2011 loyihasi: Sunʼiy yoldoş orbitalarini "
+"ESA Summer of Code in Space 2011 loyihasi: Sunʼiy yöldoş orbitalarini "
 "vizuallaştiriş"
 
 #: kdemain.cpp:130
@@ -288,7 +288,7 @@ msgstr "Daniel Marth"
 #: kdemain.cpp:135
 #, kde-format
 msgid "Google Summer of Code 2011 Project: Marble Touch on MeeGo"
-msgstr "Google Summer of Code 2011 loyihasi: MeeGo’da Marble Touch"
+msgstr "Google Summer of Code 2011 loyihasi: MeeGoda Marble Touch"
 
 #: kdemain.cpp:138
 #, kde-format
@@ -616,7 +616,7 @@ msgid ""
 "Special thanks for providing an important source of inspiration by creating "
 "Marble's predecessor \"Kartographer\"."
 msgstr ""
-"Marble’ning ötmişdoşi \"Kartographer\"ni yaratiş orqali muhim ilhom manbaini "
+"Marblening ötmişdoşi \"Kartographer\"ni yaratiş orqali muhim ilhom manbaini "
 "taqdim etgani uçun alohida minnatdorlik."
 
 #: kdemain.cpp:239
@@ -1000,7 +1000,7 @@ msgstr "&Bulutlar"
 #, kde-format
 msgctxt "Action for sun control dialog"
 msgid "S&un Control..."
-msgstr "Q&uyoshni boşqariş..."
+msgstr "Q&uyoşni boşqariş..."
 
 #: marble_part.cpp:776
 #, kde-format

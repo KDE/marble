@@ -32,7 +32,7 @@ msgid ""
 "astrogeology.usgs.gov\">USGS Astrogeology Research Program</a></p>"
 msgstr ""
 "<p>Oy.</p><p>Xarita Clementine Oy missiyasi maʼlumotlariga (UVVIS Basemap "
-"Mosaic) asoslanğan. Mualliflar: NASA/SDIO, <a href=\"http://astrogeology."
+"Mosaic) asoslangan. Mualliflar: NASA/SDIO, <a href=\"http://astrogeology."
 "usgs.gov\">USGS Astrogeology Research Program</a> ruxsati bilan</p>"
 
 #. file data/maps/moon/clementine/clementine.dgml:111
@@ -143,7 +143,7 @@ msgstr "Inson qöngan joy"
 #. file data/maps/moon/clementine/clementine.dgml:125
 msgctxt "DGML|"
 msgid "Robotic rover"
-msgstr "Robotlaştirilğan rover"
+msgstr "Robotlaştirilgan rover"
 
 #. file data/maps/moon/clementine/clementine.dgml:129
 msgctxt "DGML|"
@@ -640,7 +640,7 @@ msgstr "Relyef"
 #. file data/maps/earth/srtm/srtm.dgml:306
 msgctxt "DGML|"
 msgid "Elevation"
-msgstr "Balandlik burçagi"
+msgstr "Balandlik"
 
 #. file data/maps/earth/srtm/srtm.dgml:260
 #. ----------
@@ -777,8 +777,8 @@ msgid ""
 "<p>A <i>global roadmap</i> created by the OpenStreetMap (OSM) project.</"
 "p><p>OSM is an open community which creates free editable maps.</p>"
 msgstr ""
-"<p>OpenStreetMap (OSM) loyihasi tomonidan yaratilğan <i>global yöl xaritasi</"
-"i>.</p><p>OSM — erkin tahrirlanadiğan xaritalarni yaratuvçi oçiq "
+"<p>OpenStreetMap (OSM) loyihasi tomonidan yaratilgan <i>global yöl xaritasi</"
+"i>.</p><p>OSM — erkin tahrirlanadigan xaritalarni yaratuvçi oçiq "
 "hamjamiyatdir.</p>"
 
 #. file data/maps/earth/vectorosm-dev/vectorosm-dev.dgml:85
@@ -817,9 +817,9 @@ msgid ""
 "p><p>OSM is an open community which creates free editable maps. The OSM data "
 "was rendered using Mapnik.</p>"
 msgstr ""
-"<p>OpenStreetMap (OSM) loyihasi tomonidan yaratilğan <i>global yöl xaritasi</"
-"i>.</p><p>OSM — erkin tahrirlanadiğan xaritalarni yaratuvçi oçiq "
-"hamjamiyatdir. OSM maʼlumotlari Mapnik yordamida vizualizatsiya qilinğan.</p>"
+"<p>OpenStreetMap (OSM) loyihasi tomonidan yaratilgan <i>global yöl xaritasi</"
+"i>.</p><p>OSM — erkin tahrirlanadigan xaritalarni yaratuvçi oçiq "
+"hamjamiyatdir. OSM maʼlumotlari Mapnik yordamida vizualizatsiya qilingan.</p>"
 
 #. file data/maps/earth/vectorosm/vectorosm.dgml:105
 msgctxt "DGML|"
@@ -1530,8 +1530,8 @@ msgid ""
 "<p>An <i>empty globe</i> used as a base to load and view .osm files (offline "
 "maps).</p>"
 msgstr ""
-"<p>Oflayn xaritalar (.osm fayllari) ni yuklaş va köriş uçun asos sifatida "
-"işlatiladiğan <i>boş globus</i>.</p>"
+"<p>Oflayn xaritalar (.osm fayllarini) yuklaş va köriş uçun asos sifatida "
+"işlatiladigan <i>boş globus</i>.</p>"
 
 #. file data/maps/earth/openstreetmap/openstreetmap.dgml:12
 msgctxt "DGML|"
@@ -1569,7 +1569,7 @@ msgid ""
 "Earth. <i>Credits: Germanisches Nationalmuseum, Nuremberg, License: CC BY-SA "
 "3.0.</i></p>"
 msgstr ""
-"<p>Martin Behaimning <i>Erdapfel</i> globusi Yerning saqlanib qolğan eng "
+"<p>Martin Behaimning <i>Erdapfel</i> globusi Yerning saqlanib qolgan eng "
 "qadimgi globusidir. <i>Mualliflar: Germanisches Nationalmuseum, Nuremberg, "
 "Litsenziya: CC BY-SA 3.0.</i></p>"
 
@@ -1618,21 +1618,21 @@ msgstr "Aniq qirğoq çiziği"
 #. file data/maps/earth/precip-july/precip-july.dgml:11
 msgctxt "DGML|"
 msgid "Precipitation (July)"
-msgstr "Yoğinğarçilik (Iyul)"
+msgstr "Yoğingarçilik (Iyul)"
 
 #. file data/maps/earth/precip-july/precip-july.dgml:21
 msgctxt "DGML|"
 msgid ""
 "A map which shows the average precipitation (rain/snow/hail/etc) in July."
 msgstr ""
-"Iyul oyidagi örtaça yoğinğarçilikni (yomğir/qor/döl va b.) körsatuvçi xarita."
+"Iyul oyidagi örtaça yoğingarçilikni (yomğir/qor/döl va b.) körsatuvçi xarita."
 
 #. file data/maps/earth/precip-july/precip-july.dgml:229
 #. ----------
 #. file data/maps/earth/precip-dec/precip-dec.dgml:228
 msgctxt "DGML|"
 msgid "Precipitation"
-msgstr "Yoğinğarçilik"
+msgstr "Yoğingarçilik"
 
 #. file data/maps/earth/precip-july/precip-july.dgml:233
 #. ----------
@@ -1700,12 +1700,12 @@ msgstr "1024 mm yoki köproq"
 #. file data/maps/earth/precip-dec/precip-dec.dgml:11
 msgctxt "DGML|"
 msgid "Precipitation (December)"
-msgstr "Yoğinğarçilik (Dekabr)"
+msgstr "Yoğingarçilik (Dekabr)"
 
 #. file data/maps/earth/precip-dec/precip-dec.dgml:21
 msgctxt "DGML|"
 msgid "A map which shows the average precipitation in December."
-msgstr "Dekabr oyidagi örtaça yoğinğarçilikni körsatuvçi xarita."
+msgstr "Dekabr oyidagi örtaça yoğingarçilikni körsatuvçi xarita."
 
 #. file data/maps/earth/schagen1689/schagen1689.dgml:11
 msgctxt "DGML|"
@@ -1757,8 +1757,8 @@ msgstr "Sentinel2 sunʼiy yöldoş xaritasi"
 msgctxt "DGML|"
 msgid "<p>A <i>satellite map</i> based on ESA's Sentinel 2 mission.</p>"
 msgstr ""
-"<p>ESA ning Sentinel 2 missiyasiga asoslanğan <i>sunʼiy yöldoş xaritasi</i>."
-"</p>"
+"<p>ESAning Sentinel 2 missiyasiga asoslangan <i>sunʼiy yöldoş xaritasi</i>.</"
+"p>"
 
 #. file data/maps/earth/temp-dec/temp-dec.dgml:11
 msgctxt "DGML|"
@@ -1782,8 +1782,8 @@ msgid ""
 "\"Blue Marble Next Generation\" pictures. Credits: NASA's Earth Observatory</"
 "p>"
 msgstr ""
-"<p>Koinotdan körinğan Yer.</p><p>Xarita NASA ning gözal \"Blue Marble Next "
-"Generation\" tasvirlariga asoslanğan. Mualliflar: NASA ning Yer "
+"<p>Koinotdan köringan Yer.</p><p>Xarita NASAning gözal \"Blue Marble Next "
+"Generation\" tasvirlariga asoslangan. Mualliflar: NASAning Yer "
 "observatoriyasi</p>"
 
 #. file data/maps/earth/bluemarble/bluemarble.dgml:252
@@ -2359,7 +2359,7 @@ msgstr "&Oçiş..."
 #: src/apps/marble-qt/QtMainWindow.cpp:267
 msgctxt "Marble::MainWindow|"
 msgid "Open a file for viewing on Marble"
-msgstr "Marble da köriş uçun faylni oçiş"
+msgstr "Marbleda köriş uçun faylni oçiş"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:270
 msgctxt "Marble::MainWindow|"
@@ -2441,7 +2441,7 @@ msgstr "Xaritani &tahrirlaş..."
 #: src/apps/marble-qt/QtMainWindow.cpp:304
 msgctxt "Marble::MainWindow|"
 msgid "Edit the current map region in an external editor"
-msgstr "Joriy xarita hududini taşqi tahrirlağiçda tahrirlaş"
+msgstr "Joriy xaritani taşqi tahrirlagiçda tahrirlaş"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:308
 msgctxt "Marble::MainWindow|"
@@ -2466,7 +2466,7 @@ msgstr "Globus filmini yozib olişni töxtatiş"
 #: src/apps/marble-qt/QtMainWindow.cpp:320
 msgctxt "Marble::MainWindow|"
 msgid "&Configure Marble"
-msgstr "Marble ni &moslaş"
+msgstr "Marbleni &moslaş"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:321
 msgctxt "Marble::MainWindow|"
@@ -2801,7 +2801,7 @@ msgstr "Faylni oçiş"
 #: src/apps/marble-qt/QtMainWindow.cpp:989
 msgctxt "Marble::MainWindow|"
 msgid "&Angle Display Unit"
-msgstr "&Burçakni körsatiş birliği"
+msgstr "&Burçakni körsatiş birligi"
 
 #: src/apps/marble-qt/QtMainWindow.cpp:1221
 msgctxt "Marble::MainWindow|"
@@ -2816,7 +2816,7 @@ msgstr "Marble - Virtual globus"
 #: src/apps/marble-ui/ControlView.cpp:263
 msgctxt "Marble::ControlView|"
 msgid "Default (Resizable)"
-msgstr "Standart (Ölçami özgaradiğan)"
+msgstr "Standart (Ölçami özgaradigan)"
 
 #: src/apps/marble-ui/ControlView.cpp:272
 #, qt-format
@@ -2876,7 +2876,7 @@ msgstr ""
 msgctxt "Marble::ControlView|"
 msgid "Caution: Driving instructions may be incomplete or inaccurate."
 msgstr ""
-"Ogohlantiriş: Haydaş körsatmalari töliq bölmasliği yoki notöğri bölişi "
+"Ogohlantiriş: Haydaş körsatmalari töliq bölmasligi yoki notöğri bölişi "
 "mumkin."
 
 #: src/apps/marble-ui/ControlView.cpp:469
@@ -2886,8 +2886,8 @@ msgid ""
 "suggested route not to be the most expedient or safest route to your "
 "destination."
 msgstr ""
-"Yöl qurilişi, ob-havo va boşqa kutilmagan omillar uşbu taklif qilinğan "
-"yönaliş manzilingizga eng qulay yoki eng xavfsiz yöl bölmasliğiga olib "
+"Yöl qurilişi, ob-havo va boşqa kutilmagan omillar uşbu taklif qilingan "
+"yönaliş manzilingizga eng qulay yoki eng xavfsiz yöl bölmasligiga olib "
 "kelişi mumkin."
 
 #: src/apps/marble-ui/ControlView.cpp:471
@@ -2902,13 +2902,13 @@ msgid ""
 "Unable to start the external editor. Check that %1 is installed or choose a "
 "different external editor in the settings dialog."
 msgstr ""
-"Taşqi tahrirlağiçni işga tuşirib bölmadi. %1 örnatilganligini tekşiring yoki "
-"moslamalar oynasida boşqa taşqi tahrirlağiçni tanlang."
+"Taşqi tahrirlagiçni işga tuşirib bölmadi. %1 örnatilganligini tekşiring yoki "
+"moslamalar oynasida boşqa taşqi tahrirlagiçni tanlang."
 
 #: src/apps/marble-ui/ControlView.cpp:557
 msgctxt "Marble::ControlView|"
 msgid "Cannot start external editor"
-msgstr "Taşqi tahrirlağiçni işga tuşirib bölmadi"
+msgstr "Taşqi tahrirlagiçni işga tuşirib bölmadi"
 
 #: src/apps/marble-ui/ControlView.cpp:574
 msgctxt "Marble::ControlView|"
@@ -2991,7 +2991,7 @@ msgstr "&Sozlaş..."
 #: src/lib/marble/AddLinkDialog.cpp:62
 msgctxt "Marble::AddLinkDialog|"
 msgid "No URL specified"
-msgstr "URL manzil körsatilmağan"
+msgstr "URL manzil körsatilmagan"
 
 #: src/lib/marble/AddLinkDialog.cpp:62
 msgctxt "Marble::AddLinkDialog|"
@@ -3045,7 +3045,7 @@ msgid ""
 "The folder %1 is not empty. Removing it will delete all bookmarks it "
 "contains. Are you sure you want to delete the folder?"
 msgstr ""
-"%1 jildi boş emas. Uni olib taşlaş uning içidaği barça xatçöplarni öçiradi. "
+"%1 jildi boş emas. Uni olib taşlaş uning içidagi barça xatçöplarni öçiradi. "
 "Jildni öçirişga işonçingiz komilmi?"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:181
@@ -3099,12 +3099,12 @@ msgstr "Xatçöplarni import qiliş"
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "The file contains a bookmark that already exists among your Bookmarks."
 msgstr ""
-"Faylda sizning Xatçöplaringiz orasida allaqaçon mavjud bölğan xatçöp bor."
+"Faylda sizning Xatçöplaringiz orasida allaqaçon mavjud bölgan xatçöp bor."
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:466
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "Imported bookmark"
-msgstr "Import qilinğan xatçöp"
+msgstr "Import qilingan xatçöp"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:467
 msgctxt "BookmarkManagerDialogPrivate|"
@@ -3114,7 +3114,7 @@ msgstr "Mavjud xatçöp"
 #: src/lib/marble/BookmarkManagerDialog.cpp:468
 msgctxt "BookmarkManagerDialogPrivate|"
 msgid "Do you want to replace the existing bookmark with the imported one?"
-msgstr "Mavjud xatçöpni import qilinğani bilan almaştirmoqçimisiz?"
+msgstr "Mavjud xatçöpni import qilingani bilan almaştirmoqçimisiz?"
 
 #: src/lib/marble/BookmarkManagerDialog.cpp:482
 msgctxt "BookmarkManagerDialogPrivate|"
@@ -3273,7 +3273,7 @@ msgid ""
 "A bookmark on this device conflicts with a cloud bookmark. Which one do you "
 "want to keep?"
 msgstr ""
-"Uşbu qurilmadaği xatçöp bulutli xatçöp bilan ziddiyatga kelmoqda. Qaysi "
+"Uşbu qurilmadagi xatçöp bulutli xatçöp bilan ziddiyatga kelmoqda. Qaysi "
 "birini saqlab qolmoqçisiz?"
 
 #: src/lib/marble/cloudsync/ConflictDialog.cpp:176
@@ -3468,7 +3468,7 @@ msgctxt ""
 "on map."
 msgid "Select the method to use to re-center your GPS location on map."
 msgstr ""
-"Xaritada GPS joylaşuvingizni qayta markazlaştiriş uçun işlatiladiğan usulni "
+"Xaritada GPS joylaşuvingizni qayta markazlaştiriş uçun işlatiladigan usulni "
 "tanlang."
 
 #: src/lib/marble/CurrentLocationWidget.ui:154
@@ -3490,7 +3490,7 @@ msgstr "Markazda saqlaş"
 #: src/lib/marble/CurrentLocationWidget.ui:175
 msgctxt "CurrentLocationWidget|Auto center when required"
 msgid "When required"
-msgstr "Kerak bölğanda"
+msgstr "Kerak bölganda"
 
 #: src/lib/marble/CurrentLocationWidget.ui:186
 msgctxt "CurrentLocationWidget|Auto Zoom to appropriate zoom level"
@@ -3904,7 +3904,7 @@ msgctxt ""
 "Marble::Placemark|A dormant volcano that will erupt at some point in the "
 "future."
 msgid "Dormant"
-msgstr "Uxlayotğan"
+msgstr "Uxlayotgan"
 
 #: src/lib/marble/declarative/Placemark.cpp:317
 msgctxt ""
@@ -4324,7 +4324,7 @@ msgstr "Öz-öziga xizmat körsatiş yöq"
 #: src/lib/marble/declarative/Placemark.cpp:460
 msgctxt "Marble::Placemark|"
 msgid "Automated"
-msgstr "Avtomatlaştirilğan"
+msgstr "Avtomatlaştirilgan"
 
 #: src/lib/marble/declarative/Placemark.cpp:461
 msgctxt "Marble::Placemark|"
@@ -4372,12 +4372,12 @@ msgstr "Ijtimoiy taʼminot xizmatlari"
 msgctxt "Marble::Placemark|"
 msgid "Employment and workshops for offenders and people with disabilities"
 msgstr ""
-"Huquqbuzarlar va nogironligi bölğan şaxslar uçun bandlik va ustaxonalar"
+"Huquqbuzarlar va nogironligi bölgan şaxslar uçun bandlik va ustaxonalar"
 
 #: src/lib/marble/declarative/Placemark.cpp:480
 msgctxt "Marble::Placemark|"
 msgid "Pre-packaged food for free or below market price"
-msgstr "Bepul yoki bozor narxidan past qadoqlanğan oziq-ovqat"
+msgstr "Bepul yoki bozor narxidan past qadoqlangan oziq-ovqat"
 
 #: src/lib/marble/declarative/Placemark.cpp:484
 msgctxt "Marble::Placemark|"
@@ -4402,12 +4402,12 @@ msgstr "Bolalar uçun"
 #: src/lib/marble/declarative/Placemark.cpp:492
 msgctxt "Marble::Placemark|"
 msgid "For people with physical disabilities"
-msgstr "Jismoniy nogironligi bölğan şaxslar uçun"
+msgstr "Jismoniy nogironligi bölgan şaxslar uçun"
 
 #: src/lib/marble/declarative/Placemark.cpp:493
 msgctxt "Marble::Placemark|"
 msgid "For those who suffer of a disease"
-msgstr "Kasallikdan aziyat çekayotğanlar uçun"
+msgstr "Kasallikdan aziyat çekayotganlar uçun"
 
 #: src/lib/marble/declarative/Placemark.cpp:494
 msgctxt "Marble::Placemark|"
@@ -4427,7 +4427,7 @@ msgstr "Voyaga yetmaganlar uçun"
 #: src/lib/marble/declarative/Placemark.cpp:500
 msgctxt "Marble::Placemark|"
 msgid "For those with mental/psychological problems"
-msgstr "Ruhiy/psixologik muammolari bölğanlar uçun"
+msgstr "Ruhiy/psixologik muammolari bölganlar uçun"
 
 #: src/lib/marble/declarative/Placemark.cpp:501
 msgctxt "Marble::Placemark|"
@@ -4541,7 +4541,7 @@ msgstr "Patrul qilinmaydi"
 #: src/lib/marble/declarative/Placemark.cpp:545
 msgctxt "Marble::Placemark|"
 msgid "Groomed for classic style nordic or downhill skiing"
-msgstr "Klassik uslubdagi şimoliy yoki toğ çangisi uçun tayyorlanğan"
+msgstr "Klassik uslubdagi şimoliy yoki toğ çangisi uçun tayyorlangan"
 
 #: src/lib/marble/declarative/Placemark.cpp:546
 msgctxt "Marble::Placemark|"
@@ -4551,18 +4551,18 @@ msgstr "Mogul trassasi"
 #: src/lib/marble/declarative/Placemark.cpp:547
 msgctxt "Marble::Placemark|"
 msgid "Groomed for free style or skating"
-msgstr "Erkin uslub yoki konkida uçiş uçun tayyorlanğan"
+msgstr "Erkin uslub yoki konkida uçiş uçun tayyorlangan"
 
 #: src/lib/marble/declarative/Placemark.cpp:551
 #: src/lib/marble/declarative/Placemark.cpp:555
 msgctxt "Marble::Placemark|"
 msgid "Groomed for classic and free style skiing"
-msgstr "Klassik va erkin uslubdagi çangi uçiş uçun tayyorlanğan"
+msgstr "Klassik va erkin uslubdagi çangi uçiş uçun tayyorlangan"
 
 #: src/lib/marble/declarative/Placemark.cpp:556
 msgctxt "Marble::Placemark|"
 msgid "Groomed by a smaller snowmobile"
-msgstr "Kiçikroq qor avtomobili bilan tekislanğan"
+msgstr "Kiçikroq qor avtomobili bilan tekislangan"
 
 #: src/lib/marble/declarative/Placemark.cpp:557
 msgctxt "Marble::Placemark|"
@@ -4869,7 +4869,7 @@ msgstr "AQŞ yönalişi"
 #: src/lib/marble/DownloadRegionDialog.cpp:130
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Visible region"
-msgstr "Körinadiğan hudud"
+msgstr "Körinadigan hudud"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:132
 msgctxt "Marble::DownloadRegionDialog|"
@@ -4884,7 +4884,7 @@ msgstr "Yönalişni yuklab oliş"
 #: src/lib/marble/DownloadRegionDialog.cpp:136
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Enabled when a route exists"
-msgstr "Yönaliş mavjud bölğanda yoqiladi"
+msgstr "Yönaliş mavjud bölganda yoqiladi"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:149
 msgctxt "Marble::DownloadRegionDialog|"
@@ -4899,7 +4899,7 @@ msgstr "Tanlaş usuli"
 #: src/lib/marble/DownloadRegionDialog.cpp:189
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Number of tiles to download:"
-msgstr "Yuklab olinadiğan plitkalar soni:"
+msgstr "Yuklab olinadigan plitkalar soni:"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:238
 msgctxt "Marble::DownloadRegionDialog|"
@@ -4909,7 +4909,7 @@ msgstr "Hududni yuklab oliş"
 #: src/lib/marble/DownloadRegionDialog.cpp:240
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Tile type to be downloaded:"
-msgstr "Yuklab olinadiğan plitka turi:"
+msgstr "Yuklab olinadigan plitka turi:"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:242
 msgctxt "Marble::DownloadRegionDialog|"
@@ -4924,7 +4924,7 @@ msgstr "Vektor plitkalari"
 #: src/lib/marble/DownloadRegionDialog.cpp:244
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Allows selection between layer types that are visibly being rendered."
-msgstr "Körinib turğan qatlam turlari orasida tanlaş imkonini beradi."
+msgstr "Körinib turgan qatlam turlari orasida tanlaş imkonini beradi."
 
 #: src/lib/marble/DownloadRegionDialog.cpp:491
 #, qt-format
@@ -4937,7 +4937,7 @@ msgstr[1] "Yuklab oliş uçun %n ta plitka çeklovi mavjud."
 #: src/lib/marble/DownloadRegionDialog.cpp:497
 msgctxt "Marble::DownloadRegionDialog|"
 msgid "Approximate size of the tiles to be downloaded"
-msgstr "Yuklab olinadiğan plitkalarning taxminiy hajmi"
+msgstr "Yuklab olinadigan plitkalarning taxminiy hajmi"
 
 #: src/lib/marble/DownloadRegionDialog.cpp:501
 #, qt-format
@@ -5034,7 +5034,7 @@ msgstr "Munosabatlar"
 #: src/lib/marble/EditPlacemarkDialog.cpp:157
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "Elevation"
-msgstr "Balandlik burçagi"
+msgstr "Balandlik"
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:350
 msgctxt "Marble::EditPlacemarkDialog|"
@@ -5049,7 +5049,7 @@ msgstr "Iltimos, uşbu joy belgisi uçun nom körsating."
 #: src/lib/marble/EditPlacemarkDialog.cpp:352
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "No ID specified"
-msgstr "ID körsatilmağan"
+msgstr "ID körsatilmagan"
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:352
 msgctxt "Marble::EditPlacemarkDialog|"
@@ -5069,7 +5069,7 @@ msgstr "Iltimos, uşbu joy belgisi uçun töğri ID körsating."
 #: src/lib/marble/EditPlacemarkDialog.cpp:356
 msgctxt "Marble::EditPlacemarkDialog|"
 msgid "No image specified"
-msgstr "Rasm körsatilmağan"
+msgstr "Rasm körsatilmagan"
 
 #: src/lib/marble/EditPlacemarkDialog.cpp:356
 msgctxt "Marble::EditPlacemarkDialog|"
@@ -5182,12 +5182,12 @@ msgstr "dengiz sathidan yuqorida"
 #: src/lib/marble/ExternalEditor.ui:14
 msgctxt "ExternalEditor|"
 msgid "External Map Editor Selection"
-msgstr "Taşqi xarita tahrirlağiçini tanlaş"
+msgstr "Taşqi xarita tahrirlagiçini tanlaş"
 
 #: src/lib/marble/ExternalEditor.ui:22
 msgctxt "ExternalEditor|"
 msgid "External Map Editor"
-msgstr "Taşqi xarita tahrirlağiçi"
+msgstr "Taşqi xarita tahrirlagiçi"
 
 #: src/lib/marble/ExternalEditor.ui:30
 msgctxt "ExternalEditor|"
@@ -5212,15 +5212,15 @@ msgid ""
 "future. If you want to alter the default map editor later, you can do so in "
 "the Marble Settings."
 msgstr ""
-"Keyingi safar yana xarita tahrirlağiçini tanlaş söralişi uçun öçiring. Aks "
+"Keyingi safar yana xarita tahrirlagiçini tanlaş söralişi uçun öçiring. Aks "
 "holda, tanlovingiz eslab qolinadi va kelajakda avtomatik ravişda işlatiladi. "
-"Agar keyinroq standart xarita tahrirlağiçini özgartirmoqçi bölsangiz, buni "
+"Agar keyinroq standart xarita tahrirlagiçini özgartirmoqçi bölsangiz, buni "
 "Marble moslamalarida qilişingiz mumkin."
 
 #: src/lib/marble/ExternalEditor.ui:51
 msgctxt "ExternalEditor|"
 msgid "Make my selection the default map editor"
-msgstr "Tanlovimni standart xarita tahrirlağiçi qiliş"
+msgstr "Tanlovimni standart xarita tahrirlagiçi qiliş"
 
 #: src/lib/marble/ExternalEditor.ui:69
 msgctxt "ExternalEditor|"
@@ -5239,7 +5239,7 @@ msgid ""
 "requires a web browser."
 msgstr ""
 "iD — tezkor tahrirlaş vazifalari va yangi boşlovçilar uçun OpenStreetMap "
-"tahrirlağiçi. U veb-brauzerni talab qiladi."
+"tahrirlagiçi. U veb-brauzerni talab qiladi."
 
 #: src/lib/marble/ExternalEditorDialog.cpp:89
 msgctxt "Marble::ExternalEditorDialog|"
@@ -5247,8 +5247,8 @@ msgid ""
 "Merkaartor is an OpenStreetMap editor that is powerful and easy to use. It "
 "integrates well into the used workspace."
 msgstr ""
-"Merkaartor — kuçli va foydalanişga qulay OpenStreetMap tahrirlağiçi. U "
-"işlatilayotğan işçi maydonga yaxşi integratsiyalanadi."
+"Merkaartor — kuçli va foydalanişga qulay OpenStreetMap tahrirlagiçi. U "
+"işlatilayotgan işçi maydonga yaxşi integratsiyalanadi."
 
 #: src/lib/marble/ExternalEditorDialog.cpp:92
 #: src/lib/marble/ExternalEditorDialog.cpp:101
@@ -5266,9 +5266,9 @@ msgid ""
 "systems for which Java is available but does not integrate well into the "
 "workspace. A Java SE-compatible runtime is required."
 msgstr ""
-"JOSM — boşqa tahrirlağiçlarga qaraganda foydalaniş murakkabroq bölğan kuçli "
-"OpenStreetMap tahrirlağiçi. U Java platformasida qurilğan va şuning uçun "
-"Java mavjud bölğan barça tizimlarda işlaydi, lekin işçi maydonga yaxşi "
+"JOSM — boşqa tahrirlagiçlarga qaraganda foydalaniş murakkabroq bölgan kuçli "
+"OpenStreetMap tahrirlagiçi. U Java platformasida qurilgan va şuning uçun "
+"Java mavjud bölgan barça tizimlarda işlaydi, lekin işçi maydonga yaxşi "
 "integratsiyalanmaydi. Java SE ga mos iş muhiti talab qilinadi."
 
 #: src/lib/marble/ExternalEditorDialog.cpp:108
@@ -5277,7 +5277,7 @@ msgid ""
 "iD is a very easy to use OpenStreetMap editor, though lacks the power of "
 "Merkaartor and JOSM. It runs on all platforms with a web browser."
 msgstr ""
-"iD — foydalaniş juda oson bölğan OpenStreetMap tahrirlağiçi, lekin "
+"iD — foydalaniş juda oson bölgan OpenStreetMap tahrirlagiçi, lekin "
 "Merkaartor va JOSM imkoniyatlariga yetmaydi. U veb-brauzeri bor barça "
 "platformalarda işlaydi."
 
@@ -5344,12 +5344,12 @@ msgstr "Rasmni tanlang"
 #: src/lib/marble/FormattedTextWidget.cpp:180
 msgctxt "Marble::FormattedTextWidget|"
 msgid "All Supported Files (*.png *.jpg *.jpeg)"
-msgstr "Barça qöllab-quvvatlanadiğan fayllar (*.png *.jpg *.jpeg)"
+msgstr "Barça qöllab-quvvatlanadigan fayllar (*.png *.jpg *.jpeg)"
 
 #: src/lib/marble/FormattedTextWidget.ui:46
 msgctxt "FormattedTextWidget|"
 msgid "Formatted text"
-msgstr "Formatlanğan matn"
+msgstr "Formatlangan matn"
 
 #: src/lib/marble/FormattedTextWidget.ui:70
 msgctxt "FormattedTextWidget|"
@@ -6390,7 +6390,7 @@ msgstr "Öyinçoqlar dökoni"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:692
 msgctxt "GeoDataPlacemark|"
 msgid "Travel Agency"
-msgstr "Sayohat agentliği"
+msgstr "Sayohat agentligi"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:694
 msgctxt "GeoDataPlacemark|"
@@ -6880,7 +6880,7 @@ msgstr "Metro"
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:890
 msgctxt "GeoDataPlacemark|"
 msgid "Preserved Railway"
-msgstr "Saqlanib qolğan temir yöl"
+msgstr "Saqlanib qolgan temir yöl"
 
 #: src/lib/marble/geodata/data/GeoDataPlacemark.cpp:892
 msgctxt "GeoDataPlacemark|"
@@ -7309,10 +7309,10 @@ msgid_plural ""
 "Parsing failed line %1. Still %n unclosed tag(s) after document end. "
 msgstr[0] ""
 "%1-satrda tahlil muvaffaqiyatsiz tugadi. Hujjat oxiridan keyin hali ham %n "
-"ta yopilmağan teg bor. "
+"ta yopilmagan teg bor. "
 msgstr[1] ""
 "%1-satrda tahlil muvaffaqiyatsiz tugadi. Hujjat oxiridan keyin hali ham %n "
-"ta yopilmağan teg bor. "
+"ta yopilmagan teg bor. "
 
 #: src/lib/marble/geodata/parser/GeoParser.cpp:123
 #, qt-format
@@ -7692,7 +7692,8 @@ msgstr "&Mavzu"
 msgctxt "MapViewWidget|"
 msgid "Here you can choose the preferred map view from different topics."
 msgstr ""
-"Bu yerda turli mavzulardan afzal köriş xarita körinişini tanlaşingiz mumkin."
+"Bu yerda turli mavzulardan afzal körilgan xarita körinişini tanlaşingiz "
+"mumkin."
 
 #: src/lib/marble/MapWizard.cpp:168
 msgctxt "Marble::PreviewDialog|"
@@ -7819,7 +7820,7 @@ msgctxt "Marble::MapWizard|"
 msgid ""
 "The source image you specified does not exist. Please specify a different "
 "one."
-msgstr "Siz körsatğan manba tasviri mavjud emas. Iltimos, boşqasini körsating."
+msgstr "Siz körsatgan manba tasviri mavjud emas. Iltimos, boşqasini körsating."
 
 #: src/lib/marble/MapWizard.cpp:877
 msgctxt "Marble::MapWizard|"
@@ -7827,7 +7828,7 @@ msgid ""
 "The source image you specified does not seem to be an image. Please specify "
 "a different image file."
 msgstr ""
-"Siz körsatğan manba tasviri tasvirga öxşamaydi. Iltimos, boşqa tasvir "
+"Siz körsatgan manba tasviri tasvirga öxşamaydi. Iltimos, boşqa tasvir "
 "faylini körsating."
 
 #: src/lib/marble/MapWizard.cpp:907
@@ -7952,10 +7953,10 @@ msgstr ""
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Biz sizga Marble uçun "
 "xarita mavzusini yaratiş jarayonida yöl-yöriq körsatamiz. Oxirida Marble da "
-"körişingiz mumkin bölğan öz xaritangizga ega bölasiz.</p>\n"
+"körişingiz mumkin bölgan öz xaritangizga ega bölasiz.</p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Iltimos, xarita mavzuingiz "
-"maʼlumotlari uçun foydalanmoqçi bölğan manbani tanlang:</p>\n"
+"maʼlumotlari uçun foydalanmoqçi bölgan manbani tanlang:</p>\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; "
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
 "p></body></html>"
@@ -7966,7 +7967,7 @@ msgid ""
 "Connects to a server on the Internet. The map data is queried via the WMS "
 "protocol."
 msgstr ""
-"Internetdaği serverga ulanadi. Xarita maʼlumotlari WMS protokoli orqali "
+"Internetdagi serverga ulanadi. Xarita maʼlumotlari WMS protokoli orqali "
 "söraladi."
 
 #: src/lib/marble/MapWizard.ui:57
@@ -7997,14 +7998,14 @@ msgid ""
 "Connects to a server on the Internet. The map data is queried via a static "
 "URL."
 msgstr ""
-"Internetdaği serverga ulanadi. Xarita maʼlumotlari statik URL orqali "
+"Internetdagi serverga ulanadi. Xarita maʼlumotlari statik URL orqali "
 "söraladi."
 
 #: src/lib/marble/MapWizard.ui:93
 msgctxt "MapWizard|"
 msgid "Online map providing indexed tiles (e.g. Open Street Map)"
 msgstr ""
-"Indekslanğan plitkalarni taqdim etuvçi onlayn xarita (masalan, Open Street "
+"Indekslangan plitkalarni taqdim etuvçi onlayn xarita (masalan, Open Street "
 "Map)"
 
 #: src/lib/marble/MapWizard.ui:104
@@ -8097,7 +8098,7 @@ msgid ""
 "The order in which multiple layers are selected directly affects their "
 "rendering order."
 msgstr ""
-"Bir neçta qatlam tanlanğan tartib ularning çiziliş tartibiga töğridan-töğri "
+"Bir neçta qatlam tanlangan tartib ularning çiziliş tartibiga töğridan-töğri "
 "taʼsir qiladi."
 
 #: src/lib/marble/MapWizard.ui:297
@@ -8106,7 +8107,7 @@ msgid ""
 "Enable this to select multiple layers without keyboard shortcuts (Shift, "
 "Ctrl, Ctrl+A, …)"
 msgstr ""
-"Klaviatura tezkor tugmalarisiz (Şift, Ctrl, Ctrl+A, …) bir neçta qatlamni "
+"Klaviatura tezkor tugmalarisiz (Shift, Ctrl, Ctrl+A, …) bir neçta qatlamni "
 "tanlaş uçun buni yoqing"
 
 #: src/lib/marble/MapWizard.ui:300
@@ -8127,7 +8128,7 @@ msgstr "Plitka proyeksiyasi:"
 #: src/lib/marble/MapWizard.ui:321
 msgctxt "MapWizard|"
 msgid "Indicates the projection in which the tiles are rendered."
-msgstr "Plitkalar çiziladiğan proyeksiyani körsatadi."
+msgstr "Plitkalar çiziladigan proyeksiyani körsatadi."
 
 #: src/lib/marble/MapWizard.ui:344
 msgctxt "MapWizard|"
@@ -8285,12 +8286,12 @@ msgstr ""
 "size:9pt; font-weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
-"family:'Sans Serif'; font-weight:600;\">Indekslanğan plitkalar uçun URL "
+"family:'Sans Serif'; font-weight:600;\">Indekslangan plitkalar uçun URL "
 "sxemasi</span></p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "family:'Sans Serif';\">Iltimos, alohida plitkalarni yuklab oliş uçun "
-"işlatiladiğan URL manzilini kiriting. Indeksdan plitkaga murojaat qiliş uçun "
+"işlatiladigan URL manzilini kiriting. Indeksdan plitkaga murojaat qiliş uçun "
 "</span><span style=\" font-family:'Sans Serif'; font-style:italic;\">{x}</"
 "span><span style=\" font-family:'Sans Serif';\">, </span><span style=\" font-"
 "family:'Sans Serif'; font-style:italic;\">{y}</span><span style=\" font-"
@@ -8375,7 +8376,7 @@ msgid ""
 "about the purpose, origin, copyright and license of the data used in your "
 "map theme."
 msgstr ""
-"Xarita mavzuingizning qisqa tavsifi. Bu yerda xarita mavzuingizda işlatilğan "
+"Xarita mavzuingizning qisqa tavsifi. Bu yerda xarita mavzuingizda işlatilgan "
 "maʼlumotlarning maqsadi, kelib çiqişi, mualliflik huquqi va litsenziyasi "
 "haqida maʼlumot berişingiz mumkin."
 
@@ -8449,8 +8450,8 @@ msgstr ""
 "weight:600;\">Xulosa</span></p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Tabriklaymiz! Siz xarita "
-"mavzuingizni yaratiş uçun zarur bölğan barça maʼlumotlarni kiritdingiz. "
-"Quyidaği xulosani diqqat bilan tekşiring va mavzuni yaratiş uçun &quot;"
+"mavzuingizni yaratiş uçun zarur bölgan barça maʼlumotlarni kiritdingiz. "
+"Quyidagi xulosani diqqat bilan tekşiring va mavzuni yaratiş uçun &quot;"
 "Yakunlaş&quot; tugmasini bosing. </p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Agar litsenziya va "
@@ -8777,7 +8778,7 @@ msgid ""
 msgstr ""
 "<p>Ana Badescu, <a href=\"mailto:anabee.emacs@gmail.com\"> anabee."
 "emacs@gmail.com </a><br /><i>Loyiha: Sentinel missiyalari tomonidan taqdim "
-"etilğan maʼlumotlarni integratsiya qiliş</i></p>"
+"etilgan maʼlumotlarni integratsiya qiliş</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:135
 #: src/lib/marble/MarbleAboutDialog.cpp:152
@@ -8901,7 +8902,7 @@ msgid ""
 "\">danikpastushchak90@gmail.com</a><br />"
 msgstr ""
 "Daniel Pastushchak <a href=\"mailto:danikpastushchak90@gmail.com"
-"\">danikpastuşçak90@gmail.com</a><br />"
+"\">danikpastushchak90@gmail.com</a><br />"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:161
 msgctxt "QObject|"
@@ -9105,7 +9106,7 @@ msgid ""
 "b@gmail.com</a><br /><i>Project: Marble KML Map Editor</i></p>"
 msgstr ""
 "<p>Adrian Draghici <a href=\"draghici.adrian.b@gmail.com\">draghici.adrian."
-"b@gmail.com</a><br /><i>Loyiha: Marble KML xarita tahrirlağiçi</i></p>"
+"b@gmail.com</a><br /><i>Loyiha: Marble KML xarita tahrirlagiçi</i></p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:203
 msgctxt "QObject|"
@@ -9355,7 +9356,7 @@ msgid ""
 "Simmon, NASA GSFC.</p>"
 msgstr ""
 "<p><i>Yer şaharlarining çiroqlari</i><br />Maʼlumotlar NASA GSFC dan Marc "
-"Imhoff va NOAA NGDC dan Christopher Elvidge tomonidan taqdim etilğan. "
+"Imhoff va NOAA NGDC dan Christopher Elvidge tomonidan taqdim etilgan. "
 "Tasvir: Craig Mayhew va Robert Simmon, NASA GSFC.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:267
@@ -9393,7 +9394,7 @@ msgid ""
 "Climate Research 21.<a href=\"https://crudata.uea.ac.uk/cru/data/hrg"
 "\">https://crudata.uea.ac.uk/cru/data/hrg</a></li></ul></p>"
 msgstr ""
-"<p><i>Harorat va yoğinğarçilik xaritalari (Iyul va Dekabr)</i><br />Ikkita "
+"<p><i>Harorat va yoğingarçilik xaritalari (Iyul va Dekabr)</i><br />Ikkita "
 "maʼlumotlar töplamining birikmasi:<ul><li>Legates, D.R. va Willmott, C.J. "
 "1989. Average Monthly Surface Air Temperature and Precipitation. Digital "
 "Raster Data on a .5 degree Geographic (lat/long) 361x721 grid (centroid-"
@@ -9421,9 +9422,9 @@ msgid ""
 "OpenStreetMap_License\">Creative Commons Attribution-ShareAlike 2.0 license</"
 "a>.</p>"
 msgstr ""
-"<p><i>OpenStreetMap</i><br />Marble da yuklab oliş orqali işlatiladiğan köça "
+"<p><i>OpenStreetMap</i><br />Marble da yuklab oliş orqali işlatiladigan köça "
 "xaritalari <a href=\"https://www.openstreetmap.org\">OpenStreetMap</a> "
-"loyihasi (\"OSM\") tomonidan taqdim etiladi. OSM — erkin tahrirlanadiğan "
+"loyihasi (\"OSM\") tomonidan taqdim etiladi. OSM — erkin tahrirlanadigan "
 "xaritalarni yaratuvçi oçiq hamjamiyatdir.<br /><i>Litsenziya</i>: "
 "OpenStreetMap maʼlumotlaridan <a href=\"https://wiki.openstreetmap.org/index."
 "php/OpenStreetMap_License\">Creative Commons Attribution-ShareAlike 2.0 "
@@ -9440,7 +9441,7 @@ msgid ""
 msgstr ""
 "<p><i>Nişonçalar</i><br />Baʼzi nişonçalar <a href=\"https://www.sjjb.co.uk/"
 "mapicons\">SJJB Management</a> va <a href=\"https://thenounproject.com"
-"\">NounProject</a> dan olinğan. Uşbu nişonçalardan <a href=\"https://"
+"\">NounProject</a> dan olingan. Uşbu nişonçalardan <a href=\"https://"
 "creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0 Universal</a> "
 "litsenziyasi şartlari asosida erkin foydalaniş mumkin.</p>"
 
@@ -9453,7 +9454,7 @@ msgid ""
 "a> license.</p>"
 msgstr ""
 "<p>Baʼzi nişonçalar <a href=\"https://fortawesome.github.com/Font-Awesome"
-"\">Font Awesome</a> dan olinğan. Uşbu nişonçalardan <a href=\"https://"
+"\">Font Awesome</a> dan olingan. Uşbu nişonçalardan <a href=\"https://"
 "creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> litsenziyasi şartlari "
 "asosida erkin foydalaniş mumkin.</p>"
 
@@ -9467,7 +9468,7 @@ msgid ""
 "\"https://wiki.openstreetmap.org/index.php/OpenStreetMap_License\">Creative "
 "Commons Attribution-ShareAlike 2.0 license</a>.</p>"
 msgstr ""
-"<p><i>OpenRouteService</i><br />Marble da yuklab oliş orqali işlatiladiğan "
+"<p><i>OpenRouteService</i><br />Marble da yuklab oliş orqali işlatiladigan "
 "baʼzi yönalişlar <a href=\"https://maps.openrouteservice.org"
 "\">OpenRouteService</a> loyihasi (\"ORS\") tomonidan taqdim etiladi. <br /"
 "><i>Litsenziya</i>: OpenRouteService maʼlumotlaridan <a href=\"https://wiki."
@@ -9486,11 +9487,11 @@ msgid ""
 "\">Creative Commons Attribution-ShareAlike 2.0 license</a>.</p>"
 msgstr ""
 "<p><i>Open Source Routing Machine</i><br />Marble da yuklab oliş orqali "
-"işlatiladiğan baʼzi yönalişlar <a href=\"http://project-osrm.org\">Open "
+"işlatiladigan baʼzi yönalişlar <a href=\"http://project-osrm.org\">Open "
 "Source Routing Machine</a> loyihasi (\"OSRM\") tomonidan taqdim etiladi. "
 "<br /><i>Litsenziya</i>: Open Source Routing Machine maʼlumotlaridan <a href="
 "\"https://wiki.openstreetmap.org/index.php/OpenStreetMap_License\">Creative "
-"Commons Attribution-ŞareAlike 2.0 litsenziyasi</a> şartlari asosida erkin "
+"Commons Attribution-ShareAlike 2.0 litsenziyasi</a> şartlari asosida erkin "
 "foydalaniş mumkin.</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:312
@@ -9505,13 +9506,13 @@ msgid ""
 "MapQuest routing service is subject to the <a href=\"https://info.mapquest."
 "com/terms-of-use/\">MapQuest terms of use</a>.</p>"
 msgstr ""
-"<p><i>MapQuest</i><br />Marble da yuklab oliş orqali işlatiladiğan baʼzi "
+"<p><i>MapQuest</i><br />Marble da yuklab oliş orqali işlatiladigan baʼzi "
 "yönalişlar <a href=\"https://www.mapquest.com/\">MapQuest</a> va ularning "
 "Open Data Map API hamda Veb-xizmatlari tomonidan taqdim etiladi.<br /"
 ">Yönalişlar <a href=\"https://wiki.openstreetmap.org/index.php/"
 "OpenStreetMap_License\">Creative Commons Attribution-ShareAlike 2.0 "
-"litsenziyasi</a> şartlari asosida erkin foydalaniş mumkin bölğan "
-"OpenStreetMap maʼlumotlarida işlovçi MapQuest tomonidan taqdim etilğan. "
+"litsenziyasi</a> şartlari asosida erkin foydalaniş mumkin bölgan "
+"OpenStreetMap maʼlumotlarida işlovçi MapQuest tomonidan taqdim etilgan. "
 "MapQuest yönaliş tuziş xizmatidan foydalaniş <a href=\"https://info.mapquest."
 "com/terms-of-use/\">MapQuest foydalaniş şartlariga</a> böysunadi.</p>"
 
@@ -9567,10 +9568,10 @@ msgid ""
 "(see comments inside the svg files).</p>"
 msgstr ""
 "<p><i>Dunyo bayroqlari</i><br />Bayroqlar Vikipediyadan (<a href=\"https://"
-"www.wikipedia.org\">https://www.wikipedia.org</a>) olinğan bölib, u öz "
+"www.wikipedia.org\">https://www.wikipedia.org</a>) olingan bölib, u öz "
 "navbatida <a href=\"https://www.openclipart.org\">https://www.openclipart."
-"org</a> dan bir qismini olğan va ularni qayta işlagan. Barça bayroqlar "
-"jamoat mulki hisoblanadi (svg fayllari içidaği izohlarga qarang).</p>"
+"org</a> dan bir qismini olgan va ularni qayta işlagan. Barça bayroqlar "
+"jamoat mulki hisoblanadi (svg fayllari içidagi izohlarga qarang).</p>"
 
 #: src/lib/marble/MarbleAboutDialog.cpp:334
 msgctxt "QObject|"
@@ -9776,7 +9777,7 @@ msgstr ""
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Marble uçun ikkita keş "
 "işlatiladi: Xarita maʼlumotlarini kompyuter xotirasida saqlaş uçun zarur "
-"bölğan fizik xotira. Qiymatni oşiriş ilovani yanada tezkor qiladi. Qattiq "
+"bölgan fizik xotira. Qiymatni oşiriş ilovani yanada tezkor qiladi. Qattiq "
 "disk xotirasi keşi Internetdan kontentni (masalan, Vikipediya maʼlumotlari "
 "yoki xarita maʼlumotlari) yuklab olişda işlatiladi. Agar qattiq diskda joy "
 "tejamoqçi bölsangiz va Internetdan yuqori foydalaniş muammo bölmasa, uşbu "
@@ -10040,14 +10041,14 @@ msgstr ""
 "</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-"
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\">Siçqonçani sudrağanda "
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Siçqonçani sudraganda "
 "virtual globus bilan işlaşda ikkita standart xatti-harakat mavjud:</p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Siçqonça körsatkiçi "
-"ostidaği joylaşuv kursorga aniq ergaşadi: Natijada, masalan, şimoliy qutb "
-"yuqorida qolmasliği mumkin, bu esa çalkaşlikka olib kelişi mumkin. Sukut "
+"ostidagi joylaşuv kursorga aniq ergaşadi: Natijada, masalan, şimoliy qutb "
+"yuqorida qolmasligi mumkin, bu esa çalkaşlikka olib kelişi mumkin. Sukut "
 "böyiça Marble şimol har doim yuqorida bölişini taʼminlaydi, bu esa siçqonça "
-"körsatkiçi ostidaği joylaşuv kursordan biroz \"ajraladiğan\" sudraş xatti-"
+"körsatkiçi ostidagi joylaşuv kursordan biroz \"ajraladigan\" sudraş xatti-"
 "harakatiga olib keladi. </p></body></html>"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:58
@@ -10063,7 +10064,7 @@ msgstr "Siçqonça körsatkiçiga ergaşiş"
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:73
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "Use kinetic spinning when dragging the map"
-msgstr "Xaritani sudrağanda kinetik aylanişdan foydalaniş"
+msgstr "Xaritani sudraganda kinetik aylanişdan foydalaniş"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:76
 msgctxt "MarbleNavigationSettingsWidget|"
@@ -10090,7 +10091,7 @@ msgstr ""
 "</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-"
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\">Joylaşuvni qidirğanda "
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Joylaşuvni qidirganda "
 "Marble darhol yangi joylaşuvga ötişi yoki oldingi joydan yangi joyga sayohat "
 "animatsiyasini körsatişi mumkin.</p></body></html>"
 
@@ -10112,7 +10113,7 @@ msgstr "&Siçqonça bilan körinişni aylantiriş"
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:142
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "&On startup:"
-msgstr "&Işga tuşğanda:"
+msgstr "&Işga tuşganda:"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:152
 msgctxt "MarbleNavigationSettingsWidget|"
@@ -10136,7 +10137,7 @@ msgstr ""
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Sukut böyiça Marble ilova "
 "işga tuşirilgandan söng darhol uy joylaşuvini körsatadi. Muqobil ravişda u "
-"foydalanuvçi ilovadan çiqqanida faol bölğan oxirgi örinni ham körsatişi "
+"foydalanuvçi ilovadan çiqqanida faol bölgan oxirgi örinni ham körsatişi "
 "mumkin. </p></body></html>"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:159
@@ -10147,12 +10148,12 @@ msgstr "Uy joylaşuvini körsatiş"
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:164
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "Return to Last Location Visited"
-msgstr "Oxirgi taşrif buyurilğan joylaşuvga qaytiş"
+msgstr "Oxirgi taşrif buyurilgan joylaşuvga qaytiş"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:184
 msgctxt "MarbleNavigationSettingsWidget|"
 msgid "&External editor:"
-msgstr "&Taşqi tahrirlağiç:"
+msgstr "&Taşqi tahrirlagiç:"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:194
 msgctxt "MarbleNavigationSettingsWidget|"
@@ -10162,9 +10163,9 @@ msgid ""
 "josm or merkaartor, make sure that the respective application is installed.</"
 "p>"
 msgstr ""
-"<p>Xaritalarni tahrirlaş uçun işga tuşiriladiğan ilova. Potlatch (standart) "
-"flaş qöllab-quvvatlaşiga ega veb-brauzer örnatilğan bölişini talab qiladi. "
-"josm yoki merkaartor ni tanlağanda, tegişli ilova örnatilganliğiga işonç "
+"<p>Xaritalarni tahrirlaş uçun işga tuşiriladigan ilova. Potlatch (standart) "
+"flaş qöllab-quvvatlaşiga ega veb-brauzer örnatilgan bölişini talab qiladi. "
+"josm yoki merkaartor ni tanlaganda, tegişli ilova örnatilganligiga işonç "
 "hosil qiling.</p>"
 
 #: src/lib/marble/MarbleNavigationSettingsWidget.ui:198
@@ -10334,8 +10335,8 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
-"family:'Sans Serif';\">Bu ilgör foydalanuvçilar uçun Marble ning maşina "
-"xonasidir. Bu yerda siz plaginlar orqali taqdim etiladiğan funksiyalarni "
+"family:'Sans Serif';\">Bu ilğor foydalanuvçilar uçun Marblening maşina "
+"xonasidir. Bu yerda siz plaginlar orqali taqdim etiladigan funksiyalarni "
 "tanlaşingiz va tanlovdan çiqarişingiz mumkin. </span></p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
@@ -10374,7 +10375,7 @@ msgstr "Vaqt mintaqasini tanlang"
 #: src/lib/marble/MarbleTimeSettingsWidget.ui:68
 msgctxt "MarbleTimeSettingsWidget|"
 msgid "Universal Time Coordinated"
-msgstr "Muvofiqlaştirilğan universal vaqt (UTC)"
+msgstr "Muvofiqlaştirilgan universal vaqt (UTC)"
 
 #: src/lib/marble/MarbleTimeSettingsWidget.ui:73
 msgctxt "MarbleTimeSettingsWidget|"
@@ -10529,7 +10530,7 @@ msgstr "Markaziy Afrika vaqti"
 #: src/lib/marble/MarbleTimeSettingsWidget.ui:231
 msgctxt "MarbleTimeSettingsWidget|"
 msgid "When Marble starts"
-msgstr "Marble işga tuşğanda"
+msgstr "Marble işga tuşganda"
 
 #: src/lib/marble/MarbleTimeSettingsWidget.ui:237
 msgctxt "MarbleTimeSettingsWidget|"
@@ -10570,7 +10571,7 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Balandlik, uzunlik va "
-"masofalarni ölçaş uçun işlatiladiğan birlik (masalan, km, mil, fut).</p></"
+"masofalarni ölçaş uçun işlatiladigan birlik (masalan, km, mil, fut).</p></"
 "body></html>"
 
 #: src/lib/marble/MarbleViewSettingsWidget.ui:61
@@ -10663,7 +10664,7 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Foydalanuvçi kiritmasi "
-"bölmağanda körsatiladiğan xarita sifatini belgilaydi. Odatda bu yuqori "
+"bölmaganda körsatiladigan xarita sifatini belgilaydi. Odatda bu yuqori "
 "xarita sifatini beradi, çunki tezlik muhim emas.</p></body></html>"
 
 #: src/lib/marble/MarbleViewSettingsWidget.ui:164
@@ -10725,7 +10726,7 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Xarita animatsiyalari "
-"paytida (masalan, globusni sudrağanda) körsatiladiğan xarita sifatini "
+"paytida (masalan, globusni sudraganda) körsatiladigan xarita sifatini "
 "belgilaydi. </p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Ayniqsa sekin maşinalarda "
@@ -10763,7 +10764,7 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Joylar köpinça turli "
-"tillarda turli nomlarga ega böladi. Xaritadaği yorliq nomni foydalanuvçi "
+"tillarda turli nomlarga ega böladi. Xaritadagi yorliq nomni foydalanuvçi "
 "tilida körsatişi mumkin. Muqobil ravişda u öşa joyning rasmiy tilida va "
 "yozuvida nomni körsatişi mumkin. </p></body></html>"
 
@@ -10805,7 +10806,7 @@ msgstr ""
 "</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-"
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\">Xaritada işlatiladiğan "
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Xaritada işlatiladigan "
 "standart şrift.</p></body></html>"
 
 #: src/lib/marble/MarbleWebView.cpp:18
@@ -10816,7 +10817,7 @@ msgstr "Nusxalaş"
 #: src/lib/marble/MarbleWebView.cpp:21
 msgctxt "MarbleWebView|"
 msgid "Copy selected content"
-msgstr "Tanlanğan kontentni nusxalaş"
+msgstr "Tanlangan kontentni nusxalaş"
 
 #: src/lib/marble/MarbleWidgetPopupMenu.cpp:114
 msgctxt "Marble::MarbleWidgetPopupMenu|"
@@ -10965,7 +10966,7 @@ msgstr "Kodeklar mavjud emas"
 #: src/lib/marble/MovieCaptureDialog.cpp:49
 msgctxt "Marble::MovieCaptureDialog|"
 msgid "Supported codecs are not found."
-msgstr "Qöllab-quvvatlanadiğan kodeklar topilmadi."
+msgstr "Qöllab-quvvatlanadigan kodeklar topilmadi."
 
 #: src/lib/marble/MovieCaptureDialog.cpp:58
 msgctxt "Marble::MovieCaptureDialog|"
@@ -10996,7 +10997,7 @@ msgid ""
 "Destination video file is not set. I don't know where to save recorded "
 "video. Please, specify one."
 msgstr ""
-"Maqsad video fayli belgilanmagan. Yozib olinğan videoni qayerga saqlaşni "
+"Maqsad video fayli belgilanmagan. Yozib olingan videoni qayerga saqlaşni "
 "bilmayman. Iltimos, bittasini körsating."
 
 #: src/lib/marble/MovieCaptureDialog.ui:14
@@ -11052,7 +11053,7 @@ msgstr "Iltimos, uşbu munosabat uçun nom körsating."
 #: src/lib/marble/osm/OsmRelationEditorDialog.cpp:82
 msgctxt "Marble::OsmRelationEditorDialog|"
 msgid "No type tag specified"
-msgstr "Tur tegi körsatilmağan"
+msgstr "Tur tegi körsatilmagan"
 
 #: src/lib/marble/osm/OsmRelationEditorDialog.cpp:82
 msgctxt "Marble::OsmRelationEditorDialog|"
@@ -11161,7 +11162,7 @@ msgstr "Faylni oçiş"
 #: src/lib/marble/PlacemarkEditHeader.cpp:206
 msgctxt "QObject|"
 msgid "All Supported Files (*.png)"
-msgstr "Barça qöllab-quvvatlanadiğan fayllar (*.png)"
+msgstr "Barça qöllab-quvvatlanadigan fayllar (*.png)"
 
 #: src/lib/marble/PlacemarkEditHeader.ui:46
 msgctxt "PlacemarkEditHeaderPrivate|"
@@ -11323,7 +11324,7 @@ msgstr "Xarita"
 #: src/lib/marble/PrintOptions.ui:26
 msgctxt "PrintOptions|"
 msgid "Visible Globe Region"
-msgstr "Körinadiğan globus hududi"
+msgstr "Körinadigan globus hududi"
 
 #: src/lib/marble/PrintOptions.ui:52
 msgctxt "PrintOptions|"
@@ -11443,7 +11444,7 @@ msgid ""
 "it appears from outer space.</p>"
 msgstr ""
 "<p><b>Ortografik proyeksiya</b> (\"ortogonal\")</p><p>Qöllanilişi: Taşqi "
-"koinotdan körinğani kabi globusning yarim şarini körsatiş uçun işlatiladiğan "
+"koinotdan köringani kabi globusning yarim şarini körsatiş uçun işlatiladigan "
 "perspektiv proyeksiya.</p>"
 
 #: src/lib/marble/projections/StereographicProjection.cpp:55
@@ -11473,7 +11474,7 @@ msgid ""
 "Applications: Used for Virtual Globes.</p>"
 msgstr ""
 "<p><b>Vertikal perspektiv proyeksiya</b> (\"ortogonal\")</p><p>Yerni sirtdan "
-"nisbatan qisqa masofadan körinğani kabi körsatadi. Qöllanilişi: Virtual "
+"nisbatan qisqa masofadan köringani kabi körsatadi. Qöllanilişi: Virtual "
 "globuslar uçun işlatiladi.</p>"
 
 #: src/lib/marble/QtMarbleConfigDialog.cpp:99
@@ -11645,12 +11646,12 @@ msgstr "Aylanma yöldan çiqing."
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:413
 msgctxt "QObject|"
 msgid "Take the exit to the left."
-msgstr "Çap tomondaği çiqişdan çiqing."
+msgstr "Çap tomondagi çiqişdan çiqing."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:415
 msgctxt "QObject|"
 msgid "Take the exit to the right."
-msgstr "Öng tomondaği çiqişdan çiqing."
+msgstr "Öng tomondagi çiqişdan çiqing."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:420
 #, qt-format
@@ -11722,13 +11723,13 @@ msgstr "Aylanma yöldan %2 ga çiqing."
 #, qt-format
 msgctxt "QObject|"
 msgid "Take the exit to the left onto %1."
-msgstr "Çap tomondaği çiqişdan %1 ga çiqing."
+msgstr "Çap tomondagi çiqişdan %1 ga çiqing."
 
 #: src/lib/marble/routing/instructions/RoutingInstruction.cpp:450
 #, qt-format
 msgctxt "QObject|"
 msgid "Take the exit to the right onto %1."
-msgstr "Öng tomondaği çiqişdan %1 ga çiqing."
+msgstr "Öng tomondagi çiqişdan %1 ga çiqing."
 
 #: src/lib/marble/routing/RoutingInputWidget.cpp:114
 #, qt-format
@@ -11775,7 +11776,7 @@ msgstr "&Xatçöpdan"
 #: src/lib/marble/routing/RoutingInputWidget.cpp:202
 msgctxt "QObject|"
 msgid "&Home"
-msgstr "&Boş sahifa"
+msgstr "&Uy"
 
 #: src/lib/marble/routing/RoutingInputWidget.cpp:307
 msgctxt "Marble::RoutingInputWidget|"
@@ -11811,7 +11812,7 @@ msgstr "GPX va KML fayllari (*.gpx *.kml)"
 msgctxt "Marble::RoutingManager|"
 msgid "Caution: Driving instructions may be incomplete or wrong."
 msgstr ""
-"Ogohlantiriş: Haydaş körsatmalari töliq bölmasliği yoki notöğri bölişi "
+"Ogohlantiriş: Haydaş körsatmalari töliq bölmasligi yoki notöğri bölişi "
 "mumkin."
 
 #: src/lib/marble/routing/RoutingManager.cpp:509
@@ -11821,8 +11822,8 @@ msgid ""
 "suggested route not to be the most expedient or safest route to your "
 "destination."
 msgstr ""
-"Yöl qurilişi, ob-havo va boşqa kutilmagan omillar taklif qilinğan yönaliş "
-"manzilingizga eng qulay yoki eng xavfsiz yöl bölmasliğiga olib kelişi mumkin."
+"Yöl qurilişi, ob-havo va boşqa kutilmagan omillar taklif qilingan yönaliş "
+"manzilingizga eng qulay yoki eng xavfsiz yöl bölmasligiga olib kelişi mumkin."
 
 #: src/lib/marble/routing/RoutingManager.cpp:511
 msgctxt "Marble::RoutingManager|"
@@ -11948,7 +11949,7 @@ msgstr "Yönaliş oliş"
 #: src/lib/marble/routing/RoutingWidget.cpp:190
 msgctxt "QObject|"
 msgid "Retrieve routing instructions for the selected destinations."
-msgstr "Tanlanğan manzillar uçun yönaliş körsatmalarini oliş."
+msgstr "Tanlangan manzillar uçun yönaliş körsatmalarini oliş."
 
 #: src/lib/marble/routing/RoutingWidget.cpp:200
 msgctxt "QObject|"
@@ -11958,7 +11959,7 @@ msgstr "Qidiriş"
 #: src/lib/marble/routing/RoutingWidget.cpp:201
 msgctxt "QObject|"
 msgid "Find places matching the search term"
-msgstr "Qidiriş söziga mos keladiğan joylarni topiş"
+msgstr "Qidiriş söziga mos keladigan joylarni topiş"
 
 #: src/lib/marble/routing/RoutingWidget.cpp:224
 msgctxt "QObject|"
@@ -12011,7 +12012,7 @@ msgstr "Sozlamalar"
 #, qt-format
 msgctxt "Marble::RoutingWidget|"
 msgid "placemarks found: %1"
-msgstr "topilğan joy belgilari: %1"
+msgstr "topilgan joy belgilari: %1"
 
 #: src/lib/marble/routing/RoutingWidget.cpp:446
 msgctxt "Marble::RoutingWidget|"
@@ -12027,7 +12028,7 @@ msgstr "Yönaliş topilmadi"
 #, qt-format
 msgctxt "Marble::RoutingWidget|"
 msgid "routes found: %1"
-msgstr "topilğan yönalişlar: %1"
+msgstr "topilgan yönalişlar: %1"
 
 #: src/lib/marble/routing/RoutingWidget.cpp:660
 msgctxt "Marble::RoutingWidget|"
@@ -12161,7 +12162,7 @@ msgstr "Tovuş fayllarini tanlang..."
 #: src/lib/marble/SoundCueEditWidget.cpp:67
 msgctxt "Marble::SoundCueEditWidget|"
 msgid "Supported Sound Files (*.mp3 *.ogg *.wav)"
-msgstr "Qöllab-quvvatlanadiğan tovuş fayllari (*.mp3 *.ogg *.wav)"
+msgstr "Qöllab-quvvatlanadigan tovuş fayllari (*.mp3 *.ogg *.wav)"
 
 #: src/lib/marble/SunControlWidget.ui:20
 msgctxt "SunControlWidget|"
@@ -12233,7 +12234,7 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
-"weight:600;\">Diqqat: Xaritani suriş hozir öçirilğan! </span></p>\n"
+"weight:600;\">Diqqat: Xaritani suriş hozir öçirilgan! </span></p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Globusda boşqa joyni yana "
 "körişga ruxsat beriş uçun &quot;Xarita körinişini Subsolar nuqtaga "
@@ -12264,8 +12265,8 @@ msgstr ""
 "indent:0; text-indent:0px;\"><span style=\" font-weight:600;\">Sunʼiy "
 "yöldoşdan köriniş</span></p><p style=\" margin-top:0px; margin-bottom:0px; "
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"
-"\">Koinotdan körinğan Yer. Xarita NASA ning gözal \"Blue Marble Next "
-"Generation\" tasvirlariga asoslanğan. Mualliflar: NASA ning Yer "
+"\">Koinotdan köringan Yer. Xarita NASA ning gözal \"Blue Marble Next "
+"Generation\" tasvirlariga asoslangan. Mualliflar: NASA ning Yer "
 "observatoriyasi</p></body></html>"
 
 #: src/lib/marble/TileCreatorDialog.ui:517
@@ -12295,7 +12296,7 @@ msgstr "Minimal plitka darajasi"
 #: src/lib/marble/TileLevelRangeWidget.ui:63
 msgctxt "TileLevelRangeWidget|"
 msgid "to"
-msgstr "dan"
+msgstr "gacha"
 
 #: src/lib/marble/TileLevelRangeWidget.ui:70
 msgctxt "TileLevelRangeWidget|"
@@ -12353,7 +12354,7 @@ msgid ""
 "Supported codecs are not found. (ffmpeg/avconv needs to be installed and in "
 "PATH.)"
 msgstr ""
-"Qöllab-quvvatlanadiğan kodeklar topilmadi. (ffmpeg/avconv örnatilgan va PATH "
+"Qöllab-quvvatlanadigan kodeklar topilmadi. (ffmpeg/avconv örnatilgan va PATH "
 "da bölişi kerak.)"
 
 #: src/lib/marble/TourCaptureDialog.cpp:67
@@ -12397,7 +12398,7 @@ msgid ""
 "Destination video file is not set. I don't know where to save recorded "
 "video. Please, specify one."
 msgstr ""
-"Maqsad video fayli belgilanmagan. Yozib olinğan videoni qayerga saqlaşni "
+"Maqsad video fayli belgilanmagan. Yozib olingan videoni qayerga saqlaşni "
 "bilmayman. Iltimos, bittasini körsating."
 
 #: src/lib/marble/TourCaptureDialog.cpp:138
@@ -12557,17 +12558,17 @@ msgstr "KML sayohatlari (*.kml)"
 #: src/lib/marble/TourWidget.cpp:536
 msgctxt "QObject|"
 msgid "Remove Selected Items"
-msgstr "Tanlanğan bandlarni olib taşlaş"
+msgstr "Tanlangan bandlarni olib taşlaş"
 
 #: src/lib/marble/TourWidget.cpp:537
 msgctxt "QObject|"
 msgid "Are you sure want to remove selected items?"
-msgstr "Tanlanğan bandlarni olib taşlamoqçimisiz?"
+msgstr "Tanlangan bandlarni olib taşlamoqçimisiz?"
 
 #: src/lib/marble/TourWidget.cpp:820
 msgctxt "QObject|"
 msgid "Save Tour as"
-msgstr "Sayohatni quyidağiça saqlaş"
+msgstr "Sayohatni quyidagiça saqlaş"
 
 #: src/lib/marble/TourWidget.cpp:880
 msgctxt "QObject|"
@@ -12624,7 +12625,7 @@ msgstr "Sayohatni saqlaş"
 #: src/lib/marble/TourWidget.ui:147
 msgctxt "TourWidget|"
 msgid "Save Tour As"
-msgstr "Sayohatni quyidağiça saqlaş"
+msgstr "Sayohatni quyidagiça saqlaş"
 
 #: src/lib/marble/TourWidget.ui:156
 msgctxt "TourWidget|"
@@ -12659,7 +12660,7 @@ msgstr "Sayohatni yozib oliş"
 #: src/lib/marble/TourWidget.ui:195
 msgctxt "TourWidget|"
 msgid "Converts the loaded tour into a movie"
-msgstr "Yuklanğan sayohatni filmga aylantiradi"
+msgstr "Yuklangan sayohatni filmga aylantiradi"
 
 #: src/lib/marble/WaitEditWidget.cpp:36
 msgctxt "Marble::WaitEditWidget|"
@@ -12684,7 +12685,7 @@ msgstr "FlightGear"
 #: src/plugins/positionprovider/flightgear/FlightGearPositionProviderPlugin.cpp:47
 msgctxt "Marble::FlightGearPositionProviderPlugin|"
 msgid "Reports the position of running flightgear application."
-msgstr "Işlayotğan flightgear ilovasining joylaşuvi haqida xabar beradi."
+msgstr "Işlayotgan flightgear ilovasining joylaşuvi haqida xabar beradi."
 
 #: src/plugins/positionprovider/geoclue/GeoCluePositionProviderPlugin.cpp:14
 msgctxt "Marble::GeoCluePositionProviderPlugin|"
@@ -12835,7 +12836,7 @@ msgid ""
 "All Supported Files (*.kml *.osm);;KML file (*.kml);;Open Street Map file (*."
 "osm)"
 msgstr ""
-"Barça qöllab-quvvatlanadiğan fayllar (*.kml *.osm);;KML fayli (*.kml);;Open "
+"Barça qöllab-quvvatlanadigan fayllar (*.kml *.osm);;KML fayli (*.kml);;Open "
 "Street Map fayli (*.osm)"
 
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:390
@@ -12849,7 +12850,7 @@ msgid ""
 "All Supported Files (*.kml *.osm);;Kml Annotation file (*.kml);;Open Street "
 "Map file (*.osm)"
 msgstr ""
-"Barça qöllab-quvvatlanadiğan fayllar (*.kml *.osm);;Kml izoh fayli (*.kml);;"
+"Barça qöllab-quvvatlanadigan fayllar (*.kml *.osm);;Kml izoh fayli (*.kml);;"
 "Open Street Map fayli (*.osm)"
 
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:750
@@ -12881,7 +12882,7 @@ msgid ""
 "Cannot merge the selected nodes. Most probably this would make the polygon's "
 "outer boundary not contain all its inner boundary nodes."
 msgstr ""
-"Tanlanğan tugunlarni birlaştirib bölmaydi. Katta ehtimol bilan bu "
+"Tanlangan tugunlarni birlaştirib bölmaydi. Katta ehtimol bilan bu "
 "köpburçakning taşqi çegarasida uning barça içki çegara tugunlari saqlanmay "
 "qolişiga olib keladi."
 
@@ -12944,7 +12945,7 @@ msgstr "OpenStreetMap maʼlumotlarini yuklab oliş"
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:901
 msgctxt "Marble::AnnotatePlugin|"
 msgid "Download OpenStreetMap data of the visible region"
-msgstr "Körinadiğan hududning OpenStreetMap maʼlumotlarini yuklab oliş"
+msgstr "Körinadigan hududning OpenStreetMap maʼlumotlarini yuklab oliş"
 
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:980
 msgctxt "Marble::AnnotatePlugin|"
@@ -12996,7 +12997,7 @@ msgstr "Barça tugunlar tanlovini bekor qiliş"
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:1474
 msgctxt "Marble::AnnotatePlugin|"
 msgid "Delete All Selected Nodes"
-msgstr "Barça tanlanğan tugunlarni öçiriş"
+msgstr "Barça tanlangan tugunlarni öçiriş"
 
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:1375
 #: src/plugins/render/annotate/AnnotatePlugin.cpp:1459
@@ -13005,7 +13006,7 @@ msgid ""
 "Cannot delete one of the selected nodes. Most probably this would make the "
 "polygon's outer boundary not contain all its inner boundary nodes."
 msgstr ""
-"Tanlanğan tugunlardan birini öçirib bölmaydi. Katta ehtimol bilan bu "
+"Tanlangan tugunlardan birini öçirib bölmaydi. Katta ehtimol bilan bu "
 "köpburçakning taşqi çegarasida uning barça içki çegara tugunlari saqlanmay "
 "qolişiga olib keladi."
 
@@ -13050,7 +13051,7 @@ msgid ""
 "The selected region contains too much data. Please select a smaller region "
 "and try again."
 msgstr ""
-"Tanlanğan hududda juda köp maʼlumot bor. Iltimos, kiçikroq hududni tanlang "
+"Tanlangan hududda juda köp maʼlumot bor. Iltimos, kiçikroq hududni tanlang "
 "va qayta urinib köring."
 
 #: src/plugins/render/annotate/DownloadOsmDialog.cpp:119
@@ -13087,7 +13088,7 @@ msgstr "Iltimos, uşbu yer qoplamasi uçun nom körsating."
 #: src/plugins/render/annotate/EditGroundOverlayDialog.cpp:101
 msgctxt "Marble::EditGroundOverlayDialog|"
 msgid "No image specified"
-msgstr "Rasm körsatilmağan"
+msgstr "Rasm körsatilmagan"
 
 #: src/plugins/render/annotate/EditGroundOverlayDialog.cpp:101
 msgctxt "Marble::EditGroundOverlayDialog|"
@@ -13172,7 +13173,7 @@ msgstr "Iltimos, uşbu köpburçak uçun nom körsating."
 #: src/plugins/render/annotate/EditPolygonDialog.cpp:276
 msgctxt "Marble::EditPolygonDialog|"
 msgid "Not enough nodes specified."
-msgstr "Yetarli tugunlar körsatilmağan."
+msgstr "Yetarli tugunlar körsatilmagan."
 
 #: src/plugins/render/annotate/EditPolygonDialog.cpp:276
 msgctxt "Marble::EditPolygonDialog|"
@@ -13224,7 +13225,7 @@ msgstr "Maydon"
 #: src/plugins/render/annotate/EditPolygonDialog.ui:206
 msgctxt "UiEditPolygonDialog|"
 msgid "Filled"
-msgstr "Töldirilğan"
+msgstr "Töldirilgan"
 
 #: src/plugins/render/annotate/EditPolygonDialog.ui:211
 msgctxt "UiEditPolygonDialog|"
@@ -13264,7 +13265,7 @@ msgstr "Iltimos, uşbu siniq çiziq uçun nom körsating."
 #: src/plugins/render/annotate/EditPolylineDialog.cpp:267
 msgctxt "Marble::EditPolylineDialog|"
 msgid "Not enough nodes specified."
-msgstr "Yetarli tugunlar körsatilmağan."
+msgstr "Yetarli tugunlar körsatilmagan."
 
 #: src/plugins/render/annotate/EditPolylineDialog.cpp:267
 msgctxt "Marble::EditPolylineDialog|"
@@ -13329,7 +13330,7 @@ msgstr "Kenglik"
 #: src/plugins/render/annotate/NodeModel.cpp:86
 msgctxt "Marble::NodeModel|"
 msgid "Elevation"
-msgstr "Balandlik burçagi"
+msgstr "Balandlik"
 
 #: src/plugins/render/aprs/AprsConfigWidget.ui:14
 msgctxt "AprsConfigWidget|"
@@ -13475,7 +13476,7 @@ msgid ""
 "This plugin displays APRS data gleaned from the Internet.  APRS is an "
 "Amateur Radio protocol for broadcasting location and other information."
 msgstr ""
-"Uşbu plagin Internetdan olinğan APRS maʼlumotlarini körsatadi. APRS — "
+"Uşbu plagin Internetdan olingan APRS maʼlumotlarini körsatadi. APRS — "
 "joylaşuv va boşqa maʼlumotlarni uzatiş uçun havaskor radio protokolidir."
 
 #: src/plugins/render/atmosphere/AtmospherePlugin.cpp:59
@@ -13631,7 +13632,7 @@ msgstr "Ötgan"
 #: src/plugins/render/earthquake/EarthquakeConfigWidget.ui:78
 msgctxt "EarthquakeConfigWidget|"
 msgid "From"
-msgstr "Qayerdan"
+msgstr "Dan"
 
 #: src/plugins/render/earthquake/EarthquakeConfigWidget.ui:107
 msgctxt "EarthquakeConfigWidget|"
@@ -13641,7 +13642,7 @@ msgstr "kun"
 #: src/plugins/render/earthquake/EarthquakeConfigWidget.ui:150
 msgctxt "EarthquakeConfigWidget|"
 msgid "to"
-msgstr "dan"
+msgstr "gacha"
 
 #: src/plugins/render/earthquake/EarthquakeItem.cpp:127
 msgctxt "Marble::EarthquakeItem|"
@@ -13696,7 +13697,7 @@ msgstr "&Yopiş"
 #: src/plugins/render/eclipses/EclipsesBrowserDialog.ui:171
 msgctxt "EclipsesBrowserDialog|"
 msgid "&Go To Selected Eclipse"
-msgstr "Tanlanğan tutilişga &ötiş"
+msgstr "Tanlangan tutilişga &ötiş"
 
 #: src/plugins/render/eclipses/EclipsesConfigDialog.ui:17
 msgctxt "EclipsesConfigDialog|"
@@ -13801,12 +13802,12 @@ msgstr "Quyoş, Qisman"
 #: src/plugins/render/eclipses/EclipsesItem.cpp:86
 msgctxt "Marble::EclipsesItem|"
 msgid "Sun, non-central, Annular"
-msgstr "Quyoş, markaziy bölmağan, Halqasimon"
+msgstr "Quyoş, markaziy bölmagan, Halqasimon"
 
 #: src/plugins/render/eclipses/EclipsesItem.cpp:88
 msgctxt "Marble::EclipsesItem|"
 msgid "Sun, non-central, Total"
-msgstr "Quyoş, markaziy bölmağan, Töliq"
+msgstr "Quyoş, markaziy bölmagan, Töliq"
 
 #: src/plugins/render/eclipses/EclipsesItem.cpp:90
 msgctxt "Marble::EclipsesItem|"
@@ -13887,7 +13888,7 @@ msgid ""
 "you want more information on a specific event, select it and click OK.</p></"
 "body></html>"
 msgstr ""
-"<html><head/><body><p>Marble yaqin kelajakda quyidaği <span style=\" font-"
+"<html><head/><body><p>Marble yaqin kelajakda quyidagi <span style=\" font-"
 "weight:600;\">tutiliş hodisalari</span> sodir bölişini aniqladi. Agar maʼlum "
 "bir hodisa haqida köproq maʼlumot olişni istasangiz, uni tanlang va OK "
 "tugmasini bosing.</p></body></html>"
@@ -13961,7 +13962,7 @@ msgid ""
 "Try to disable 'Zoom to viewport'."
 msgstr ""
 "Joriy köriniş maydonida nuqtalar yetarli emas.\n"
-"'Köriniş maydoniga masştablaş' ni öçirib köring."
+"\"Köriniş maydoniga masştablaş\"ni öçirib köring."
 
 #: src/plugins/render/elevationprofilefloatitem/ElevationProfileFloatItem.cpp:281
 #, qt-format
@@ -14033,7 +14034,7 @@ msgstr "&Fayl körinişi"
 #: src/plugins/render/fileview/FileViewFloatItem.cpp:65
 msgctxt "Marble::FileViewFloatItem|"
 msgid "A list of currently opened files"
-msgstr "Hozirda oçilğan fayllar röyxati"
+msgstr "Hozirda oçilgan fayllar röyxati"
 
 #: src/plugins/render/fileview/FileViewFloatItem.cpp:201
 msgctxt "Marble::FileViewFloatItem|"
@@ -14056,7 +14057,7 @@ msgid ""
 "All Supported Files (*.gpx *.kml *.pnt);;GPS Data (*.gpx);;Google Earth KML "
 "(*.kml);PNT Data (*.pnt)"
 msgstr ""
-"Barça qöllab-quvvatlanadiğan fayllar (*.gpx *.kml *.pnt);;GPS maʼlumotlari "
+"Barça qöllab-quvvatlanadigan fayllar (*.gpx *.kml *.pnt);;GPS maʼlumotlari "
 "(*.gpx);;Google Earth KML (*.kml);PNT maʼlumotlari (*.pnt)"
 
 #: src/plugins/render/foursquare/FoursquarePlugin.cpp:36
@@ -14187,7 +14188,7 @@ msgstr "Yorliqlar"
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:1398
 msgctxt "GraticuleConfigWidget|"
 msgid "&Named Labels"
-msgstr "&Nomlanğan yorliqlar"
+msgstr "&Nomlangan yorliqlar"
 
 #: src/plugins/render/graticule/GraticuleConfigWidget.ui:1408
 msgctxt "GraticuleConfigWidget|"
@@ -14446,7 +14447,7 @@ msgstr "&Ölçaş vositasi"
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:106
 msgctxt "Marble::MeasureToolPlugin|"
 msgid "Measure distances between two or more points."
-msgstr "Ikki yoki undan ortiq nuqtalar orasidaği masofalarni ölçaydi."
+msgstr "Ikki yoki undan ortiq nuqtalar orasidagi masofalarni ölçaydi."
 
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:360
 #: src/plugins/render/measure/MeasureToolPlugin.cpp:477
@@ -14643,7 +14644,7 @@ msgstr "Kenglik:"
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:236
 msgctxt "OpenCachingCacheDialog|"
 msgid "Date hidden:"
-msgstr "Yaşirilğan sana:"
+msgstr "Yaşirilgan sana:"
 
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:256
 msgctxt "OpenCachingCacheDialog|"
@@ -14653,7 +14654,7 @@ msgstr "Yaratilgan sana:"
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:276
 msgctxt "OpenCachingCacheDialog|"
 msgid "Date last modified:"
-msgstr "Oxirgi özgartirilğan sana:"
+msgstr "Oxirgi özgartirilgan sana:"
 
 #: src/plugins/render/opencaching/OpenCachingCacheDialog.ui:291
 msgctxt "OpenCachingCacheDialog|"
@@ -14733,7 +14734,7 @@ msgstr "<tr><td align=\"right\">Foydalanuvçi nomi</td><td>"
 #: src/plugins/render/opencaching/OpenCachingItem.cpp:177
 msgctxt "Marble::OpenCachingItem|"
 msgid "<tr><td align=\"right\">Date hidden</td><td>"
-msgstr "<tr><td align=\"right\">Yaşirilğan sana</td><td>"
+msgstr "<tr><td align=\"right\">Yaşirilgan sana</td><td>"
 
 #: src/plugins/render/opencaching/OpenCachingItem.cpp:179
 msgctxt "Marble::OpenCachingItem|"
@@ -14773,7 +14774,7 @@ msgstr "OpenDesktop plagini moslamalari"
 #: src/plugins/render/opendesktop/OpenDesktopConfigWidget.ui:22
 msgctxt "OpenDesktopConfigWidget|"
 msgid "Number of displayed items on the screen:"
-msgstr "Ekranda körsatiladiğan bandlar soni:"
+msgstr "Ekranda körsatiladigan bandlar soni:"
 
 #: src/plugins/render/opendesktop/OpenDesktopPlugin.cpp:46
 msgctxt "Marble::OpenDesktopPlugin|"
@@ -14902,7 +14903,7 @@ msgstr "Fotosuratlar plaginini moslaş"
 #: src/plugins/render/photo/PhotoConfigWidget.ui:24
 msgctxt "PhotoConfigWidget|"
 msgid "Number of items on the screen"
-msgstr "Ekrandaği bandlar soni"
+msgstr "Ekrandagi bandlar soni"
 
 #: src/plugins/render/photo/PhotoConfigWidget.ui:49
 msgctxt "PhotoConfigWidget|"
@@ -15309,7 +15310,7 @@ msgstr "Iltimos, töğri URL yoki fayl yölini kiriting!"
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:260
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "All Supported Files (*.txt *.msc)"
-msgstr "Barça qöllab-quvvatlanadiğan fayllar (*.txt *.msc)"
+msgstr "Barça qöllab-quvvatlanadigan fayllar (*.txt *.msc)"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:260
 msgctxt "Marble::SatellitesConfigDialog|"
@@ -15334,12 +15335,12 @@ msgstr "Sunʼiy yöldoş maʼlumot faylini oçiş"
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:289
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Delete selected data source"
-msgstr "Tanlanğan maʼlumot manbasini öçiriş"
+msgstr "Tanlangan maʼlumot manbasini öçiriş"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.cpp:290
 msgctxt "Marble::SatellitesConfigDialog|"
 msgid "Do you really want to delete the selected data source?"
-msgstr "Rostdan ham tanlanğan maʼlumot manbasini öçirmoqçimisiz?"
+msgstr "Rostdan ham tanlangan maʼlumot manbasini öçirmoqçimisiz?"
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:14
 msgctxt "SatellitesConfigDialog|"
@@ -15399,7 +15400,7 @@ msgstr "Diskdan yangi maʼlumot manbasini oçiş."
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:178
 msgctxt "SatellitesConfigDialog|"
 msgid "Remove selected data source."
-msgstr "Tanlanğan maʼlumot manbasini olib taşlaş."
+msgstr "Tanlangan maʼlumot manbasini olib taşlaş."
 
 #: src/plugins/render/satellites/SatellitesConfigDialog.ui:181
 msgctxt "SatellitesConfigDialog|"
@@ -15421,7 +15422,7 @@ msgid ""
 "decoration: underline; color:#0000ff;\">Two-Line-Element Set</span></a></p></"
 "body></html>"
 msgstr ""
-"<html><head/><body><p>Qöllab-quvvatlanadiğan formatlar: <a href=\"https://"
+"<html><head/><body><p>Qöllab-quvvatlanadigan formatlar: <a href=\"https://"
 "techbase.kde.org/Projects/Marble/SatelliteCatalogFormat\"><span style=\" "
 "text-decoration: underline; color:#0000ff;\">Marble Sunʼiy Yöldoşlar "
 "Katalogi</span></a>, <a href=\"https://en.wikipedia.org/wiki/Two-"
@@ -15444,7 +15445,7 @@ msgid ""
 "Configuration options not available since the plugin is disabled at the "
 "moment."
 msgstr ""
-"Plagin ayni damda öçirilğanliği sababli moslama parametrlari mavjud emas."
+"Plagin ayni damda öçirilganligi sababli moslama parametrlari mavjud emas."
 
 #: src/plugins/render/satellites/SatellitesConfigModel.cpp:147
 msgctxt "Marble::SatellitesConfigModel|"
@@ -15498,7 +15499,7 @@ msgstr ""
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:417
 msgctxt "Marble::SatellitesPlugin|"
 msgid "Special-Interest Satellites"
-msgstr "Maxsus qiziqiş uyğotadiğan sunʼiy yöldoşlar"
+msgstr "Maxsus qiziqiş uyğotadigan sunʼiy yöldoşlar"
 
 #: src/plugins/render/satellites/SatellitesPlugin.cpp:419
 msgctxt "Marble::SatellitesPlugin|Name of a satellite group"
@@ -16016,7 +16017,7 @@ msgid ""
 msgstr ""
 "<a href=\"https://www.bbc.co.uk/blogs/bbcbackstage\" target=\"_BLANK"
 "\">backstage.bbc.co.uk</a> tomonidan qöllab-quvvatlanadi.<br>Ob-havo "
-"maʼlumotlari Buyuk Britaniya MET Office’dan"
+"maʼlumotlari Buyuk Britaniya MET Officedan"
 
 #: src/plugins/render/weather/GeoNamesWeatherItem.cpp:30
 msgctxt "Marble::GeoNamesWeatherItem|"
@@ -16410,7 +16411,7 @@ msgstr "E"
 #: src/plugins/render/weather/WeatherData.cpp:396
 msgctxt "WeatherData|"
 msgid "SSE"
-msgstr "JŞŞ"
+msgstr "JJŞ"
 
 #: src/plugins/render/weather/WeatherData.cpp:398
 msgctxt "WeatherData|"
@@ -16670,7 +16671,7 @@ msgid ""
 "Weather data from UK MET Office"
 msgstr ""
 "backstage.bbc.co.uk tomonidan qöllab-quvvatlanadi.\n"
-"Ob-havo maʼlumotlari Buyuk Britaniya MET Office’dan"
+"Ob-havo maʼlumotlari Buyuk Britaniya MET Officedan"
 
 #: src/plugins/render/wikipedia/GeonamesParser.cpp:36
 msgctxt "QObject|"
@@ -17626,8 +17627,8 @@ msgid ""
 "Decodes an Open Location Code and creates a placemark with the respective "
 "coordinates"
 msgstr ""
-"Open Location Code’ni dekodlaydi va tegişli koordinatalar bilan joy "
-"belgisini yaratadi"
+"Open Location Codeni dekodlaydi va tegişli koordinatalar bilan joy belgisini "
+"yaratadi"
 
 #: src/plugins/runner/openrouteservice/OpenRouteServiceConfigWidget.ui:17
 msgctxt "OpenRouteServiceConfigWidget|"
@@ -17792,7 +17793,7 @@ msgstr "Routino"
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:44
 msgctxt "Marble::RoutinoPlugin|"
 msgid "Retrieves routes from routino"
-msgstr "routino’dan yönalişlarni oladi"
+msgstr "routinodan yönalişlarni oladi"
 
 #: src/plugins/runner/routino/RoutinoPlugin.cpp:73
 msgctxt "Marble::RoutinoConfigWidget|"
@@ -17867,7 +17868,7 @@ msgstr "Traveling Salesman"
 #: src/plugins/runner/traveling-salesman/TravelingSalesmanPlugin.cpp:20
 msgctxt "Marble::TravelingSalesmanPlugin|"
 msgid "Retrieves routes from traveling salesman"
-msgstr "traveling salesman’dan yönalişlarni oladi"
+msgstr "traveling salesmandan yönalişlarni oladi"
 
 #: src/plugins/runner/traveling-salesman/TravelingSalesmanPlugin.cpp:21
 msgctxt "Marble::TravelingSalesmanPlugin|"

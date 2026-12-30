@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2026-11-19 19:40+0300\n"
+"PO-Revision-Date: 2026-12-29 20:18+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -659,7 +659,7 @@ msgstr "Her bir katmandaki harcanan zamanı göster"
 #: kdemain.cpp:253
 #, kde-format
 msgid "Use a different directory <directory> which contains map data."
-msgstr "Harita verisini içeren başka bir hedef dizin <dizin> kullan."
+msgstr "Harita verisini içeren farklı bir <dizin> kullan."
 
 #: kdemain.cpp:256
 #, kde-format
@@ -694,7 +694,7 @@ msgstr "Haritayı, verilen geo <uri> göster"
 #: kdemain.cpp:266
 #, kde-format
 msgid "Set the distance of the observer to the globe (in km)"
-msgstr "Dünyayı gözleyenin uzaklığını ayarla (km cinsinden)"
+msgstr "Gözlemcinin küreye uzaklığını ayarla (km türünden)"
 
 #: kdemain.cpp:268
 #, kde-format
@@ -704,7 +704,7 @@ msgstr "Harita <kimlik> kullan (örn. ”earth/openstreetmap/openstreetmap.dgml�
 #: kdemain.cpp:270
 #, kde-format
 msgid "One or more placemark files to be opened"
-msgstr "Açılacak bir veya birden fazla yer işareti dosyası"
+msgstr "Açılacak bir veya birden çok yer işareti dosyası"
 
 #. i18n: ectx: label, entry, group (Time)
 #: marble.kcfg:58
@@ -734,13 +734,13 @@ msgstr "Açı ölçümünde kullanılan birim."
 #: marble.kcfg:124
 #, kde-format
 msgid "The quality at which a still map gets painted."
-msgstr "Bir haritanın nasıl boyanacağının niteliği."
+msgstr "Durağan bir haritanın çizilme kalitesi."
 
 #. i18n: ectx: label, entry, group (View)
 #: marble.kcfg:135
 #, kde-format
 msgid "The quality at which an animated map gets painted."
-msgstr "Bir canlandırmalı haritasının nasıl boyanacağının niteliği."
+msgstr "Canlandırmalı bir haritanın çizilme kalitesi."
 
 #. i18n: ectx: label, entry, group (View)
 #: marble.kcfg:146
@@ -752,7 +752,7 @@ msgstr "Etiketlerin yerelleştirmesi."
 #: marble.kcfg:155
 #, kde-format
 msgid "The general font used on the map."
-msgstr "Harita üzerinde genel yazı tipini kullan."
+msgstr "Haritada kullanılan genel yazı tipi."
 
 #. i18n: ectx: label, entry (lastFileOpenDir), group (View)
 #: marble.kcfg:159
@@ -764,37 +764,37 @@ msgstr "“Dosya → Aç” ile açılmış son dizin."
 #: marble.kcfg:179
 #, kde-format
 msgid "The behaviour of the planet's axis on mouse dragging."
-msgstr "Fare ile ayarlanmış gezegen eksenlerinin davranışı."
+msgstr "Fareyle sürüklemede gezegen ekseninin davranışı."
 
 #. i18n: ectx: label, entry, group (Navigation)
 #: marble.kcfg:187
 #, kde-format
 msgid "The location shown on application startup."
-msgstr "Uygulama başlangıcında yeri göster."
+msgstr "Uygulama başlangıcında gösterilen konum."
 
 #. i18n: ectx: label, entry, group (Navigation)
 #: marble.kcfg:201
 #, kde-format
 msgid "Display animation on voyage to target."
-msgstr "Hedef yolculuğa olan canlandırmayı göster."
+msgstr "Hedefe yolculukta canlandırma göster."
 
 #. i18n: ectx: label, entry, group (Navigation)
 #: marble.kcfg:205
 #, kde-format
 msgid "The external OpenStreetMap editor application"
-msgstr "Harici OpenStreetMap düzenleyici uygulama"
+msgstr "Dış OpenStreetMap düzenleyici uygulaması"
 
 #. i18n: ectx: label, entry, group (Cache)
 #: marble.kcfg:211
 #, kde-format
 msgid "Cache for tiles reserved in the physical memory."
-msgstr "Fiziksel bellekte ayrılmış yerler için ön bellek"
+msgstr "Karolar için fiziksel bellekte ayrılan ön bellek."
 
 #. i18n: ectx: label, entry, group (Cache)
 #: marble.kcfg:217
 #, kde-format
 msgid "Maximum space on the hard disk that can be used to store tiles."
-msgstr "Döşemelerin depolanacağı sabit disk için azami alan."
+msgstr "Karoları saklamak için sabit diskte kullanılabilecek en çok alan."
 
 #. i18n: ectx: label, entry (proxyUrl), group (Cache)
 #: marble.kcfg:223
@@ -806,7 +806,7 @@ msgstr "Vekil sunucunun URL’si."
 #: marble.kcfg:227
 #, kde-format
 msgid "Port for the proxy server."
-msgstr "Vekil sunucunun portu."
+msgstr "Vekil sunucunun kapısı."
 
 #. i18n: ectx: label, entry (proxyUser), group (Cache)
 #: marble.kcfg:233
@@ -852,17 +852,17 @@ msgstr "Konum: %1"
 #: marble_part.cpp:102
 #, kde-format
 msgid "Altitude: %1"
-msgstr "Yükseklik: %1"
+msgstr "Rakım: %1"
 
 #: marble_part.cpp:103
 #, kde-format
 msgid "Tile Zoom Level: %1"
-msgstr "Yakınlaştırma düzeyi: %1"
+msgstr "Karo yakınlaştırma düzeyi: %1"
 
 #: marble_part.cpp:104
 #, kde-format
 msgid "Time: %1"
-msgstr "Süre: %1"
+msgstr "Zaman: %1"
 
 #: marble_part.cpp:163
 #, kde-format
@@ -881,7 +881,7 @@ msgstr "Dosya okunabilir değil"
 #: marble_part.cpp:211
 #, kde-format
 msgid "A Virtual Globe"
-msgstr "Masaüstünde Dünya"
+msgstr "Sanal Bir Küre"
 
 #: marble_part.cpp:224
 #, kde-format
@@ -1033,32 +1033,32 @@ msgstr "Güneşin gölgesini gösterir ve gizler"
 #: marble_part.cpp:799
 #, kde-format
 msgid "Show sun icon on the Sub-Solar Point"
-msgstr "Alt Solar Nokta üstünde güneş simgesi göster"
+msgstr "Güneşaltı Noktasında güneş simgesini göster"
 
 #: marble_part.cpp:801
 #, kde-format
 msgid "Hide sun icon on the Sub-Solar Point"
-msgstr "Alt Solar Nokta üstündeki güneş simgesini gizle"
+msgstr "Güneşaltı Noktasında güneş simgesini gizle"
 
 #: marble_part.cpp:802
 #, kde-format
 msgid "Show sun icon on the sub-solar point"
-msgstr "Alt solar nokta üstünde güneş simgesi göster"
+msgstr "Güneşaltı noktasında güneş simgesini göster"
 
 #: marble_part.cpp:806
 #, kde-format
 msgid "Lock Globe to the Sub-Solar Point"
-msgstr "Dünyayı Alt Solar Noktaya Sabitle"
+msgstr "Küreyi Güneşaltı Noktasına Kilitle"
 
 #: marble_part.cpp:808
 #, kde-format
 msgid "Unlock Globe to the Sub-Solar Point"
-msgstr "Sabitlenmiş Dünyayı Alt Solar Noktadan Ayır"
+msgstr "Kürenin Güneşaltı Noktasına Kilidini Aç"
 
 #: marble_part.cpp:809
 #, kde-format
 msgid "Lock globe to the sub-solar point"
-msgstr "Dünyayı alt solar noktaya sabitle"
+msgstr "Küreyi güneşaltı noktasına kilitle"
 
 #: marble_part.cpp:823
 #, kde-format
@@ -1136,7 +1136,7 @@ msgstr "Rakımı Göster"
 #, kde-format
 msgctxt "Action for toggling"
 msgid "Show Tile Zoom Level"
-msgstr "Yakınlaştırma Düzeyini Göster"
+msgstr "Karo Yakınlaştırma Düzeyini Göster"
 
 #: marble_part.cpp:1207
 #, kde-format
@@ -1152,7 +1152,7 @@ msgstr "Görünüm"
 #: marble_part.cpp:1309
 #, kde-format
 msgid "Navigation"
-msgstr "Gezinme"
+msgstr "Dolaşım"
 
 #: marble_part.cpp:1319
 #, kde-format
@@ -1167,12 +1167,12 @@ msgstr "Tarih & Zaman"
 #: marble_part.cpp:1337
 #, kde-format
 msgid "Synchronization"
-msgstr "Eşitleme"
+msgstr "Eşzamanlama"
 
 #: marble_part.cpp:1347
 #, kde-format
 msgid "Routing"
-msgstr "Yönlendirme"
+msgstr "Rota"
 
 #: marble_part.cpp:1355
 #, kde-format
@@ -1201,7 +1201,7 @@ msgstr "&Görünüm"
 #: marble_part.rc:36
 #, kde-format
 msgid "&Info Boxes"
-msgstr "&Bilgi Kutucukları"
+msgstr "&Bilgi Kutuları"
 
 #. i18n: ectx: Menu (onlineservices)
 #: marble_part.rc:42
